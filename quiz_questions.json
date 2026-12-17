@@ -1,0 +1,158 @@
+{
+  "English": [
+    {
+      "question": "Which information should never be shared with another person?",
+      "options": [
+        "Your OTP",
+        "A public website URL",
+        "A computer brand"
+      ],
+      "answer": 0,
+      "explanation": "An OTP is private. Never share it with anyone."
+    },
+    {
+      "question": "What should you do before paying through UPI?",
+      "options": [
+        "Share your PIN",
+        "Check the receiver and amount",
+        "Approve every request"
+      ],
+      "answer": 1,
+      "explanation": "Always verify the receiver and amount before authorizing a payment."
+    },
+    {
+      "question": "What is phishing?",
+      "options": [
+        "A computer game",
+        "A method of tricking people into revealing information",
+        "A file format"
+      ],
+      "answer": 1,
+      "explanation": "Phishing uses deceptive messages or websites to steal information."
+    },
+    {
+      "question": "Which is a safer password practice?",
+      "options": [
+        "Reuse one password everywhere",
+        "Use your name only",
+        "Use a long unique passphrase"
+      ],
+      "answer": 2,
+      "explanation": "Use long, unique passwords and enable multi-factor authentication."
+    },
+    {
+      "question": "What should you do with an unexpected email attachment?",
+      "options": [
+        "Open it immediately",
+        "Verify the sender first",
+        "Forward it to everyone"
+      ],
+      "answer": 1,
+      "explanation": "Unexpected attachments may contain malware. Verify the sender first."
+    }
+  ],
+  "Kannada": [
+    {
+      "question": "ಯಾವ ಮಾಹಿತಿಯನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬಾರದು?",
+      "options": [
+        "ನಿಮ್ಮ OTP",
+        "ಸಾರ್ವಜನಿಕ ವೆಬ್‌ಸೈಟ್ ವಿಳಾಸ",
+        "ಕಂಪ್ಯೂಟರ್ ಬ್ರ್ಯಾಂಡ್"
+      ],
+      "answer": 0,
+      "explanation": "OTP ಖಾಸಗಿ ಮಾಹಿತಿಯಾಗಿದೆ. ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ."
+    },
+    {
+      "question": "UPI ಮೂಲಕ ಹಣ ಪಾವತಿಸುವ ಮೊದಲು ಏನು ಮಾಡಬೇಕು?",
+      "options": [
+        "PIN ಹಂಚಿಕೊಳ್ಳಿ",
+        "ಸ್ವೀಕರಿಸುವವರು ಮತ್ತು ಮೊತ್ತ ಪರಿಶೀಲಿಸಿ",
+        "ಎಲ್ಲ ವಿನಂತಿಗಳನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಿ"
+      ],
+      "answer": 1,
+      "explanation": "ಪಾವತಿಗೆ ಅನುಮೋದಿಸುವ ಮೊದಲು ಹೆಸರು ಮತ್ತು ಮೊತ್ತ ಪರಿಶೀಲಿಸಿ."
+    },
+    {
+      "question": "ಫಿಶಿಂಗ್ ಎಂದರೇನು?",
+      "options": [
+        "ಕಂಪ್ಯೂಟರ್ ಆಟ",
+        "ಮಾಹಿತಿ ಕದಿಯಲು ಮೋಸ ಮಾಡುವ ವಿಧಾನ",
+        "ಕಡತದ ಪ್ರಕಾರ"
+      ],
+      "answer": 1,
+      "explanation": "ಫಿಶಿಂಗ್ ನಕಲಿ ಸಂದೇಶ ಅಥವಾ ವೆಬ್‌ಸೈಟ್ ಮೂಲಕ ಮಾಹಿತಿ ಕದಿಯಲು ಪ್ರಯತ್ನಿಸುತ್ತದೆ."
+    },
+    {
+      "question": "ಯಾವುದು ಉತ್ತಮ ಪಾಸ್‌ವರ್ಡ್ ಅಭ್ಯಾಸ?",
+      "options": [
+        "ಎಲ್ಲೆಡೆ ಒಂದೇ ಪಾಸ್‌ವರ್ಡ್",
+        "ಹೆಸರು ಮಾತ್ರ ಬಳಕೆ",
+        "ಉದ್ದವಾದ ವಿಭಿನ್ನ ಪಾಸ್‌ಫ್ರೇಸ್"
+      ],
+      "answer": 2,
+      "explanation": "ಉದ್ದವಾದ ಮತ್ತು ವಿಭಿನ್ನ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸಿ."
+    },
+    {
+      "question": "ಅನಿರೀಕ್ಷಿತ ಇಮೇಲ್ ಅಟ್ಯಾಚ್‌ಮೆಂಟ್ ಬಂದರೆ ಏನು ಮಾಡಬೇಕು?",
+      "options": [
+        "ತಕ್ಷಣ ತೆರೆಯಿರಿ",
+        "ಮೊದಲು ಕಳುಹಿಸಿದವರನ್ನು ಪರಿಶೀಲಿಸಿ",
+        "ಎಲ್ಲರಿಗೂ ಕಳುಹಿಸಿ"
+      ],
+      "answer": 1,
+      "explanation": "ಅಪರಿಚಿತ ಅಟ್ಯಾಚ್‌ಮೆಂಟ್ ಅಪಾಯಕಾರಿಯಾಗಿರಬಹುದು. ಮೊದಲು ಪರಿಶೀಲಿಸಿ."
+    }
+  ],
+  "Hindi": [
+    {
+      "question": "कौन-सी जानकारी किसी के साथ साझा नहीं करनी चाहिए?",
+      "options": [
+        "आपका OTP",
+        "सार्वजनिक वेबसाइट URL",
+        "कंप्यूटर ब्रांड"
+      ],
+      "answer": 0,
+      "explanation": "OTP निजी होता है। इसे किसी के साथ साझा न करें।"
+    },
+    {
+      "question": "UPI से भुगतान करने से पहले क्या करना चाहिए?",
+      "options": [
+        "PIN साझा करें",
+        "प्राप्तकर्ता और राशि जांचें",
+        "हर अनुरोध स्वीकार करें"
+      ],
+      "answer": 1,
+      "explanation": "भुगतान की पुष्टि से पहले नाम और राशि जांचें।"
+    },
+    {
+      "question": "फ़िशिंग क्या है?",
+      "options": [
+        "कंप्यूटर गेम",
+        "जानकारी चुराने के लिए धोखा देना",
+        "फाइल का प्रकार"
+      ],
+      "answer": 1,
+      "explanation": "फ़िशिंग नकली संदेश या वेबसाइट से जानकारी चुराने की कोशिश है।"
+    },
+    {
+      "question": "पासवर्ड की कौन-सी आदत सुरक्षित है?",
+      "options": [
+        "हर जगह एक पासवर्ड",
+        "केवल अपना नाम",
+        "लंबा और अलग पासफ्रेज"
+      ],
+      "answer": 2,
+      "explanation": "लंबे और अलग पासवर्ड का उपयोग करें।"
+    },
+    {
+      "question": "अनजान ईमेल अटैचमेंट मिलने पर क्या करें?",
+      "options": [
+        "तुरंत खोलें",
+        "पहले भेजने वाले की पुष्टि करें",
+        "सबको भेज दें"
+      ],
+      "answer": 1,
+      "explanation": "अनजान अटैचमेंट में नुकसानदायक सॉफ्टवेयर हो सकता है।"
+    }
+  ]
+}

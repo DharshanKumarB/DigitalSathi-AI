@@ -1,0 +1,303 @@
+{
+  "English": {
+    "welcome": "Welcome to DigitalSathi AI! Ask a question or choose a learning topic to improve your digital skills.",
+    "fallback": "I could not confidently identify that topic. Try asking about computers, internet, email, passwords, phishing, online fraud, or digital payments.",
+    "topics": [
+      {
+        "id": "computer",
+        "title": "Computer Fundamentals",
+        "keywords": [
+          "computer",
+          "keyboard",
+          "mouse",
+          "cpu",
+          "monitor",
+          "desktop",
+          "laptop",
+          "hardware",
+          "software"
+        ],
+        "summary": "A computer is an electronic device that accepts data, processes it according to instructions, stores information and produces output.",
+        "details": "Main parts include the CPU (processes instructions), monitor (displays output), keyboard and mouse (input devices), and storage (keeps files). Hardware means physical components; software means programs and applications.",
+        "safety": "Keep your operating system and applications updated. Install software only from trusted sources and lock your device when you step away."
+      },
+      {
+        "id": "internet",
+        "title": "Internet and Web Browsing",
+        "keywords": [
+          "internet",
+          "browser",
+          "website",
+          "url",
+          "search",
+          "wifi",
+          "wi-fi",
+          "web"
+        ],
+        "summary": "The internet connects computers and devices around the world. A web browser helps you visit websites and access online information.",
+        "details": "Use a trusted browser, check the website address before entering information, look for spelling mistakes in domain names, and avoid unexpected downloads. HTTPS encrypts the connection but does not automatically prove that a website is trustworthy.",
+        "safety": "Do not open suspicious links or downloads. Avoid entering personal details on unfamiliar websites. Use secure Wi-Fi and sign out on shared devices."
+      },
+      {
+        "id": "email",
+        "title": "Email and Digital Communication",
+        "keywords": [
+          "email",
+          "e-mail",
+          "gmail",
+          "attachment",
+          "inbox",
+          "message",
+          "communication"
+        ],
+        "summary": "Email is a digital service used to send and receive messages and files over the internet.",
+        "details": "Use a clear subject, check the recipient before sending, and attach only the intended files. Be cautious with unexpected attachments, urgent requests and messages asking for passwords or one-time passwords.",
+        "safety": "Never share your password or OTP by email. Verify unusual payment or account requests using a separate trusted contact method."
+      },
+      {
+        "id": "password",
+        "title": "Password Security",
+        "keywords": [
+          "password",
+          "passphrase",
+          "otp",
+          "two factor",
+          "2fa",
+          "authentication",
+          "login",
+          "account security"
+        ],
+        "summary": "A strong, unique password helps protect an online account from unauthorized access.",
+        "details": "Use a long passphrase that is difficult to guess. Do not reuse the same password across important accounts. Enable multi-factor authentication where available and never share an OTP.",
+        "safety": "A genuine support agent should not ask you to reveal your password or OTP. If you suspect compromise, change the password from the official website or app and review account sessions."
+      },
+      {
+        "id": "phishing",
+        "title": "Phishing and Online Fraud",
+        "keywords": [
+          "phishing",
+          "fraud",
+          "scam",
+          "fake link",
+          "fake website",
+          "cybercrime",
+          "online fraud",
+          "suspicious message"
+        ],
+        "summary": "Phishing is an attempt to trick people into revealing sensitive information or sending money by pretending to be a trusted person or organization.",
+        "details": "Warning signs include unexpected urgency, prizes you did not enter to win, requests for OTPs, unusual payment instructions, suspicious links and sender addresses that do not match the claimed organization.",
+        "safety": "Do not click suspicious links, install unknown apps or share OTPs. Verify through the official app or website. In India, report cybercrime at cybercrime.gov.in or call the national cybercrime helpline 1930 for financial cyber fraud."
+      },
+      {
+        "id": "payments",
+        "title": "Safe Digital Payments",
+        "keywords": [
+          "payment",
+          "upi",
+          "digital payment",
+          "qr",
+          "qr code",
+          "banking",
+          "transaction",
+          "online banking"
+        ],
+        "summary": "Digital payments allow people to transfer money electronically using services such as UPI and online banking.",
+        "details": "Check the receiver's name and amount before approving a transaction. A UPI PIN is used to authorize sending money; you do not need to enter it to receive money. Scan QR codes only when you understand the payment request.",
+        "safety": "Never share your UPI PIN, card PIN, CVV or OTP. Do not approve collect requests you do not recognize. Contact your bank through its official channel if a transaction looks suspicious."
+      }
+    ]
+  },
+  "Kannada": {
+    "welcome": "ಡಿಜಿಟಲ್‌ಸಾಥಿ AI ಗೆ ಸ್ವಾಗತ! ಡಿಜಿಟಲ್ ಕೌಶಲ್ಯಗಳನ್ನು ಕಲಿಯಲು ಪ್ರಶ್ನೆ ಕೇಳಿ ಅಥವಾ ಪಾಠದ ವಿಷಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+    "fallback": "ಈ ಪ್ರಶ್ನೆಯ ವಿಷಯವನ್ನು ಗುರುತಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಕಂಪ್ಯೂಟರ್, ಇಂಟರ್ನೆಟ್, ಇಮೇಲ್, ಪಾಸ್‌ವರ್ಡ್, ಫಿಶಿಂಗ್ ಅಥವಾ ಡಿಜಿಟಲ್ ಪಾವತಿ ಕುರಿತು ಕೇಳಿ.",
+    "topics": [
+      {
+        "id": "computer",
+        "title": "ಕಂಪ್ಯೂಟರ್ ಮೂಲಭೂತಗಳು",
+        "keywords": [
+          "ಕಂಪ್ಯೂಟರ್",
+          "ಕೀಬೋರ್ಡ್",
+          "ಮೌಸ್",
+          "ಸಿಪಿಯು",
+          "ಮಾನಿಟರ್",
+          "ಸಾಫ್ಟ್‌ವೇರ್",
+          "ಹಾರ್ಡ್‌ವೇರ್"
+        ],
+        "summary": "ಕಂಪ್ಯೂಟರ್ ಒಂದು ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಾಧನ. ಇದು ಮಾಹಿತಿಯನ್ನು ಸ್ವೀಕರಿಸಿ, ಸೂಚನೆಗಳ ಪ್ರಕಾರ ಸಂಸ್ಕರಿಸಿ, ಸಂಗ್ರಹಿಸಿ ಫಲಿತಾಂಶ ನೀಡುತ್ತದೆ.",
+        "details": "ಮುಖ್ಯ ಭಾಗಗಳು CPU, ಮಾನಿಟರ್, ಕೀಬೋರ್ಡ್, ಮೌಸ್ ಮತ್ತು ಸಂಗ್ರಹಣಾ ಸಾಧನಗಳು. ಹಾರ್ಡ್‌ವೇರ್ ಎಂದರೆ ಭೌತಿಕ ಭಾಗಗಳು; ಸಾಫ್ಟ್‌ವೇರ್ ಎಂದರೆ ಪ್ರೋಗ್ರಾಂಗಳು ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್‌ಗಳು.",
+        "safety": "ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ನವೀಕರಿಸಿ. ವಿಶ್ವಾಸಾರ್ಹ ಮೂಲಗಳಿಂದ ಮಾತ್ರ ಸಾಫ್ಟ್‌ವೇರ್ ಸ್ಥಾಪಿಸಿ."
+      },
+      {
+        "id": "internet",
+        "title": "ಇಂಟರ್ನೆಟ್ ಮತ್ತು ವೆಬ್ ಬ್ರೌಸಿಂಗ್",
+        "keywords": [
+          "ಇಂಟರ್ನೆಟ್",
+          "ಬ್ರೌಸರ್",
+          "ವೆಬ್‌ಸೈಟ್",
+          "ವೆಬ್",
+          "ವೈಫೈ",
+          "ಹುಡುಕಾಟ"
+        ],
+        "summary": "ಇಂಟರ್ನೆಟ್ ಜಗತ್ತಿನಾದ್ಯಂತ ಕಂಪ್ಯೂಟರ್ ಮತ್ತು ಸಾಧನಗಳನ್ನು ಸಂಪರ್ಕಿಸುತ್ತದೆ. ಬ್ರೌಸರ್ ಮೂಲಕ ವೆಬ್‌ಸೈಟ್‌ಗಳನ್ನು ತೆರೆಯಬಹುದು.",
+        "details": "ವೆಬ್‌ಸೈಟ್ ವಿಳಾಸವನ್ನು ಪರಿಶೀಲಿಸಿ. ತಪ್ಪು ಅಕ್ಷರಗಳಿರುವ ಡೊಮೇನ್‌ಗಳು ಮತ್ತು ಅನಿರೀಕ್ಷಿತ ಡೌನ್‌ಲೋಡ್‌ಗಳ ಬಗ್ಗೆ ಎಚ್ಚರಿಕೆಯಿಂದಿರಿ. HTTPS ಸಂಪರ್ಕವನ್ನು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡುತ್ತದೆ, ಆದರೆ ವೆಬ್‌ಸೈಟ್ ಖಂಡಿತ ಸುರಕ್ಷಿತವೆಂದು ಖಚಿತಪಡಿಸುವುದಿಲ್ಲ.",
+        "safety": "ಅಪರಿಚಿತ ಲಿಂಕ್‌ಗಳನ್ನು ತೆರೆಯಬೇಡಿ. ಸಾರ್ವಜನಿಕ ಸಾಧನಗಳಲ್ಲಿ ಕೆಲಸ ಮುಗಿದ ನಂತರ ಖಾತೆಯಿಂದ ಲಾಗ್‌ಔಟ್ ಮಾಡಿ."
+      },
+      {
+        "id": "email",
+        "title": "ಇಮೇಲ್ ಮತ್ತು ಡಿಜಿಟಲ್ ಸಂವಹನ",
+        "keywords": [
+          "ಇಮೇಲ್",
+          "ಜಿಮೇಲ್",
+          "ಸಂದೇಶ",
+          "ಅಟ್ಯಾಚ್‌ಮೆಂಟ್",
+          "ಮಿಂಚಂಚೆ"
+        ],
+        "summary": "ಇಮೇಲ್ ಇಂಟರ್ನೆಟ್ ಮೂಲಕ ಸಂದೇಶಗಳು ಮತ್ತು ಕಡತಗಳನ್ನು ಕಳುಹಿಸಲು ಹಾಗೂ ಸ್ವೀಕರಿಸಲು ಬಳಸುವ ಸೇವೆಯಾಗಿದೆ.",
+        "details": "ವಿಷಯವನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಬರೆಯಿರಿ, ಸ್ವೀಕರಿಸುವವರ ವಿಳಾಸ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಸರಿಯಾದ ಕಡತವನ್ನೇ ಜೋಡಿಸಿ. ಅಪರಿಚಿತ ಅಟ್ಯಾಚ್‌ಮೆಂಟ್‌ಗಳನ್ನು ತೆರೆಯಬೇಡಿ.",
+        "safety": "ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ OTP ಅನ್ನು ಇಮೇಲ್ ಮೂಲಕ ಯಾರಿಗೂ ನೀಡಬೇಡಿ. ಅನುಮಾನಾಸ್ಪದ ವಿನಂತಿಯನ್ನು ಅಧಿಕೃತ ಮಾರ್ಗದಿಂದ ಪರಿಶೀಲಿಸಿ."
+      },
+      {
+        "id": "password",
+        "title": "ಪಾಸ್‌ವರ್ಡ್ ಸುರಕ್ಷತೆ",
+        "keywords": [
+          "ಪಾಸ್‌ವರ್ಡ್",
+          "ಒಟಿಪಿ",
+          "otp",
+          "ಲಾಗಿನ್",
+          "ಖಾತೆ",
+          "2fa"
+        ],
+        "summary": "ಬಲವಾದ ಮತ್ತು ವಿಭಿನ್ನ ಪಾಸ್‌ವರ್ಡ್ ಆನ್‌ಲೈನ್ ಖಾತೆಯನ್ನು ಅನಧಿಕೃತ ಪ್ರವೇಶದಿಂದ ರಕ್ಷಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+        "details": "ಉದ್ದವಾದ, ಊಹಿಸಲು ಕಷ್ಟವಾದ ಪಾಸ್‌ಫ್ರೇಸ್ ಬಳಸಿ. ಒಂದೇ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಹಲವು ಖಾತೆಗಳಿಗೆ ಬಳಸಬೇಡಿ. ಸಾಧ್ಯವಾದಲ್ಲಿ ಬಹುಹಂತದ ದೃಢೀಕರಣವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ.",
+        "safety": "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ OTP ಅನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಖಾತೆ ಅಪಾಯದಲ್ಲಿದೆ ಎಂದು ಕಂಡುಬಂದರೆ ಅಧಿಕೃತ ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲಿ ಪಾಸ್‌ವರ್ಡ್ ಬದಲಾಯಿಸಿ."
+      },
+      {
+        "id": "phishing",
+        "title": "ಫಿಶಿಂಗ್ ಮತ್ತು ಆನ್‌ಲೈನ್ ವಂಚನೆ",
+        "keywords": [
+          "ಫಿಶಿಂಗ್",
+          "ವಂಚನೆ",
+          "ಸೈಬರ್ ಅಪರಾಧ",
+          "ನಕಲಿ ಲಿಂಕ್",
+          "ನಕಲಿ ವೆಬ್‌ಸೈಟ್",
+          "ಮೋಸ"
+        ],
+        "summary": "ಫಿಶಿಂಗ್ ಎಂದರೆ ನಂಬಿಕಸ್ಥ ಸಂಸ್ಥೆಯಂತೆ ನಟಿಸಿ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ಅಥವಾ ಹಣವನ್ನು ಪಡೆಯಲು ಮಾಡುವ ಮೋಸದ ಪ್ರಯತ್ನ.",
+        "details": "ತಕ್ಷಣ ಕ್ರಮ ಕೈಗೊಳ್ಳುವಂತೆ ಒತ್ತಾಯಿಸುವ ಸಂದೇಶಗಳು, ಬಹುಮಾನ ಆಮಿಷಗಳು, OTP ಕೇಳುವುದು ಮತ್ತು ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು ಎಚ್ಚರಿಕೆಯ ಸೂಚನೆಗಳಾಗಿವೆ.",
+        "safety": "ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್ ತೆರೆಯಬೇಡಿ ಮತ್ತು OTP ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಭಾರತದಲ್ಲಿ cybercrime.gov.in ಮೂಲಕ ದೂರು ನೀಡಿ ಅಥವಾ ಹಣಕಾಸು ಸೈಬರ್ ವಂಚನೆಗೆ 1930 ಗೆ ಕರೆಮಾಡಿ."
+      },
+      {
+        "id": "payments",
+        "title": "ಸುರಕ್ಷಿತ ಡಿಜಿಟಲ್ ಪಾವತಿಗಳು",
+        "keywords": [
+          "ಪಾವತಿ",
+          "ಯುಪಿಐ",
+          "upi",
+          "ಕ್ಯೂಆರ್",
+          "ಬ್ಯಾಂಕಿಂಗ್",
+          "ವಹಿವಾಟು"
+        ],
+        "summary": "UPI ಮತ್ತು ಆನ್‌ಲೈನ್ ಬ್ಯಾಂಕಿಂಗ್ ಮೂಲಕ ಹಣವನ್ನು ಎಲೆಕ್ಟ್ರಾನಿಕ್ ರೀತಿಯಲ್ಲಿ ವರ್ಗಾಯಿಸಬಹುದು.",
+        "details": "ವಹಿವಾಟು ಮಾಡುವ ಮೊದಲು ಸ್ವೀಕರಿಸುವವರ ಹೆಸರು ಮತ್ತು ಮೊತ್ತ ಪರಿಶೀಲಿಸಿ. ಹಣ ಕಳುಹಿಸಲು UPI PIN ಅಗತ್ಯ; ಹಣ ಸ್ವೀಕರಿಸಲು PIN ನಮೂದಿಸುವ ಅಗತ್ಯವಿಲ್ಲ.",
+        "safety": "UPI PIN, ಕಾರ್ಡ್ PIN, CVV ಅಥವಾ OTP ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಪರಿಚಯವಿಲ್ಲದ ಹಣ ಸ್ವೀಕರಿಸುವ ವಿನಂತಿಯನ್ನು ಅನುಮೋದಿಸಬೇಡಿ."
+      }
+    ]
+  },
+  "Hindi": {
+    "welcome": "DigitalSathi AI में आपका स्वागत है! डिजिटल कौशल सीखने के लिए प्रश्न पूछें या कोई विषय चुनें।",
+    "fallback": "मैं इस प्रश्न का विषय पहचान नहीं पाया। कंप्यूटर, इंटरनेट, ईमेल, पासवर्ड, फ़िशिंग या डिजिटल भुगतान के बारे में पूछें।",
+    "topics": [
+      {
+        "id": "computer",
+        "title": "कंप्यूटर की मूल बातें",
+        "keywords": [
+          "कंप्यूटर",
+          "कीबोर्ड",
+          "माउस",
+          "सीपीयू",
+          "मॉनिटर",
+          "हार्डवेयर",
+          "सॉफ्टवेयर"
+        ],
+        "summary": "कंप्यूटर एक इलेक्ट्रॉनिक उपकरण है जो डेटा लेता है, निर्देशों के अनुसार उसे प्रोसेस करता है, जानकारी संग्रहीत करता है और परिणाम देता है।",
+        "details": "मुख्य भागों में CPU, मॉनिटर, कीबोर्ड, माउस और स्टोरेज शामिल हैं। हार्डवेयर भौतिक भाग हैं और सॉफ्टवेयर प्रोग्राम तथा एप्लिकेशन हैं।",
+        "safety": "ऑपरेटिंग सिस्टम और ऐप अपडेट रखें। सॉफ्टवेयर केवल भरोसेमंद स्रोतों से इंस्टॉल करें।"
+      },
+      {
+        "id": "internet",
+        "title": "इंटरनेट और वेब ब्राउज़िंग",
+        "keywords": [
+          "इंटरनेट",
+          "ब्राउज़र",
+          "वेबसाइट",
+          "यूआरएल",
+          "वाईफाई",
+          "सर्च"
+        ],
+        "summary": "इंटरनेट दुनिया भर के कंप्यूटर और उपकरणों को जोड़ता है। वेब ब्राउज़र की मदद से वेबसाइट खोली जाती हैं।",
+        "details": "वेबसाइट का पता ध्यान से जांचें। गलत वर्तनी वाले डोमेन और अनजान डाउनलोड से सावधान रहें। HTTPS कनेक्शन को एन्क्रिप्ट करता है, लेकिन वेबसाइट के भरोसेमंद होने की पूरी गारंटी नहीं देता।",
+        "safety": "संदिग्ध लिंक न खोलें। साझा डिवाइस पर काम पूरा होने के बाद लॉगआउट करें।"
+      },
+      {
+        "id": "email",
+        "title": "ईमेल और डिजिटल संचार",
+        "keywords": [
+          "ईमेल",
+          "जीमेल",
+          "अटैचमेंट",
+          "संदेश",
+          "इनबॉक्स"
+        ],
+        "summary": "ईमेल इंटरनेट के माध्यम से संदेश और फाइल भेजने तथा प्राप्त करने की सेवा है।",
+        "details": "स्पष्ट विषय लिखें, प्राप्तकर्ता का पता जांचें और सही फाइल ही जोड़ें। अनजान अटैचमेंट खोलने से बचें।",
+        "safety": "ईमेल पर अपना पासवर्ड या OTP किसी को न बताएं। असामान्य अनुरोध को अलग भरोसेमंद माध्यम से जांचें।"
+      },
+      {
+        "id": "password",
+        "title": "पासवर्ड सुरक्षा",
+        "keywords": [
+          "पासवर्ड",
+          "ओटीपी",
+          "otp",
+          "लॉगिन",
+          "खाता",
+          "2fa"
+        ],
+        "summary": "मजबूत और अलग पासवर्ड ऑनलाइन खाते को अनधिकृत पहुंच से बचाने में मदद करता है।",
+        "details": "लंबा और अनुमान लगाना कठिन पासफ्रेज इस्तेमाल करें। एक ही पासवर्ड कई खातों पर न रखें। उपलब्ध होने पर मल्टी-फैक्टर ऑथेंटिकेशन चालू करें।",
+        "safety": "पासवर्ड या OTP किसी के साथ साझा न करें। खाते पर संदेह हो तो आधिकारिक ऐप या वेबसाइट से पासवर्ड बदलें।"
+      },
+      {
+        "id": "phishing",
+        "title": "फ़िशिंग और ऑनलाइन धोखाधड़ी",
+        "keywords": [
+          "फिशिंग",
+          "फ़िशिंग",
+          "धोखाधड़ी",
+          "फ्रॉड",
+          "नकली लिंक",
+          "साइबर अपराध",
+          "ठगी"
+        ],
+        "summary": "फ़िशिंग में अपराधी भरोसेमंद व्यक्ति या संस्था बनकर संवेदनशील जानकारी या पैसे लेने की कोशिश करते हैं।",
+        "details": "जल्दी कार्रवाई का दबाव, अनजान इनाम, OTP मांगना, संदिग्ध लिंक और गलत प्रेषक पता चेतावनी के संकेत हैं।",
+        "safety": "संदिग्ध लिंक न खोलें और OTP साझा न करें। भारत में cybercrime.gov.in पर शिकायत करें या वित्तीय साइबर धोखाधड़ी के लिए 1930 पर कॉल करें।"
+      },
+      {
+        "id": "payments",
+        "title": "सुरक्षित डिजिटल भुगतान",
+        "keywords": [
+          "भुगतान",
+          "यूपीआई",
+          "upi",
+          "क्यूआर",
+          "बैंकिंग",
+          "लेनदेन"
+        ],
+        "summary": "UPI और ऑनलाइन बैंकिंग से इलेक्ट्रॉनिक तरीके से पैसे भेजे जा सकते हैं।",
+        "details": "भुगतान से पहले प्राप्तकर्ता का नाम और राशि जांचें। पैसे भेजने के लिए UPI PIN लगता है; पैसे प्राप्त करने के लिए PIN डालने की जरूरत नहीं होती।",
+        "safety": "UPI PIN, कार्ड PIN, CVV या OTP साझा न करें। अनजान collect request स्वीकार न करें।"
+      }
+    ]
+  }
+}
