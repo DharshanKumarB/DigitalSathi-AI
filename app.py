@@ -1,8 +1,8 @@
 import streamlit as st
-from modules.chatbot import answer_question
-from modules.learning import render_learning
-from modules.quiz import render_quiz
-from utils.language import LANGUAGES, load_language_content
+from chatbot import answer_question
+from learning import render_learning
+from quiz import render_quiz
+from language import LANGUAGES, load_language_content
 
 st.set_page_config(page_title="DigitalSathi AI", page_icon="🌐", layout="centered")
 st.title("🌐 DigitalSathi AI")
