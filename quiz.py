@@ -3,7 +3,7 @@ import os
 import streamlit as st
 
 def render_quiz(language):
-    data_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data", "quiz_questions.json")
+    data_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "quiz_questions.json")
     with open(data_path, "r", encoding="utf-8") as file:
         all_questions = json.load(file)
     questions = all_questions.get(language, all_questions["English"])
