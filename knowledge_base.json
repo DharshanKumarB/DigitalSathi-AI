@@ -1,25 +1,17 @@
 {
   "English": {
     "welcome": "Welcome to DigitalSathi AI! Ask a question or choose a learning topic to improve your digital skills.",
-    "fallback": "I could not confidently identify that topic. Try asking about computers, internet, email, passwords, phishing, online fraud, or digital payments.",
+    "fallback": "I could not confidently identify that topic. Try asking about computers, internet, email, passwords, online fraud, digital payments, privacy, or mobile safety.",
     "topics": [
       {
         "id": "computer",
         "title": "Computer Fundamentals",
         "keywords": [
-          "computer",
-          "keyboard",
-          "mouse",
-          "cpu",
-          "monitor",
-          "desktop",
-          "laptop",
-          "hardware",
-          "software"
+          "computer"
         ],
-        "summary": "A computer is an electronic device that accepts data, processes it according to instructions, stores information and produces output.",
-        "details": "Main parts include the CPU (processes instructions), monitor (displays output), keyboard and mouse (input devices), and storage (keeps files). Hardware means physical components; software means programs and applications.",
-        "safety": "Keep your operating system and applications updated. Install software only from trusted sources and lock your device when you step away."
+        "summary": "A computer accepts data, processes it, stores information and produces output.",
+        "details": "The CPU processes instructions. Keyboard and mouse are input devices; the monitor is an output device. Hardware means physical parts and software means programs.",
+        "safety": "Keep your operating system and apps updated. Install software only from trusted sources."
       },
       {
         "id": "internet",
@@ -32,11 +24,12 @@
           "search",
           "wifi",
           "wi-fi",
-          "web"
+          "web",
+          "webpage"
         ],
-        "summary": "The internet connects computers and devices around the world. A web browser helps you visit websites and access online information.",
-        "details": "Use a trusted browser, check the website address before entering information, look for spelling mistakes in domain names, and avoid unexpected downloads. HTTPS encrypts the connection but does not automatically prove that a website is trustworthy.",
-        "safety": "Do not open suspicious links or downloads. Avoid entering personal details on unfamiliar websites. Use secure Wi-Fi and sign out on shared devices."
+        "summary": "The internet connects devices worldwide. A browser lets you visit websites and access online information.",
+        "details": "Check website addresses carefully. HTTPS encrypts a connection but does not guarantee that a website is trustworthy. Avoid unexpected downloads.",
+        "safety": "Do not open suspicious links or enter personal details on unfamiliar websites."
       },
       {
         "id": "email",
@@ -48,11 +41,14 @@
           "attachment",
           "inbox",
           "message",
-          "communication"
+          "communication",
+          "cc",
+          "bcc",
+          "spam"
         ],
-        "summary": "Email is a digital service used to send and receive messages and files over the internet.",
-        "details": "Use a clear subject, check the recipient before sending, and attach only the intended files. Be cautious with unexpected attachments, urgent requests and messages asking for passwords or one-time passwords.",
-        "safety": "Never share your password or OTP by email. Verify unusual payment or account requests using a separate trusted contact method."
+        "summary": "Email sends and receives messages and files over the internet.",
+        "details": "Use a clear subject and check the recipient. CC shows copied recipients; BCC hides their addresses from other recipients.",
+        "safety": "Never share passwords or OTPs by email. Be careful with unexpected attachments."
       },
       {
         "id": "password",
@@ -60,16 +56,16 @@
         "keywords": [
           "password",
           "passphrase",
-          "otp",
           "two factor",
           "2fa",
           "authentication",
           "login",
-          "account security"
+          "account security",
+          "mfa"
         ],
         "summary": "A strong, unique password helps protect an online account from unauthorized access.",
-        "details": "Use a long passphrase that is difficult to guess. Do not reuse the same password across important accounts. Enable multi-factor authentication where available and never share an OTP.",
-        "safety": "A genuine support agent should not ask you to reveal your password or OTP. If you suspect compromise, change the password from the official website or app and review account sessions."
+        "details": "Use a long passphrase and do not reuse passwords. Multi-factor authentication adds another verification step.",
+        "safety": "Never share your password or OTP. Change a compromised password through the official app or website."
       },
       {
         "id": "phishing",
@@ -82,11 +78,13 @@
           "fake website",
           "cybercrime",
           "online fraud",
-          "suspicious message"
+          "suspicious message",
+          "identity theft",
+          "smishing"
         ],
-        "summary": "Phishing is an attempt to trick people into revealing sensitive information or sending money by pretending to be a trusted person or organization.",
-        "details": "Warning signs include unexpected urgency, prizes you did not enter to win, requests for OTPs, unusual payment instructions, suspicious links and sender addresses that do not match the claimed organization.",
-        "safety": "Do not click suspicious links, install unknown apps or share OTPs. Verify through the official app or website. In India, report cybercrime at cybercrime.gov.in or call the national cybercrime helpline 1930 for financial cyber fraud."
+        "summary": "Phishing tricks people into revealing sensitive information or sending money by pretending to be trusted.",
+        "details": "Warning signs include urgency, unexpected prizes, OTP requests and suspicious links. Smishing is phishing by SMS.",
+        "safety": "Do not click suspicious links or share OTPs. In India report cybercrime at cybercrime.gov.in or call 1930 for financial cyber fraud."
       },
       {
         "id": "payments",
@@ -95,21 +93,701 @@
           "payment",
           "upi",
           "digital payment",
-          "qr",
-          "qr code",
           "banking",
           "transaction",
-          "online banking"
+          "online banking",
+          "collect request"
         ],
-        "summary": "Digital payments allow people to transfer money electronically using services such as UPI and online banking.",
-        "details": "Check the receiver's name and amount before approving a transaction. A UPI PIN is used to authorize sending money; you do not need to enter it to receive money. Scan QR codes only when you understand the payment request.",
-        "safety": "Never share your UPI PIN, card PIN, CVV or OTP. Do not approve collect requests you do not recognize. Contact your bank through its official channel if a transaction looks suspicious."
+        "summary": "Digital payments transfer money electronically using services such as UPI and online banking.",
+        "details": "Check the receiver and amount before paying. A UPI PIN authorizes sending money; it is not needed to receive money.",
+        "safety": "Never share UPI PIN, card PIN, CVV or OTP. Reject unknown collect requests."
+      },
+      {
+        "id": "mobile",
+        "title": "Smartphone and Mobile Safety",
+        "keywords": [
+          "smartphone",
+          "mobile phone",
+          "android",
+          "iphone",
+          "app",
+          "application",
+          "screen lock",
+          "permissions",
+          "apk"
+        ],
+        "summary": "A smartphone runs apps and connects to the internet for communication and services.",
+        "details": "Install apps from official stores and review permissions before allowing access.",
+        "safety": "Use a screen lock. Avoid unknown APK files and unnecessary permissions."
+      },
+      {
+        "id": "social",
+        "title": "Social Media Safety",
+        "keywords": [
+          "social media",
+          "instagram",
+          "facebook",
+          "whatsapp",
+          "profile",
+          "post",
+          "friend request",
+          "privacy settings"
+        ],
+        "summary": "Social media platforms let people communicate and share content.",
+        "details": "Review who can see your posts. Verify friend requests and think before sharing personal details.",
+        "safety": "Do not share your address or live location publicly. Block and report abusive accounts."
+      },
+      {
+        "id": "privacy",
+        "title": "Personal Data and Privacy",
+        "keywords": [
+          "privacy",
+          "personal data",
+          "data protection",
+          "location sharing",
+          "tracking",
+          "cookies",
+          "digital footprint",
+          "data leak",
+          "personal information"
+        ],
+        "summary": "Personal data is information that can identify or describe a person.",
+        "details": "A digital footprint is the trail created by online activity. Review app permissions and privacy settings.",
+        "safety": "Share only necessary information. Do not post identity documents publicly."
+      },
+      {
+        "id": "malware",
+        "title": "Malware and Antivirus",
+        "keywords": [
+          "malware",
+          "virus",
+          "computer virus",
+          "ransomware",
+          "spyware",
+          "trojan",
+          "antivirus",
+          "malicious software"
+        ],
+        "summary": "Malware is software designed to damage devices or steal information.",
+        "details": "Viruses, ransomware, spyware and Trojans are types of malware. Antivirus can help detect threats.",
+        "safety": "Avoid unknown attachments and pirated software. Keep your device updated and back up files."
+      },
+      {
+        "id": "wifi",
+        "title": "Wi-Fi and Network Safety",
+        "keywords": [
+          "public wifi",
+          "hotspot",
+          "router",
+          "network",
+          "wireless network",
+          "bluetooth",
+          "wifi password",
+          "secure wifi"
+        ],
+        "summary": "Wi-Fi connects devices wirelessly to a local network and often to the internet.",
+        "details": "Use WPA2 or WPA3 security when available and change default router credentials.",
+        "safety": "Avoid sensitive transactions on untrusted public Wi-Fi and beware of fake hotspots."
+      },
+      {
+        "id": "government",
+        "title": "Digital Government Services",
+        "keywords": [
+          "digilocker",
+          "aadhaar",
+          "umang",
+          "government service",
+          "digital document",
+          "mygov",
+          "e governance",
+          "government portal"
+        ],
+        "summary": "Digital government services help citizens access selected public services and documents online.",
+        "details": "DigiLocker stores digital documents and UMANG provides access to various government services. Use official portals.",
+        "safety": "Do not share OTPs or identity details with callers claiming to be officials."
+      },
+      {
+        "id": "cloud",
+        "title": "Cloud Storage and File Sharing",
+        "keywords": [
+          "cloud storage",
+          "google drive",
+          "onedrive",
+          "dropbox",
+          "upload",
+          "file sharing",
+          "backup",
+          "shared folder"
+        ],
+        "summary": "Cloud storage saves files on remote servers so they can be accessed online.",
+        "details": "Choose viewer or editor permissions carefully when sharing files. Keep backups of important files.",
+        "safety": "Do not make sensitive files public. Share links only with intended people."
+      },
+      {
+        "id": "video",
+        "title": "Online Meetings and Video Calls",
+        "keywords": [
+          "video call",
+          "online meeting",
+          "zoom",
+          "google meet",
+          "microsoft teams",
+          "mute",
+          "camera",
+          "screen sharing"
+        ],
+        "summary": "Online meeting tools support communication through audio, video and screen sharing.",
+        "details": "Join using a trusted meeting link. Check your microphone and close private documents before screen sharing.",
+        "safety": "Do not share meeting links publicly or display private notifications while presenting."
+      },
+      {
+        "id": "shopping",
+        "title": "Safe Online Shopping",
+        "keywords": [
+          "online shopping",
+          "e commerce",
+          "shopping website",
+          "order",
+          "delivery",
+          "return policy",
+          "refund",
+          "seller rating",
+          "shopping scam"
+        ],
+        "summary": "Online shopping lets customers select products and place orders through websites or apps.",
+        "details": "Check seller reputation, product details, total cost and return policy. Keep order confirmations.",
+        "safety": "Avoid unrealistic offers. Never share OTPs with callers claiming to process a refund."
+      },
+      {
+        "id": "banking",
+        "title": "Banking and ATM Safety",
+        "keywords": [
+          "atm",
+          "debit card",
+          "credit card",
+          "cvv",
+          "card pin",
+          "bank account",
+          "net banking",
+          "bank statement",
+          "bank fraud"
+        ],
+        "summary": "Digital banking provides account services through ATMs, mobile apps and internet banking.",
+        "details": "Protect your card and PIN. Check bank statements. CVV is a card security code and must remain private.",
+        "safety": "Cover the keypad at an ATM. Report a lost card to your bank immediately."
+      },
+      {
+        "id": "backup",
+        "title": "Data Backup and Recovery",
+        "keywords": [
+          "backup",
+          "data backup",
+          "restore",
+          "recovery",
+          "external drive",
+          "lost files"
+        ],
+        "summary": "A backup is an extra copy of data that can be restored if the original is lost.",
+        "details": "Keep copies of important files on an external drive or trusted cloud service. Test that backups open correctly.",
+        "safety": "Disconnect backup drives when not in use and secure your cloud account."
+      },
+      {
+        "id": "accessibility",
+        "title": "Digital Accessibility",
+        "keywords": [
+          "accessibility",
+          "screen reader",
+          "voice typing",
+          "text to speech",
+          "speech to text",
+          "magnifier",
+          "captions",
+          "assistive technology"
+        ],
+        "summary": "Digital accessibility makes devices and websites easier for people with different abilities to use.",
+        "details": "Screen readers read on-screen text. Captions show spoken words and voice typing converts speech to text.",
+        "safety": "Use accessibility features from trusted device settings and protect information on shared devices."
+      },
+      {
+        "id": "ai",
+        "title": "Artificial Intelligence Awareness",
+        "keywords": [
+          "artificial intelligence",
+          "ai",
+          "chatgpt",
+          "generative ai",
+          "machine learning",
+          "ai chatbot",
+          "prompt",
+          "deepfake",
+          "chatbot"
+        ],
+        "summary": "Artificial intelligence is technology that can recognize patterns, generate content and assist with tasks.",
+        "details": "Generative AI can create text and images. AI can make mistakes, so verify important information. Deepfakes are manipulated or AI-generated media.",
+        "safety": "Do not enter passwords or private records into AI tools. Verify suspicious audio and images."
+      },
+      {
+        "id": "learning",
+        "title": "Digital Learning and Online Courses",
+        "keywords": [
+          "online learning",
+          "e learning",
+          "online course",
+          "learning platform",
+          "digital classroom",
+          "tutorial",
+          "educational video",
+          "assignment upload",
+          "learning app"
+        ],
+        "summary": "Digital learning uses websites, apps and online resources to support education.",
+        "details": "Learners can watch lessons, read materials, submit assignments and take quizzes online. Check course details before enrolling.",
+        "safety": "Use trusted learning platforms and avoid suspicious payment links."
+      },
+      {
+        "id": "desktop",
+        "title": "Desktop Computer",
+        "keywords": [
+          "desktop",
+          "desktop computer",
+          "pc tower"
+        ],
+        "summary": "A desktop computer is a personal computer designed to stay at a desk or fixed location. It commonly has a separate monitor, keyboard, mouse and system unit.",
+        "details": "The system unit contains key components such as the processor, memory and storage. Desktops are often easier to upgrade than many laptops.",
+        "safety": "Keep the computer ventilated, lock it when away and shut it down properly."
+      },
+      {
+        "id": "keyboard",
+        "title": "Keyboard",
+        "keywords": [
+          "keyboard",
+          "keys",
+          "typing device"
+        ],
+        "summary": "A keyboard is an input device used to type letters, numbers and commands into a computer.",
+        "details": "Common keys include letter keys, number keys, Enter, Spacebar, Backspace, Shift and Ctrl. Keyboard shortcuts can help perform tasks faster.",
+        "safety": "Keep liquids away and do not share sensitive information when someone may be watching your screen."
+      },
+      {
+        "id": "mouse",
+        "title": "Computer Mouse",
+        "keywords": [
+          "computer mouse",
+          "mouse pointer",
+          "cursor device"
+        ],
+        "summary": "A computer mouse is a pointing input device used to move the pointer, select items, click buttons and scroll pages.",
+        "details": "The left button usually selects, the right button opens a context menu, and the scroll wheel moves through a page.",
+        "safety": "Keep the mouse clean and avoid clicking unknown pop-ups or suspicious download buttons."
+      },
+      {
+        "id": "cpu",
+        "title": "CPU",
+        "keywords": [
+          "cpu",
+          "central processing unit",
+          "processor"
+        ],
+        "summary": "The CPU, or Central Processing Unit, executes program instructions and performs calculations. It is often called the brain of the computer.",
+        "details": "The CPU works with memory and other components to run applications. Its performance depends on factors such as architecture, cores and clock speed.",
+        "safety": "Keep vents clear and avoid blocking airflow so the processor does not overheat."
+      },
+      {
+        "id": "monitor",
+        "title": "Monitor",
+        "keywords": [
+          "monitor",
+          "computer display",
+          "screen display"
+        ],
+        "summary": "A monitor is an output device that displays text, images, videos and other information from a computer.",
+        "details": "Monitors are available in different sizes and resolutions. Resolution describes how many pixels are used to display an image.",
+        "safety": "Adjust brightness for comfort and take regular breaks during long screen sessions."
+      },
+      {
+        "id": "laptop",
+        "title": "Laptop Computer",
+        "keywords": [
+          "laptop",
+          "notebook computer",
+          "portable computer"
+        ],
+        "summary": "A laptop is a portable personal computer with a built-in screen, keyboard, pointing device and rechargeable battery.",
+        "details": "It can run on battery or a power adapter and is designed to be carried between places.",
+        "safety": "Use the correct charger, keep liquids away and avoid using it on soft surfaces that block ventilation."
+      },
+      {
+        "id": "hardware",
+        "title": "Computer Hardware",
+        "keywords": [
+          "hardware",
+          "computer components",
+          "physical computer parts"
+        ],
+        "summary": "Computer hardware means the physical parts of a computer that can be seen or touched.",
+        "details": "Examples include the CPU, monitor, keyboard, mouse, motherboard, memory and storage drive. Hardware works with software to perform tasks.",
+        "safety": "Do not open or repair powered equipment unless you are trained; unplug it before approved maintenance."
+      },
+      {
+        "id": "software",
+        "title": "Computer Software",
+        "keywords": [
+          "software",
+          "computer program",
+          "application software",
+          "system software"
+        ],
+        "summary": "Software is a set of programs and instructions that tells computer hardware what to do.",
+        "details": "Operating systems, web browsers, games and word processors are examples of software.",
+        "safety": "Install software from official or trusted sources and keep it updated."
+      },
+      {
+        "id": "printer",
+        "title": "Printer",
+        "keywords": [
+          "printer",
+          "printing device",
+          "printout"
+        ],
+        "summary": "A printer is an output device that produces a paper copy of digital text, images or documents.",
+        "details": "Common types include inkjet and laser printers. Before printing, check the page range, number of copies and printer destination.",
+        "safety": "Collect printed documents containing personal or financial information and do not leave them unattended."
+      },
+      {
+        "id": "operating_system",
+        "title": "Operating System",
+        "keywords": [
+          "operating system",
+          "os",
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "summary": "An operating system is system software that manages computer hardware, files, applications and user interaction.",
+        "details": "Examples include Windows, macOS, Linux, Android and iOS. It provides the environment in which apps run.",
+        "safety": "Install official updates because they often include important security fixes."
+      },
+      {
+        "id": "file_folder",
+        "title": "Files and Folders",
+        "keywords": [
+          "file",
+          "folder",
+          "directory",
+          "document file"
+        ],
+        "summary": "A file stores information such as a document, photo, video or spreadsheet. A folder helps organize files.",
+        "details": "Use meaningful names and create folders by subject or project. Common file extensions include .pdf, .docx, .jpg and .xlsx.",
+        "safety": "Keep important files backed up and avoid opening unexpected files from unknown senders."
+      },
+      {
+        "id": "screenshot",
+        "title": "Screenshot",
+        "keywords": [
+          "screenshot",
+          "screen capture",
+          "capture screen"
+        ],
+        "summary": "A screenshot is an image that captures what is currently visible on a device screen.",
+        "details": "Screenshots can help save instructions or report a technical problem. The method depends on the device and operating system.",
+        "safety": "Before sharing a screenshot, hide passwords, OTPs, account numbers, private messages and other personal details."
+      },
+      {
+        "id": "search_engine",
+        "title": "Search Engine",
+        "keywords": [
+          "search engine",
+          "google search",
+          "bing search",
+          "web search"
+        ],
+        "summary": "A search engine helps people find webpages and information on the internet using words or phrases.",
+        "details": "Enter specific search terms, compare information from reliable sources and check the publication date when facts may change.",
+        "safety": "Do not trust the first result automatically; sponsored results and misleading pages may appear."
+      },
+      {
+        "id": "download",
+        "title": "Downloading Files",
+        "keywords": [
+          "download",
+          "downloading",
+          "save from internet"
+        ],
+        "summary": "Downloading means copying a file from an online service or another computer to your device.",
+        "details": "After downloading, check the file name, type and source. Documents, images and installers may have different extensions.",
+        "safety": "Download only files you expected from trusted websites. Avoid unknown executable files and scan files when appropriate."
+      },
+      {
+        "id": "upload",
+        "title": "Uploading Files",
+        "keywords": [
+          "upload",
+          "uploading",
+          "attach file online"
+        ],
+        "summary": "Uploading means sending a file from your device to a website, cloud service or another computer.",
+        "details": "Examples include submitting an assignment, adding a profile photo or saving a document to cloud storage.",
+        "safety": "Check the destination and sharing permissions before uploading. Do not upload confidential files to public links."
+      },
+      {
+        "id": "browser_cache",
+        "title": "Browser Cache",
+        "keywords": [
+          "browser cache",
+          "cache",
+          "cached data"
+        ],
+        "summary": "Browser cache is temporary data such as images and page resources saved by a browser to help websites load faster.",
+        "details": "Clearing the cache can sometimes fix display or loading problems, but it may make websites load more slowly the next time.",
+        "safety": "Do not confuse cache with saved passwords. Review what you are deleting before clearing browser data."
+      },
+      {
+        "id": "qr_code",
+        "title": "QR Code",
+        "keywords": [
+          "qr code",
+          "qr",
+          "quick response code",
+          "scan qr"
+        ],
+        "summary": "A QR code is a two-dimensional barcode that can store information such as a website link or payment details.",
+        "details": "A phone camera or QR scanner can read it. For payments, check the payee name and amount shown in the payment app before approving.",
+        "safety": "A QR code can lead to a fake website or payment request. Scan only when you trust the source; never enter a UPI PIN just to receive money."
+      },
+      {
+        "id": "otp",
+        "title": "One-Time Password (OTP)",
+        "keywords": [
+          "otp",
+          "one time password",
+          "one-time password",
+          "verification code"
+        ],
+        "summary": "An OTP is a temporary code used to verify a login, transaction or other action. It is usually valid for a short time or one use.",
+        "details": "A service may send an OTP by SMS, email or an authenticator app. Enter it only in the official service where you initiated the action.",
+        "safety": "Never tell an OTP to a caller or share it in chat. A person who obtains it may access your account or authorize an action."
+      },
+      {
+        "id": "upi_pin",
+        "title": "UPI PIN",
+        "keywords": [
+          "upi pin",
+          "upi password",
+          "upi transaction pin"
+        ],
+        "summary": "A UPI PIN is a secret numeric code used to authorize a UPI payment or certain banking actions.",
+        "details": "Enter it only in your trusted UPI app when you are intentionally sending money or approving a transaction.",
+        "safety": "You do not need a UPI PIN to receive money. Never disclose it to anyone, including people claiming to be bank staff."
+      },
+      {
+        "id": "cyberbullying",
+        "title": "Cyberbullying",
+        "keywords": [
+          "cyberbullying",
+          "online bullying",
+          "harassment online",
+          "online harassment"
+        ],
+        "summary": "Cyberbullying is repeated harassment, threats or humiliation carried out through digital platforms such as messaging apps or social media.",
+        "details": "Examples include abusive messages, spreading rumours, sharing private images without consent or deliberately excluding someone online.",
+        "safety": "Do not retaliate. Save evidence, block and report the account, tell a trusted adult or authority, and seek help if threats are serious."
+      },
+      {
+        "id": "digital_footprint",
+        "title": "Digital Footprint",
+        "keywords": [
+          "digital footprint",
+          "online footprint",
+          "online activity trail"
+        ],
+        "summary": "A digital footprint is the trail of information created by a person’s online activities, such as posts, comments, searches and account use.",
+        "details": "Some information is shared intentionally, while other data may be collected by websites and apps. Posts can be copied or saved by others.",
+        "safety": "Think before posting, review privacy settings and avoid sharing sensitive personal details publicly."
+      },
+      {
+        "id": "two_factor",
+        "title": "Two-Factor Authentication",
+        "keywords": [
+          "two factor authentication",
+          "two-step verification",
+          "2fa",
+          "mfa"
+        ],
+        "summary": "Two-factor authentication adds a second verification step after a password, such as an authenticator code, security key or device prompt.",
+        "details": "It helps protect an account even if someone learns the password. Prefer an authenticator app or security key when supported.",
+        "safety": "Do not approve sign-in prompts you did not initiate and keep recovery methods secure."
+      },
+      {
+        "id": "spreadsheet",
+        "title": "Spreadsheet",
+        "keywords": [
+          "spreadsheet",
+          "excel sheet",
+          "worksheet",
+          "cells rows columns"
+        ],
+        "summary": "A spreadsheet organizes information in rows and columns and can perform calculations using formulas.",
+        "details": "A cell is the intersection of a row and a column. Spreadsheet tools are useful for budgets, marks, lists and charts.",
+        "safety": "Check formulas and sharing permissions before sending a spreadsheet, especially if it contains personal data."
+      },
+      {
+        "id": "word_processor",
+        "title": "Word Processor",
+        "keywords": [
+          "word processor",
+          "document editor",
+          "ms word",
+          "google docs"
+        ],
+        "summary": "A word processor is software used to create, edit and format text documents such as letters, reports and assignments.",
+        "details": "Common features include fonts, paragraphs, page layout, spell check, tables and exporting to PDF.",
+        "safety": "Save your work regularly and review document sharing settings before sending a link."
+      },
+      {
+        "id": "video_conference",
+        "title": "Video Conference",
+        "keywords": [
+          "video conference",
+          "video meeting",
+          "online meeting etiquette"
+        ],
+        "summary": "A video conference is a live online meeting where participants communicate using video, audio and sometimes screen sharing.",
+        "details": "Use a stable connection, join with the correct meeting link, mute when not speaking and check your microphone and camera.",
+        "safety": "Do not share meeting links publicly and ask permission before recording or sharing another participant’s screen."
+      },
+      {
+        "id": "accessibility_tools",
+        "title": "Digital Accessibility Tools",
+        "keywords": [
+          "screen reader",
+          "voice typing",
+          "text to speech",
+          "speech to text",
+          "magnifier",
+          "captions"
+        ],
+        "summary": "Digital accessibility tools help people use devices and content in ways that suit different needs.",
+        "details": "Examples include screen readers, magnification, voice typing, captions and text-to-speech. These tools can support learning and independent use.",
+        "safety": "Use accessibility features from trusted device settings and protect private information read aloud by a screen reader."
+      },
+      {
+        "id": "cloud_account",
+        "title": "Cloud Account",
+        "keywords": [
+          "cloud account",
+          "cloud login",
+          "online storage account"
+        ],
+        "summary": "A cloud account lets a user access online services such as file storage, email or collaboration tools through the internet.",
+        "details": "Files and settings may synchronize across devices when the same account is used.",
+        "safety": "Protect the account with a unique password and multi-factor authentication; sign out on shared devices."
+      },
+      {
+        "id": "email_cc_bcc",
+        "title": "Email CC and BCC",
+        "keywords": [
+          "cc email",
+          "bcc email",
+          "carbon copy",
+          "blind carbon copy"
+        ],
+        "summary": "CC sends a visible copy of an email to additional recipients. BCC sends a copy while hiding those recipients from other recipients.",
+        "details": "Use CC when recipients should see who else received the message. Use BCC when recipient addresses should remain private, such as a group announcement.",
+        "safety": "Check the recipient fields carefully before sending, especially when personal email addresses are involved."
+      },
+      {
+        "id": "email_attachment",
+        "title": "Email Attachment",
+        "keywords": [
+          "email attachment",
+          "attach document",
+          "attached file"
+        ],
+        "summary": "An email attachment is a file sent along with an email, such as a document, image or PDF.",
+        "details": "Before sending, confirm that the correct file is attached and that it does not contain information meant to be private.",
+        "safety": "Do not open unexpected attachments, especially executable files or documents asking you to enable macros."
+      },
+      {
+        "id": "public_wifi",
+        "title": "Public Wi-Fi",
+        "keywords": [
+          "public wifi",
+          "free wifi",
+          "public wireless network"
+        ],
+        "summary": "Public Wi-Fi is a wireless internet connection offered in places such as cafes, airports and libraries.",
+        "details": "Confirm the network name with the venue. Prefer HTTPS websites and use your mobile network for sensitive tasks if the Wi-Fi is not trusted.",
+        "safety": "Avoid unknown networks and do not ignore certificate warnings. Turn off automatic connection to unfamiliar hotspots."
+      },
+      {
+        "id": "app_permissions",
+        "title": "App Permissions",
+        "keywords": [
+          "app permissions",
+          "camera permission",
+          "microphone permission",
+          "location permission"
+        ],
+        "summary": "App permissions control whether an application can access features such as the camera, microphone, contacts, photos or location.",
+        "details": "Review permissions in device settings and allow only access needed for the app to work. Some permissions can be limited to use only while the app is active.",
+        "safety": "Be cautious when a simple app requests access unrelated to its purpose. Remove permissions you no longer need."
+      },
+      {
+        "id": "recycle_bin",
+        "title": "Recycle Bin and Trash",
+        "keywords": [
+          "recycle bin",
+          "trash folder",
+          "deleted files",
+          "restore deleted file"
+        ],
+        "summary": "The Recycle Bin or Trash temporarily stores many deleted files so they can be restored before permanent deletion.",
+        "details": "Open it, select the file and choose Restore if you deleted something by mistake. Availability depends on the device and storage service.",
+        "safety": "Check the contents before emptying the bin because permanent deletion may be difficult to reverse."
+      },
+      {
+        "id": "strong_password_example",
+        "title": "Creating a Strong Password",
+        "keywords": [
+          "create strong password",
+          "strong password example",
+          "password tips"
+        ],
+        "summary": "A strong password is long, unique and difficult for others to guess. A memorable passphrase made from unrelated words can be effective.",
+        "details": "Use a different password for every important account. A reputable password manager can help create and store unique passwords.",
+        "safety": "Do not use names, birthdays or common patterns, and never reuse a password exposed in a data breach."
+      },
+      {
+        "id": "online_scam_job",
+        "title": "Fake Job and Scholarship Scams",
+        "keywords": [
+          "fake job offer",
+          "job scam",
+          "scholarship scam",
+          "registration fee scam"
+        ],
+        "summary": "Fake job and scholarship scams use attractive offers to collect money or personal information from applicants.",
+        "details": "Warning signs include guaranteed selection, urgent deadlines, unofficial email addresses and requests for payment to release a scholarship or job.",
+        "safety": "Verify the offer on the organization’s official website and never pay an unknown person to guarantee selection."
+      },
+      {
+        "id": "deepfake",
+        "title": "Deepfake Awareness",
+        "keywords": [
+          "deepfake",
+          "ai generated fake video",
+          "synthetic media",
+          "fake voice"
+        ],
+        "summary": "A deepfake is synthetic audio, image or video created or altered using AI to make a person appear to say or do something.",
+        "details": "Look for inconsistencies, check the original source and seek confirmation from trusted channels before believing urgent audio or video claims.",
+        "safety": "Do not forward suspicious media as fact. Report impersonation and avoid sending money based only on a voice or video message."
       }
     ]
   },
   "Kannada": {
     "welcome": "ಡಿಜಿಟಲ್‌ಸಾಥಿ AI ಗೆ ಸ್ವಾಗತ! ಡಿಜಿಟಲ್ ಕೌಶಲ್ಯಗಳನ್ನು ಕಲಿಯಲು ಪ್ರಶ್ನೆ ಕೇಳಿ ಅಥವಾ ಪಾಠದ ವಿಷಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
-    "fallback": "ಈ ಪ್ರಶ್ನೆಯ ವಿಷಯವನ್ನು ಗುರುತಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಕಂಪ್ಯೂಟರ್, ಇಂಟರ್ನೆಟ್, ಇಮೇಲ್, ಪಾಸ್‌ವರ್ಡ್, ಫಿಶಿಂಗ್ ಅಥವಾ ಡಿಜಿಟಲ್ ಪಾವತಿ ಕುರಿತು ಕೇಳಿ.",
+    "fallback": "ಈ ವಿಷಯವನ್ನು ಗುರುತಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಕಂಪ್ಯೂಟರ್, ಇಂಟರ್ನೆಟ್, ಇಮೇಲ್, ಪಾಸ್‌ವರ್ಡ್, ವಂಚನೆ, ಡಿಜಿಟಲ್ ಪಾವತಿ ಅಥವಾ ಗೌಪ್ಯತೆ ಕುರಿತು ಕೇಳಿ.",
     "topics": [
       {
         "id": "computer",
@@ -120,11 +798,14 @@
           "ಮೌಸ್",
           "ಸಿಪಿಯು",
           "ಮಾನಿಟರ್",
+          "ಡೆಸ್ಕ್‌ಟಾಪ್",
+          "ಲ್ಯಾಪ್‌ಟಾಪ್",
+          "ಹಾರ್ಡ್‌ವೇರ್",
           "ಸಾಫ್ಟ್‌ವೇರ್",
-          "ಹಾರ್ಡ್‌ವೇರ್"
+          "ಪ್ರಿಂಟರ್"
         ],
-        "summary": "ಕಂಪ್ಯೂಟರ್ ಒಂದು ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಾಧನ. ಇದು ಮಾಹಿತಿಯನ್ನು ಸ್ವೀಕರಿಸಿ, ಸೂಚನೆಗಳ ಪ್ರಕಾರ ಸಂಸ್ಕರಿಸಿ, ಸಂಗ್ರಹಿಸಿ ಫಲಿತಾಂಶ ನೀಡುತ್ತದೆ.",
-        "details": "ಮುಖ್ಯ ಭಾಗಗಳು CPU, ಮಾನಿಟರ್, ಕೀಬೋರ್ಡ್, ಮೌಸ್ ಮತ್ತು ಸಂಗ್ರಹಣಾ ಸಾಧನಗಳು. ಹಾರ್ಡ್‌ವೇರ್ ಎಂದರೆ ಭೌತಿಕ ಭಾಗಗಳು; ಸಾಫ್ಟ್‌ವೇರ್ ಎಂದರೆ ಪ್ರೋಗ್ರಾಂಗಳು ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್‌ಗಳು.",
+        "summary": "ಕಂಪ್ಯೂಟರ್ ಮಾಹಿತಿಯನ್ನು ಸ್ವೀಕರಿಸಿ, ಸಂಸ್ಕರಿಸಿ, ಸಂಗ್ರಹಿಸಿ ಫಲಿತಾಂಶ ನೀಡುತ್ತದೆ.",
+        "details": "CPU ಸೂಚನೆಗಳನ್ನು ಸಂಸ್ಕರಿಸುತ್ತದೆ. ಕೀಬೋರ್ಡ್ ಮತ್ತು ಮೌಸ್ ಇನ್‌ಪುಟ್ ಸಾಧನಗಳು; ಮಾನಿಟರ್ ಔಟ್‌ಪುಟ್ ಸಾಧನ. ಹಾರ್ಡ್‌ವೇರ್ ಭೌತಿಕ ಭಾಗಗಳು; ಸಾಫ್ಟ್‌ವೇರ್ ಪ್ರೋಗ್ರಾಂಗಳು.",
         "safety": "ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ನವೀಕರಿಸಿ. ವಿಶ್ವಾಸಾರ್ಹ ಮೂಲಗಳಿಂದ ಮಾತ್ರ ಸಾಫ್ಟ್‌ವೇರ್ ಸ್ಥಾಪಿಸಿ."
       },
       {
@@ -134,13 +815,16 @@
           "ಇಂಟರ್ನೆಟ್",
           "ಬ್ರೌಸರ್",
           "ವೆಬ್‌ಸೈಟ್",
-          "ವೆಬ್",
+          "ಯುಆರ್‌ಎಲ್",
+          "ಹುಡುಕಾಟ",
           "ವೈಫೈ",
-          "ಹುಡುಕಾಟ"
+          "ವೆಬ್",
+          "ವೆಬ್‌ಪುಟ",
+          "ಡೌನ್‌ಲೋಡ್"
         ],
-        "summary": "ಇಂಟರ್ನೆಟ್ ಜಗತ್ತಿನಾದ್ಯಂತ ಕಂಪ್ಯೂಟರ್ ಮತ್ತು ಸಾಧನಗಳನ್ನು ಸಂಪರ್ಕಿಸುತ್ತದೆ. ಬ್ರೌಸರ್ ಮೂಲಕ ವೆಬ್‌ಸೈಟ್‌ಗಳನ್ನು ತೆರೆಯಬಹುದು.",
-        "details": "ವೆಬ್‌ಸೈಟ್ ವಿಳಾಸವನ್ನು ಪರಿಶೀಲಿಸಿ. ತಪ್ಪು ಅಕ್ಷರಗಳಿರುವ ಡೊಮೇನ್‌ಗಳು ಮತ್ತು ಅನಿರೀಕ್ಷಿತ ಡೌನ್‌ಲೋಡ್‌ಗಳ ಬಗ್ಗೆ ಎಚ್ಚರಿಕೆಯಿಂದಿರಿ. HTTPS ಸಂಪರ್ಕವನ್ನು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡುತ್ತದೆ, ಆದರೆ ವೆಬ್‌ಸೈಟ್ ಖಂಡಿತ ಸುರಕ್ಷಿತವೆಂದು ಖಚಿತಪಡಿಸುವುದಿಲ್ಲ.",
-        "safety": "ಅಪರಿಚಿತ ಲಿಂಕ್‌ಗಳನ್ನು ತೆರೆಯಬೇಡಿ. ಸಾರ್ವಜನಿಕ ಸಾಧನಗಳಲ್ಲಿ ಕೆಲಸ ಮುಗಿದ ನಂತರ ಖಾತೆಯಿಂದ ಲಾಗ್‌ಔಟ್ ಮಾಡಿ."
+        "summary": "ಇಂಟರ್ನೆಟ್ ಜಗತ್ತಿನಾದ್ಯಂತ ಸಾಧನಗಳನ್ನು ಸಂಪರ್ಕಿಸುತ್ತದೆ. ಬ್ರೌಸರ್ ಮೂಲಕ ವೆಬ್‌ಸೈಟ್‌ಗಳನ್ನು ತೆರೆಯಬಹುದು.",
+        "details": "ವೆಬ್‌ಸೈಟ್ ವಿಳಾಸ ಪರಿಶೀಲಿಸಿ. HTTPS ಸಂಪರ್ಕವನ್ನು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡುತ್ತದೆ, ಆದರೆ ವೆಬ್‌ಸೈಟ್ ನಂಬಿಕಸ್ಥವೆಂದು ಖಚಿತಪಡಿಸುವುದಿಲ್ಲ.",
+        "safety": "ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್ ತೆರೆಯಬೇಡಿ ಅಥವಾ ಅಪರಿಚಿತ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ನಮೂದಿಸಬೇಡಿ."
       },
       {
         "id": "email",
@@ -148,28 +832,35 @@
         "keywords": [
           "ಇಮೇಲ್",
           "ಜಿಮೇಲ್",
-          "ಸಂದೇಶ",
           "ಅಟ್ಯಾಚ್‌ಮೆಂಟ್",
-          "ಮಿಂಚಂಚೆ"
+          "ಇನ್‌ಬಾಕ್ಸ್",
+          "ಸಂದೇಶ",
+          "ಸಂವಹನ",
+          "ಸಿಸಿ",
+          "ಬಿಸಿಸಿ",
+          "ಸ್ಪ್ಯಾಮ್"
         ],
-        "summary": "ಇಮೇಲ್ ಇಂಟರ್ನೆಟ್ ಮೂಲಕ ಸಂದೇಶಗಳು ಮತ್ತು ಕಡತಗಳನ್ನು ಕಳುಹಿಸಲು ಹಾಗೂ ಸ್ವೀಕರಿಸಲು ಬಳಸುವ ಸೇವೆಯಾಗಿದೆ.",
-        "details": "ವಿಷಯವನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಬರೆಯಿರಿ, ಸ್ವೀಕರಿಸುವವರ ವಿಳಾಸ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಸರಿಯಾದ ಕಡತವನ್ನೇ ಜೋಡಿಸಿ. ಅಪರಿಚಿತ ಅಟ್ಯಾಚ್‌ಮೆಂಟ್‌ಗಳನ್ನು ತೆರೆಯಬೇಡಿ.",
-        "safety": "ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ OTP ಅನ್ನು ಇಮೇಲ್ ಮೂಲಕ ಯಾರಿಗೂ ನೀಡಬೇಡಿ. ಅನುಮಾನಾಸ್ಪದ ವಿನಂತಿಯನ್ನು ಅಧಿಕೃತ ಮಾರ್ಗದಿಂದ ಪರಿಶೀಲಿಸಿ."
+        "summary": "ಇಮೇಲ್ ಇಂಟರ್ನೆಟ್ ಮೂಲಕ ಸಂದೇಶಗಳು ಮತ್ತು ಕಡತಗಳನ್ನು ಕಳುಹಿಸಲು ಹಾಗೂ ಸ್ವೀಕರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+        "details": "ಸ್ಪಷ್ಟ ವಿಷಯ ಬರೆಯಿರಿ ಮತ್ತು ಸ್ವೀಕರಿಸುವವರ ವಿಳಾಸ ಪರಿಶೀಲಿಸಿ. CC ವಿಳಾಸಗಳನ್ನು ತೋರಿಸುತ್ತದೆ; BCC ಅವುಗಳನ್ನು ಮರೆಮಾಡುತ್ತದೆ.",
+        "safety": "ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ OTP ಅನ್ನು ಇಮೇಲ್ ಮೂಲಕ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಅಪರಿಚಿತ ಅಟ್ಯಾಚ್‌ಮೆಂಟ್ ತೆರೆಯಬೇಡಿ."
       },
       {
         "id": "password",
         "title": "ಪಾಸ್‌ವರ್ಡ್ ಸುರಕ್ಷತೆ",
         "keywords": [
           "ಪಾಸ್‌ವರ್ಡ್",
+          "ಪಾಸ್‌ಫ್ರೇಸ್",
           "ಒಟಿಪಿ",
-          "otp",
+          "ಒಂದು ಬಾರಿ ಪಾಸ್‌ವರ್ಡ್",
+          "ಎರಡು ಹಂತದ ದೃಢೀಕರಣ",
+          "2fa",
+          "ದೃಢೀಕರಣ",
           "ಲಾಗಿನ್",
-          "ಖಾತೆ",
-          "2fa"
+          "ಖಾತೆ ಸುರಕ್ಷತೆ"
         ],
-        "summary": "ಬಲವಾದ ಮತ್ತು ವಿಭಿನ್ನ ಪಾಸ್‌ವರ್ಡ್ ಆನ್‌ಲೈನ್ ಖಾತೆಯನ್ನು ಅನಧಿಕೃತ ಪ್ರವೇಶದಿಂದ ರಕ್ಷಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
-        "details": "ಉದ್ದವಾದ, ಊಹಿಸಲು ಕಷ್ಟವಾದ ಪಾಸ್‌ಫ್ರೇಸ್ ಬಳಸಿ. ಒಂದೇ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಹಲವು ಖಾತೆಗಳಿಗೆ ಬಳಸಬೇಡಿ. ಸಾಧ್ಯವಾದಲ್ಲಿ ಬಹುಹಂತದ ದೃಢೀಕರಣವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ.",
-        "safety": "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ OTP ಅನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಖಾತೆ ಅಪಾಯದಲ್ಲಿದೆ ಎಂದು ಕಂಡುಬಂದರೆ ಅಧಿಕೃತ ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲಿ ಪಾಸ್‌ವರ್ಡ್ ಬದಲಾಯಿಸಿ."
+        "summary": "ಬಲವಾದ ಮತ್ತು ವಿಭಿನ್ನ ಪಾಸ್‌ವರ್ಡ್ ಖಾತೆಯನ್ನು ಅನಧಿಕೃತ ಪ್ರವೇಶದಿಂದ ರಕ್ಷಿಸುತ್ತದೆ.",
+        "details": "ಉದ್ದವಾದ ಪಾಸ್‌ಫ್ರೇಸ್ ಬಳಸಿ ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ಮರುಬಳಕೆ ಮಾಡಬೇಡಿ. ಬಹುಹಂತದ ದೃಢೀಕರಣ ಹೆಚ್ಚುವರಿ ರಕ್ಷಣೆ ನೀಡುತ್ತದೆ.",
+        "safety": "ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ OTP ಯಾರಿಗೂ ನೀಡಬೇಡಿ. ಅಧಿಕೃತ ಆಪ್ ಅಥವಾ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಪಾಸ್‌ವರ್ಡ್ ಬದಲಾಯಿಸಿ."
       },
       {
         "id": "phishing",
@@ -177,14 +868,18 @@
         "keywords": [
           "ಫಿಶಿಂಗ್",
           "ವಂಚನೆ",
-          "ಸೈಬರ್ ಅಪರಾಧ",
+          "ಮೋಸ",
           "ನಕಲಿ ಲಿಂಕ್",
           "ನಕಲಿ ವೆಬ್‌ಸೈಟ್",
-          "ಮೋಸ"
+          "ಸೈಬರ್ ಅಪರಾಧ",
+          "ಆನ್‌ಲೈನ್ ವಂಚನೆ",
+          "ಅನುಮಾನಾಸ್ಪದ ಸಂದೇಶ",
+          "ಗುರುತು ಕಳವು",
+          "ಸ್ಮಿಶಿಂಗ್"
         ],
-        "summary": "ಫಿಶಿಂಗ್ ಎಂದರೆ ನಂಬಿಕಸ್ಥ ಸಂಸ್ಥೆಯಂತೆ ನಟಿಸಿ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ಅಥವಾ ಹಣವನ್ನು ಪಡೆಯಲು ಮಾಡುವ ಮೋಸದ ಪ್ರಯತ್ನ.",
-        "details": "ತಕ್ಷಣ ಕ್ರಮ ಕೈಗೊಳ್ಳುವಂತೆ ಒತ್ತಾಯಿಸುವ ಸಂದೇಶಗಳು, ಬಹುಮಾನ ಆಮಿಷಗಳು, OTP ಕೇಳುವುದು ಮತ್ತು ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು ಎಚ್ಚರಿಕೆಯ ಸೂಚನೆಗಳಾಗಿವೆ.",
-        "safety": "ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್ ತೆರೆಯಬೇಡಿ ಮತ್ತು OTP ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಭಾರತದಲ್ಲಿ cybercrime.gov.in ಮೂಲಕ ದೂರು ನೀಡಿ ಅಥವಾ ಹಣಕಾಸು ಸೈಬರ್ ವಂಚನೆಗೆ 1930 ಗೆ ಕರೆಮಾಡಿ."
+        "summary": "ಫಿಶಿಂಗ್‌ನಲ್ಲಿ ನಂಬಿಕಸ್ಥರಂತೆ ನಟಿಸಿ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ಅಥವಾ ಹಣ ಪಡೆಯಲು ಪ್ರಯತ್ನಿಸಲಾಗುತ್ತದೆ.",
+        "details": "ತುರ್ತು ಒತ್ತಡ, ಬಹುಮಾನ ಆಮಿಷ, OTP ಕೇಳುವುದು ಮತ್ತು ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು ಎಚ್ಚರಿಕೆಯ ಸೂಚನೆಗಳು. SMS ಮೂಲಕದ ಫಿಶಿಂಗ್ ಸ್ಮಿಶಿಂಗ್.",
+        "safety": "ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್ ತೆರೆಯಬೇಡಿ ಅಥವಾ OTP ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಭಾರತದಲ್ಲಿ cybercrime.gov.in ಮೂಲಕ ದೂರು ನೀಡಿ ಅಥವಾ ಹಣಕಾಸು ವಂಚನೆಗೆ 1930 ಕರೆಮಾಡಿ."
       },
       {
         "id": "payments",
@@ -192,20 +887,679 @@
         "keywords": [
           "ಪಾವತಿ",
           "ಯುಪಿಐ",
-          "upi",
+          "ಡಿಜಿಟಲ್ ಪಾವತಿ",
           "ಕ್ಯೂಆರ್",
+          "ಕ್ಯೂಆರ್ ಕೋಡ್",
           "ಬ್ಯಾಂಕಿಂಗ್",
-          "ವಹಿವಾಟು"
+          "ವಹಿವಾಟು",
+          "ಆನ್‌ಲೈನ್ ಬ್ಯಾಂಕಿಂಗ್",
+          "ಯುಪಿಐ ಪಿನ್",
+          "ಕಲೆಕ್ಟ್ ವಿನಂತಿ"
         ],
         "summary": "UPI ಮತ್ತು ಆನ್‌ಲೈನ್ ಬ್ಯಾಂಕಿಂಗ್ ಮೂಲಕ ಹಣವನ್ನು ಎಲೆಕ್ಟ್ರಾನಿಕ್ ರೀತಿಯಲ್ಲಿ ವರ್ಗಾಯಿಸಬಹುದು.",
-        "details": "ವಹಿವಾಟು ಮಾಡುವ ಮೊದಲು ಸ್ವೀಕರಿಸುವವರ ಹೆಸರು ಮತ್ತು ಮೊತ್ತ ಪರಿಶೀಲಿಸಿ. ಹಣ ಕಳುಹಿಸಲು UPI PIN ಅಗತ್ಯ; ಹಣ ಸ್ವೀಕರಿಸಲು PIN ನಮೂದಿಸುವ ಅಗತ್ಯವಿಲ್ಲ.",
-        "safety": "UPI PIN, ಕಾರ್ಡ್ PIN, CVV ಅಥವಾ OTP ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಪರಿಚಯವಿಲ್ಲದ ಹಣ ಸ್ವೀಕರಿಸುವ ವಿನಂತಿಯನ್ನು ಅನುಮೋದಿಸಬೇಡಿ."
+        "details": "ಪಾವತಿಸುವ ಮೊದಲು ಸ್ವೀಕರಿಸುವವರ ಹೆಸರು ಮತ್ತು ಮೊತ್ತ ಪರಿಶೀಲಿಸಿ. ಹಣ ಕಳುಹಿಸಲು UPI PIN ಅಗತ್ಯ; ಸ್ವೀಕರಿಸಲು ಅಗತ್ಯವಿಲ್ಲ.",
+        "safety": "UPI PIN, ಕಾರ್ಡ್ PIN, CVV ಅಥವಾ OTP ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಅಪರಿಚಿತ ಪಾವತಿ ವಿನಂತಿ ಒಪ್ಪಿಕೊಳ್ಳಬೇಡಿ."
+      },
+      {
+        "id": "mobile",
+        "title": "ಸ್ಮಾರ್ಟ್‌ಫೋನ್ ಮತ್ತು ಮೊಬೈಲ್ ಸುರಕ್ಷತೆ",
+        "keywords": [
+          "ಸ್ಮಾರ್ಟ್‌ಫೋನ್",
+          "ಮೊಬೈಲ್",
+          "ಆಂಡ್ರಾಯ್ಡ್",
+          "ಐಫೋನ್",
+          "ಆಪ್",
+          "ಅಪ್ಲಿಕೇಶನ್",
+          "ಸ್ಕ್ರೀನ್ ಲಾಕ್",
+          "ಅನುಮತಿಗಳು",
+          "ಎಪಿಕೆ"
+        ],
+        "summary": "ಸ್ಮಾರ್ಟ್‌ಫೋನ್ ಆಪ್‌ಗಳನ್ನು ಚಲಾಯಿಸಿ ಇಂಟರ್ನೆಟ್ ಸೇವೆಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+        "details": "ಅಧಿಕೃತ ಸ್ಟೋರ್‌ನಿಂದ ಆಪ್ ಸ್ಥಾಪಿಸಿ ಮತ್ತು ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        "safety": "ಸ್ಕ್ರೀನ್ ಲಾಕ್ ಬಳಸಿ. ಅಪರಿಚಿತ APK ಮತ್ತು ಅನಗತ್ಯ ಅನುಮತಿಗಳನ್ನು ತಪ್ಪಿಸಿ."
+      },
+      {
+        "id": "social",
+        "title": "ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ ಸುರಕ್ಷತೆ",
+        "keywords": [
+          "ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ",
+          "ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್",
+          "ಫೇಸ್‌ಬುಕ್",
+          "ವಾಟ್ಸಾಪ್",
+          "ಪ್ರೊಫೈಲ್",
+          "ಪೋಸ್ಟ್",
+          "ಸ್ನೇಹಿತರ ವಿನಂತಿ",
+          "ಗೌಪ್ಯತೆ ಸೆಟ್ಟಿಂಗ್",
+          "ಸೈಬರ್ ಕಿರುಕುಳ"
+        ],
+        "summary": "ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮವು ಜನರಿಗೆ ಸಂವಹನ ಮತ್ತು ವಿಷಯ ಹಂಚಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+        "details": "ನಿಮ್ಮ ಪೋಸ್ಟ್‌ಗಳನ್ನು ಯಾರು ನೋಡಬಹುದು ಪರಿಶೀಲಿಸಿ. ಸ್ನೇಹಿತರ ವಿನಂತಿ ದೃಢೀಕರಿಸಿ.",
+        "safety": "ವಿಳಾಸ ಅಥವಾ ನೇರ ಸ್ಥಳವನ್ನು ಸಾರ್ವಜನಿಕವಾಗಿ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಕಿರುಕುಳದ ಖಾತೆಗಳನ್ನು ವರದಿ ಮಾಡಿ."
+      },
+      {
+        "id": "privacy",
+        "title": "ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ಮತ್ತು ಗೌಪ್ಯತೆ",
+        "keywords": [
+          "ಗೌಪ್ಯತೆ",
+          "ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ",
+          "ಡೇಟಾ ರಕ್ಷಣೆ",
+          "ಸ್ಥಳ ಹಂಚಿಕೆ",
+          "ಟ್ರ್ಯಾಕಿಂಗ್",
+          "ಕುಕೀಸ್",
+          "ಡಿಜಿಟಲ್ ಹೆಜ್ಜೆಗುರುತು",
+          "ಮಾಹಿತಿ ಸೋರಿಕೆ"
+        ],
+        "summary": "ವ್ಯಕ್ತಿಯನ್ನು ಗುರುತಿಸಲು ಅಥವಾ ವಿವರಿಸಲು ಸಹಾಯ ಮಾಡುವ ಮಾಹಿತಿಯೇ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ.",
+        "details": "ಆನ್‌ಲೈನ್ ಚಟುವಟಿಕೆಯಿಂದ ಸೃಷ್ಟಿಯಾಗುವ ಹಾದಿಯೇ ಡಿಜಿಟಲ್ ಹೆಜ್ಜೆಗುರುತು. ಆಪ್ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        "safety": "ಅಗತ್ಯವಿರುವ ಮಾಹಿತಿಯನ್ನು ಮಾತ್ರ ಹಂಚಿಕೊಳ್ಳಿ. ಗುರುತಿನ ದಾಖಲೆಗಳನ್ನು ಸಾರ್ವಜನಿಕವಾಗಿ ಪೋಸ್ಟ್ ಮಾಡಬೇಡಿ."
+      },
+      {
+        "id": "malware",
+        "title": "ಮಾಲ್‌ವೇರ್ ಮತ್ತು ಆಂಟಿವೈರಸ್",
+        "keywords": [
+          "ಮಾಲ್‌ವೇರ್",
+          "ವೈರಸ್",
+          "ಕಂಪ್ಯೂಟರ್ ವೈರಸ್",
+          "ರ್ಯಾನ್ಸಮ್‌ವೇರ್",
+          "ಸ್ಪೈವೇರ್",
+          "ಟ್ರೋಜನ್",
+          "ಆಂಟಿವೈರಸ್",
+          "ದುರುದ್ದೇಶದ ಸಾಫ್ಟ್‌ವೇರ್"
+        ],
+        "summary": "ಮಾಲ್‌ವೇರ್ ಸಾಧನಕ್ಕೆ ಹಾನಿ ಮಾಡಲು ಅಥವಾ ಮಾಹಿತಿ ಕದಿಯಲು ವಿನ್ಯಾಸಗೊಳಿಸಿದ ಸಾಫ್ಟ್‌ವೇರ್.",
+        "details": "ವೈರಸ್, ರ್ಯಾನ್ಸಮ್‌ವೇರ್, ಸ್ಪೈವೇರ್ ಮತ್ತು ಟ್ರೋಜನ್ ಮಾಲ್‌ವೇರ್ ವಿಧಗಳು. ಆಂಟಿವೈರಸ್ ಅಪಾಯ ಪತ್ತೆಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+        "safety": "ಅಪರಿಚಿತ ಅಟ್ಯಾಚ್‌ಮೆಂಟ್ ಮತ್ತು ಪೈರೇಟೆಡ್ ಸಾಫ್ಟ್‌ವೇರ್ ತಪ್ಪಿಸಿ. ಸಾಧನ ನವೀಕರಿಸಿ ಮತ್ತು ಬ್ಯಾಕಪ್ ಇಡಿ."
+      },
+      {
+        "id": "wifi",
+        "title": "ವೈಫೈ ಮತ್ತು ನೆಟ್‌ವರ್ಕ್ ಸುರಕ್ಷತೆ",
+        "keywords": [
+          "ಸಾರ್ವಜನಿಕ ವೈಫೈ",
+          "ಹಾಟ್‌ಸ್ಪಾಟ್",
+          "ರೌಟರ್",
+          "ನೆಟ್‌ವರ್ಕ್",
+          "ವೈರ್‌ಲೆಸ್ ನೆಟ್‌ವರ್ಕ್",
+          "ಬ್ಲೂಟೂತ್",
+          "ವೈಫೈ ಪಾಸ್‌ವರ್ಡ್",
+          "ಸುರಕ್ಷಿತ ವೈಫೈ"
+        ],
+        "summary": "ವೈಫೈ ಸಾಧನಗಳನ್ನು ತಂತಿಯಿಲ್ಲದೆ ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ.",
+        "details": "ಲಭ್ಯವಿದ್ದರೆ WPA2 ಅಥವಾ WPA3 ಬಳಸಿ ಮತ್ತು ರೌಟರ್‌ನ ಡೀಫಾಲ್ಟ್ ಪಾಸ್‌ವರ್ಡ್ ಬದಲಾಯಿಸಿ.",
+        "safety": "ಅವಿಶ್ವಾಸಾರ್ಹ ಸಾರ್ವಜನಿಕ ವೈಫೈನಲ್ಲಿ ಸೂಕ್ಷ್ಮ ವಹಿವಾಟು ಮಾಡಬೇಡಿ."
+      },
+      {
+        "id": "government",
+        "title": "ಡಿಜಿಟಲ್ ಸರ್ಕಾರಿ ಸೇವೆಗಳು",
+        "keywords": [
+          "ಡಿಜಿಲಾಕರ್",
+          "ಆಧಾರ್",
+          "ಉಮಂಗ್",
+          "ಸರ್ಕಾರಿ ಸೇವೆ",
+          "ಡಿಜಿಟಲ್ ದಾಖಲೆ",
+          "ಮೈಗವ್",
+          "ಇ-ಆಡಳಿತ",
+          "ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್"
+        ],
+        "summary": "ಡಿಜಿಟಲ್ ಸರ್ಕಾರಿ ಸೇವೆಗಳು ನಾಗರಿಕರಿಗೆ ಸಾರ್ವಜನಿಕ ಸೇವೆ ಮತ್ತು ದಾಖಲೆಗಳನ್ನು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಪಡೆಯಲು ಸಹಾಯ ಮಾಡುತ್ತವೆ.",
+        "details": "DigiLocker ಡಿಜಿಟಲ್ ದಾಖಲೆಗಳನ್ನು ಸಂಗ್ರಹಿಸುತ್ತದೆ; UMANG ಹಲವು ಸರ್ಕಾರಿ ಸೇವೆಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ. ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ಬಳಸಿ.",
+        "safety": "ಅಧಿಕಾರಿಗಳೆಂದು ಹೇಳುವ ಕರೆಗಳಿಗೆ OTP ಅಥವಾ ಗುರುತಿನ ಮಾಹಿತಿ ನೀಡಬೇಡಿ."
+      },
+      {
+        "id": "cloud",
+        "title": "ಕ್ಲೌಡ್ ಸಂಗ್ರಹಣೆ ಮತ್ತು ಕಡತ ಹಂಚಿಕೆ",
+        "keywords": [
+          "ಕ್ಲೌಡ್ ಸಂಗ್ರಹಣೆ",
+          "ಗೂಗಲ್ ಡ್ರೈವ್",
+          "ಒನ್‌ಡ್ರೈವ್",
+          "ಡ್ರಾಪ್‌ಬಾಕ್ಸ್",
+          "ಅಪ್‌ಲೋಡ್",
+          "ಕಡತ ಹಂಚಿಕೆ",
+          "ಬ್ಯಾಕಪ್",
+          "ಹಂಚಿದ ಫೋಲ್ಡರ್"
+        ],
+        "summary": "ಕ್ಲೌಡ್ ಸಂಗ್ರಹಣೆ ಕಡತಗಳನ್ನು ದೂರದ ಸರ್ವರ್‌ಗಳಲ್ಲಿ ಉಳಿಸಿ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಪ್ರವೇಶಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+        "details": "ಕಡತ ಹಂಚುವಾಗ ವೀಕ್ಷಕ ಅಥವಾ ಸಂಪಾದಕ ಅನುಮತಿಯನ್ನು ಸರಿಯಾಗಿ ಆಯ್ಕೆಮಾಡಿ. ಮುಖ್ಯ ಕಡತಗಳ ಬ್ಯಾಕಪ್ ಇಡಿ.",
+        "safety": "ಸೂಕ್ಷ್ಮ ಕಡತಗಳನ್ನು ಸಾರ್ವಜನಿಕಗೊಳಿಸಬೇಡಿ. ಲಿಂಕ್‌ಗಳನ್ನು ಉದ್ದೇಶಿತ ವ್ಯಕ್ತಿಗಳಿಗಷ್ಟೇ ಹಂಚಿಕೊಳ್ಳಿ."
+      },
+      {
+        "id": "video",
+        "title": "ಆನ್‌ಲೈನ್ ಸಭೆಗಳು ಮತ್ತು ವೀಡಿಯೊ ಕರೆಗಳು",
+        "keywords": [
+          "ವೀಡಿಯೊ ಕರೆ",
+          "ಆನ್‌ಲೈನ್ ಸಭೆ",
+          "ಜೂಮ್",
+          "ಗೂಗಲ್ ಮೀಟ್",
+          "ಮೈಕ್ರೋಸಾಫ್ಟ್ ಟೀಮ್ಸ್",
+          "ಮ್ಯೂಟ್",
+          "ಕ್ಯಾಮೆರಾ",
+          "ಸ್ಕ್ರೀನ್ ಹಂಚಿಕೆ"
+        ],
+        "summary": "ಆನ್‌ಲೈನ್ ಸಭೆಗಳು ಧ್ವನಿ, ವೀಡಿಯೊ ಮತ್ತು ಪರದೆ ಹಂಚಿಕೆಯ ಮೂಲಕ ಸಂವಹನಕ್ಕೆ ಸಹಾಯ ಮಾಡುತ್ತವೆ.",
+        "details": "ವಿಶ್ವಾಸಾರ್ಹ ಸಭೆ ಲಿಂಕ್ ಬಳಸಿ. ಮೈಕ್ರೋಫೋನ್ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಪರದೆ ಹಂಚುವ ಮೊದಲು ಖಾಸಗಿ ದಾಖಲೆ ಮುಚ್ಚಿ.",
+        "safety": "ಸಭೆ ಲಿಂಕ್ ಸಾರ್ವಜನಿಕವಾಗಿ ಹಂಚಬೇಡಿ ಅಥವಾ ಪ್ರಸ್ತುತಪಡಿಸುವಾಗ ಖಾಸಗಿ ಅಧಿಸೂಚನೆ ತೋರಿಸಬೇಡಿ."
+      },
+      {
+        "id": "shopping",
+        "title": "ಸುರಕ್ಷಿತ ಆನ್‌ಲೈನ್ ಶಾಪಿಂಗ್",
+        "keywords": [
+          "ಆನ್‌ಲೈನ್ ಶಾಪಿಂಗ್",
+          "ಇ-ಕಾಮರ್ಸ್",
+          "ಶಾಪಿಂಗ್ ವೆಬ್‌ಸೈಟ್",
+          "ಆರ್ಡರ್",
+          "ಡೆಲಿವರಿ",
+          "ರಿಟರ್ನ್ ನೀತಿ",
+          "ರಿಫಂಡ್",
+          "ಮಾರಾಟಗಾರರ ರೇಟಿಂಗ್",
+          "ಶಾಪಿಂಗ್ ವಂಚನೆ"
+        ],
+        "summary": "ಆನ್‌ಲೈನ್ ಶಾಪಿಂಗ್ ಮೂಲಕ ವೆಬ್‌ಸೈಟ್ ಅಥವಾ ಆಪ್‌ನಲ್ಲಿ ಉತ್ಪನ್ನ ಆಯ್ಕೆಮಾಡಿ ಆರ್ಡರ್ ಮಾಡಬಹುದು.",
+        "details": "ಮಾರಾಟಗಾರರ ವಿಶ್ವಾಸಾರ್ಹತೆ, ಉತ್ಪನ್ನದ ವಿವರ, ಒಟ್ಟು ಬೆಲೆ ಮತ್ತು ವಾಪಸಿ ನೀತಿ ಪರಿಶೀಲಿಸಿ.",
+        "safety": "ಅಸಾಧ್ಯವಾಗಿ ಅಗ್ಗದ ಆಫರ್‌ಗಳ ಬಗ್ಗೆ ಎಚ್ಚರಿಕೆ ವಹಿಸಿ. ರಿಫಂಡ್ ಹೆಸರಿನಲ್ಲಿ OTP ನೀಡಬೇಡಿ."
+      },
+      {
+        "id": "banking",
+        "title": "ಬ್ಯಾಂಕಿಂಗ್ ಮತ್ತು ATM ಸುರಕ್ಷತೆ",
+        "keywords": [
+          "ಎಟಿಎಂ",
+          "ಡೆಬಿಟ್ ಕಾರ್ಡ್",
+          "ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್",
+          "ಸಿವಿವಿ",
+          "ಕಾರ್ಡ್ ಪಿನ್",
+          "ಬ್ಯಾಂಕ್ ಖಾತೆ",
+          "ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್",
+          "ಬ್ಯಾಂಕ್ ಸ್ಟೇಟ್ಮೆಂಟ್",
+          "ಬ್ಯಾಂಕ್ ವಂಚನೆ"
+        ],
+        "summary": "ATM, ಮೊಬೈಲ್ ಆಪ್ ಮತ್ತು ಇಂಟರ್ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್ ಮೂಲಕ ಡಿಜಿಟಲ್ ಬ್ಯಾಂಕಿಂಗ್ ಸೇವೆಗಳನ್ನು ಪಡೆಯಬಹುದು.",
+        "details": "ಕಾರ್ಡ್ ಮತ್ತು PIN ಸುರಕ್ಷಿತವಾಗಿಡಿ. ಸ್ಟೇಟ್ಮೆಂಟ್ ಪರಿಶೀಲಿಸಿ. CVV ಖಾಸಗಿ ಭದ್ರತಾ ಕೋಡ್.",
+        "safety": "ATM ನಲ್ಲಿ PIN ನಮೂದಿಸುವಾಗ ಕೀಪ್ಯಾಡ್ ಮುಚ್ಚಿ. ಕಾರ್ಡ್ ಕಳೆದುಹೋದರೆ ಬ್ಯಾಂಕ್‌ಗೆ ತಿಳಿಸಿ."
+      },
+      {
+        "id": "backup",
+        "title": "ಡೇಟಾ ಬ್ಯಾಕಪ್ ಮತ್ತು ಮರುಪಡೆಯುವಿಕೆ",
+        "keywords": [
+          "ಬ್ಯಾಕಪ್",
+          "ಡೇಟಾ ಬ್ಯಾಕಪ್",
+          "ಮರುಸ್ಥಾಪನೆ",
+          "ಮರುಪಡೆಯುವಿಕೆ",
+          "ಬಾಹ್ಯ ಡ್ರೈವ್",
+          "ಪೆನ್‌ಡ್ರೈವ್",
+          "ಯುಎಸ್‌ಬಿ ಡ್ರೈವ್",
+          "ಕಳೆದುಹೋದ ಕಡತ"
+        ],
+        "summary": "ಮೂಲ ಮಾಹಿತಿ ಕಳೆದುಹೋದರೆ ಮರುಪಡೆಯಲು ಇಡುವ ಹೆಚ್ಚುವರಿ ಪ್ರತಿಯೇ ಬ್ಯಾಕಪ್.",
+        "details": "ಮುಖ್ಯ ಕಡತಗಳ ಪ್ರತಿಗಳನ್ನು ಬಾಹ್ಯ ಡ್ರೈವ್ ಅಥವಾ ವಿಶ್ವಾಸಾರ್ಹ ಕ್ಲೌಡ್‌ನಲ್ಲಿ ಇಡಿ. ಬ್ಯಾಕಪ್ ತೆರೆಯಬಹುದೇ ಪರೀಕ್ಷಿಸಿ.",
+        "safety": "ಬಳಸದಾಗ ಬ್ಯಾಕಪ್ ಡ್ರೈವ್ ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ ಮತ್ತು ಕ್ಲೌಡ್ ಖಾತೆ ಸುರಕ್ಷಿತವಾಗಿಡಿ."
+      },
+      {
+        "id": "accessibility",
+        "title": "ಡಿಜಿಟಲ್ ಪ್ರವೇಶಸಾಧ್ಯತೆ",
+        "keywords": [
+          "ಪ್ರವೇಶಸಾಧ್ಯತೆ",
+          "ಸ್ಕ್ರೀನ್ ರೀಡರ್",
+          "ಧ್ವನಿ ಟೈಪಿಂಗ್",
+          "ಪಠ್ಯದಿಂದ ಧ್ವನಿ",
+          "ಧ್ವನಿಯಿಂದ ಪಠ್ಯ",
+          "ಮ್ಯಾಗ್ನಿಫೈಯರ್",
+          "ಕ್ಯಾಪ್ಷನ್",
+          "ಸಹಾಯಕ ತಂತ್ರಜ್ಞಾನ"
+        ],
+        "summary": "ವಿಭಿನ್ನ ಸಾಮರ್ಥ್ಯ ಹೊಂದಿರುವ ಜನರು ಡಿಜಿಟಲ್ ಸಾಧನಗಳನ್ನು ಸುಲಭವಾಗಿ ಬಳಸಲು ಪ್ರವೇಶಸಾಧ್ಯತೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+        "details": "ಸ್ಕ್ರೀನ್ ರೀಡರ್ ಪರದೆಯ ಪಠ್ಯ ಓದುತ್ತದೆ. ಕ್ಯಾಪ್ಷನ್ ಮಾತನ್ನು ತೋರಿಸುತ್ತದೆ; ಧ್ವನಿ ಟೈಪಿಂಗ್ ಮಾತನ್ನು ಪಠ್ಯವಾಗಿಸುತ್ತದೆ.",
+        "safety": "ವಿಶ್ವಾಸಾರ್ಹ ಸಾಧನ ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಪ್ರವೇಶಸಾಧ್ಯತಾ ವೈಶಿಷ್ಟ್ಯ ಬಳಸಿ. ಹಂಚಿದ ಸಾಧನದಲ್ಲಿ ಮಾಹಿತಿಯನ್ನು ರಕ್ಷಿಸಿ."
+      },
+      {
+        "id": "ai",
+        "title": "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಅರಿವು",
+        "keywords": [
+          "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ",
+          "ಎಐ",
+          "ಚಾಟ್‌ಜಿಪಿಟಿ",
+          "ಜನರೇಟಿವ್ ಎಐ",
+          "ಮಷಿನ್ ಲರ್ನಿಂಗ್",
+          "ಎಐ ಚಾಟ್‌ಬಾಟ್",
+          "ಪ್ರಾಂಪ್ಟ್",
+          "ಡೀಪ್‌ಫೇಕ್",
+          "ಚಾಟ್‌ಬಾಟ್"
+        ],
+        "summary": "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಮಾದರಿಗಳನ್ನು ಗುರುತಿಸಲು, ವಿಷಯ ರಚಿಸಲು ಮತ್ತು ಕಾರ್ಯಗಳಿಗೆ ಸಹಾಯ ಮಾಡುವ ತಂತ್ರಜ್ಞಾನ.",
+        "details": "ಜನರೇಟಿವ್ AI ಪಠ್ಯ ಮತ್ತು ಚಿತ್ರ ರಚಿಸಬಹುದು. AI ತಪ್ಪು ಮಾಡಬಹುದು; ಮುಖ್ಯ ಮಾಹಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ. ಡೀಪ್‌ಫೇಕ್ ಕೃತಕವಾಗಿ ಬದಲಾಯಿಸಿದ ಮಾಧ್ಯಮ.",
+        "safety": "AI ಸಾಧನಗಳಲ್ಲಿ ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ ಖಾಸಗಿ ದಾಖಲೆ ನಮೂದಿಸಬೇಡಿ. ಅನುಮಾನಾಸ್ಪದ ಧ್ವನಿ ಮತ್ತು ಚಿತ್ರ ಪರಿಶೀಲಿಸಿ."
+      },
+      {
+        "id": "learning",
+        "title": "ಡಿಜಿಟಲ್ ಕಲಿಕೆ ಮತ್ತು ಆನ್‌ಲೈನ್ ಕೋರ್ಸ್‌ಗಳು",
+        "keywords": [
+          "ಆನ್‌ಲೈನ್ ಕಲಿಕೆ",
+          "ಇ-ಲರ್ನಿಂಗ್",
+          "ಆನ್‌ಲೈನ್ ಕೋರ್ಸ್",
+          "ಕಲಿಕಾ ವೇದಿಕೆ",
+          "ಡಿಜಿಟಲ್ ತರಗತಿ",
+          "ಟ್ಯುಟೋರಿಯಲ್",
+          "ಶೈಕ್ಷಣಿಕ ವೀಡಿಯೊ",
+          "ಅಸೈನ್‌ಮೆಂಟ್ ಅಪ್‌ಲೋಡ್",
+          "ಕಲಿಕಾ ಆಪ್"
+        ],
+        "summary": "ಡಿಜಿಟಲ್ ಕಲಿಕೆ ವೆಬ್‌ಸೈಟ್, ಆಪ್ ಮತ್ತು ಆನ್‌ಲೈನ್ ಸಂಪನ್ಮೂಲಗಳ ಮೂಲಕ ಶಿಕ್ಷಣಕ್ಕೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+        "details": "ವಿದ್ಯಾರ್ಥಿಗಳು ಪಾಠ ವೀಕ್ಷಿಸಿ, ವಿಷಯ ಓದಿ, ಅಸೈನ್‌ಮೆಂಟ್ ಸಲ್ಲಿಸಿ ಮತ್ತು ಆನ್‌ಲೈನ್ ಪರೀಕ್ಷೆ ಬರೆಯಬಹುದು. ಕೋರ್ಸ್ ವಿವರ ಪರಿಶೀಲಿಸಿ.",
+        "safety": "ವಿಶ್ವಾಸಾರ್ಹ ಕಲಿಕಾ ವೇದಿಕೆ ಬಳಸಿ ಮತ್ತು ಅನುಮಾನಾಸ್ಪದ ಪಾವತಿ ಲಿಂಕ್ ತಪ್ಪಿಸಿ."
+      },
+      {
+        "id": "desktop",
+        "title": "ಡೆಸ್ಕ್‌ಟಾಪ್ ಕಂಪ್ಯೂಟರ್",
+        "keywords": [
+          "ಡೆಸ್ಕ್‌ಟಾಪ್",
+          "ಡೆಸ್ಕ್‌ಟಾಪ್ ಕಂಪ್ಯೂಟರ್"
+        ],
+        "summary": "ಡೆಸ್ಕ್‌ಟಾಪ್ ಕಂಪ್ಯೂಟರ್ ಮೇಜಿನ ಮೇಲೆ ಅಥವಾ ನಿಗದಿತ ಸ್ಥಳದಲ್ಲಿ ಬಳಸಲು ವಿನ್ಯಾಸಗೊಳಿಸಿದ ವೈಯಕ್ತಿಕ ಕಂಪ್ಯೂಟರ್. ಇದರಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ಪ್ರತ್ಯೇಕ ಮಾನಿಟರ್, ಕೀಬೋರ್ಡ್, ಮೌಸ್ ಮತ್ತು ಸಿಸ್ಟಮ್ ಯುನಿಟ್ ಇರುತ್ತವೆ.",
+        "details": "ಸಿಸ್ಟಮ್ ಯುನಿಟ್‌ನಲ್ಲಿ ಪ್ರೊಸೆಸರ್, ಮೆಮೊರಿ ಮತ್ತು ಸಂಗ್ರಹಣಾ ಸಾಧನಗಳಿರುತ್ತವೆ. ಅನೇಕ ಲ್ಯಾಪ್‌ಟಾಪ್‌ಗಳಿಗಿಂತ ಡೆಸ್ಕ್‌ಟಾಪ್ ಅನ್ನು ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡುವುದು ಸುಲಭವಾಗಿರಬಹುದು.",
+        "safety": "ಗಾಳಿಯಾಡುವ ಸ್ಥಳದಲ್ಲಿ ಇಡಿ, ದೂರ ಹೋಗುವಾಗ ಲಾಕ್ ಮಾಡಿ ಮತ್ತು ಸರಿಯಾಗಿ ಶಟ್‌ಡೌನ್ ಮಾಡಿ."
+      },
+      {
+        "id": "keyboard",
+        "title": "ಕೀಬೋರ್ಡ್",
+        "keywords": [
+          "ಕೀಬೋರ್ಡ್",
+          "ಕೀಲಿಮಣೆ",
+          "ಟೈಪಿಂಗ್ ಸಾಧನ"
+        ],
+        "summary": "ಕೀಬೋರ್ಡ್ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಅಕ್ಷರಗಳು, ಸಂಖ್ಯೆಗಳು ಮತ್ತು ಆಜ್ಞೆಗಳನ್ನು ನಮೂದಿಸಲು ಬಳಸುವ ಇನ್‌ಪುಟ್ ಸಾಧನ.",
+        "details": "ಇದರಲ್ಲಿ ಅಕ್ಷರ ಕೀಲಿಗಳು, ಸಂಖ್ಯಾ ಕೀಲಿಗಳು, Enter, Spacebar, Backspace, Shift ಮತ್ತು Ctrl ಇರುತ್ತವೆ. ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು ಕೆಲಸವನ್ನು ವೇಗವಾಗಿ ಮಾಡಲು ಸಹಾಯ ಮಾಡುತ್ತವೆ.",
+        "safety": "ದ್ರವ ಪದಾರ್ಥಗಳಿಂದ ದೂರವಿಡಿ. ಪರದೆಯನ್ನು ಇತರರು ನೋಡುತ್ತಿರುವಾಗ ಖಾಸಗಿ ಮಾಹಿತಿಯನ್ನು ಟೈಪ್ ಮಾಡಬೇಡಿ."
+      },
+      {
+        "id": "mouse",
+        "title": "ಕಂಪ್ಯೂಟರ್ ಮೌಸ್",
+        "keywords": [
+          "ಕಂಪ್ಯೂಟರ್ ಮೌಸ್",
+          "ಮೌಸ್ ಪಾಯಿಂಟರ್"
+        ],
+        "summary": "ಕಂಪ್ಯೂಟರ್ ಮೌಸ್ ಪಾಯಿಂಟರ್ ಚಲಿಸಲು, ಆಯ್ಕೆ ಮಾಡಲು, ಕ್ಲಿಕ್ ಮಾಡಲು ಮತ್ತು ಪುಟಗಳನ್ನು ಸ್ಕ್ರೋಲ್ ಮಾಡಲು ಬಳಸುವ ಇನ್‌ಪುಟ್ ಸಾಧನ.",
+        "details": "ಎಡ ಬಟನ್ ಸಾಮಾನ್ಯವಾಗಿ ಆಯ್ಕೆಮಾಡುತ್ತದೆ, ಬಲ ಬಟನ್ ಆಯ್ಕೆ ಮೆನು ತೆರೆಯುತ್ತದೆ ಮತ್ತು ಸ್ಕ್ರೋಲ್ ಚಕ್ರ ಪುಟವನ್ನು ಚಲಿಸುತ್ತದೆ.",
+        "safety": "ಮೌಸ್ ಸ್ವಚ್ಛವಾಗಿಡಿ ಮತ್ತು ಅಪರಿಚಿತ ಪಾಪ್‌ಅಪ್‌ಗಳು ಅಥವಾ ಅನುಮಾನಾಸ್ಪದ ಡೌನ್‌ಲೋಡ್ ಬಟನ್‌ಗಳನ್ನು ಕ್ಲಿಕ್ ಮಾಡಬೇಡಿ."
+      },
+      {
+        "id": "cpu",
+        "title": "ಸಿಪಿಯು",
+        "keywords": [
+          "ಸಿಪಿಯು",
+          "ಕೇಂದ್ರ ಸಂಸ್ಕರಣ ಘಟಕ",
+          "ಪ್ರೊಸೆಸರ್"
+        ],
+        "summary": "CPU ಅಥವಾ ಕೇಂದ್ರ ಸಂಸ್ಕರಣ ಘಟಕವು ಪ್ರೋಗ್ರಾಂ ಸೂಚನೆಗಳನ್ನು ಕಾರ್ಯಗತಗೊಳಿಸಿ ಲೆಕ್ಕಾಚಾರಗಳನ್ನು ಮಾಡುತ್ತದೆ. ಇದನ್ನು ಕಂಪ್ಯೂಟರ್‌ನ ಮೆದುಳು ಎಂದು ಕರೆಯುತ್ತಾರೆ.",
+        "details": "ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಚಲಾಯಿಸಲು CPU ಮೆಮೊರಿ ಮತ್ತು ಇತರ ಭಾಗಗಳೊಂದಿಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ.",
+        "safety": "ಗಾಳಿಯ ದ್ವಾರಗಳನ್ನು ಮುಚ್ಚಬೇಡಿ; ಹೀಟ್ ಹೆಚ್ಚಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ."
+      },
+      {
+        "id": "monitor",
+        "title": "ಮಾನಿಟರ್",
+        "keywords": [
+          "ಮಾನಿಟರ್",
+          "ಕಂಪ್ಯೂಟರ್ ಪರದೆ"
+        ],
+        "summary": "ಮಾನಿಟರ್ ಕಂಪ್ಯೂಟರ್‌ನಿಂದ ಪಠ್ಯ, ಚಿತ್ರ, ವೀಡಿಯೊ ಮತ್ತು ಇತರ ಮಾಹಿತಿಯನ್ನು ತೋರಿಸುವ ಔಟ್‌ಪುಟ್ ಸಾಧನ.",
+        "details": "ಮಾನಿಟರ್‌ಗಳು ವಿವಿಧ ಗಾತ್ರ ಮತ್ತು ರೆಸಲ್ಯೂಷನ್‌ಗಳಲ್ಲಿ ಲಭ್ಯವಿವೆ. ರೆಸಲ್ಯೂಷನ್ ಚಿತ್ರದಲ್ಲಿನ ಪಿಕ್ಸೆಲ್‌ಗಳ ಸಂಖ್ಯೆಯನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "safety": "ಕಣ್ಣಿನ ಆರಾಮಕ್ಕೆ ತಕ್ಕಂತೆ ಬೆಳಕು ಹೊಂದಿಸಿ ಮತ್ತು ದೀರ್ಘಕಾಲ ಪರದೆ ನೋಡುವಾಗ ವಿರಾಮ ತೆಗೆದುಕೊಳ್ಳಿ."
+      },
+      {
+        "id": "laptop",
+        "title": "ಲ್ಯಾಪ್‌ಟಾಪ್ ಕಂಪ್ಯೂಟರ್",
+        "keywords": [
+          "ಲ್ಯಾಪ್‌ಟಾಪ್",
+          "ನೋಟ್‌ಬುಕ್ ಕಂಪ್ಯೂಟರ್"
+        ],
+        "summary": "ಲ್ಯಾಪ್‌ಟಾಪ್ ಅಂತರ್ನಿರ್ಮಿತ ಪರದೆ, ಕೀಬೋರ್ಡ್, ಪಾಯಿಂಟಿಂಗ್ ಸಾಧನ ಮತ್ತು ರೀಚಾರ್ಜ್ ಮಾಡಬಹುದಾದ ಬ್ಯಾಟರಿಯುಳ್ಳ ಸಾಗಿಸಬಹುದಾದ ಕಂಪ್ಯೂಟರ್.",
+        "details": "ಇದು ಬ್ಯಾಟರಿ ಅಥವಾ ಪವರ್ ಅಡಾಪ್ಟರ್ ಮೂಲಕ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಮತ್ತು ಸ್ಥಳಾಂತರಿಸಲು ಅನುಕೂಲಕರವಾಗಿದೆ.",
+        "safety": "ಸರಿಯಾದ ಚಾರ್ಜರ್ ಬಳಸಿ. ಗಾಳಿಯಾಡುವಿಕೆಯನ್ನು ತಡೆಯುವ ಮೃದು ಮೇಲ್ಮೈಗಳ ಮೇಲೆ ದೀರ್ಘಕಾಲ ಇಡಬೇಡಿ."
+      },
+      {
+        "id": "hardware",
+        "title": "ಕಂಪ್ಯೂಟರ್ ಹಾರ್ಡ್‌ವೇರ್",
+        "keywords": [
+          "ಹಾರ್ಡ್‌ವೇರ್",
+          "ಕಂಪ್ಯೂಟರ್ ಭೌತಿಕ ಭಾಗಗಳು"
+        ],
+        "summary": "ಕಂಪ್ಯೂಟರ್ ಹಾರ್ಡ್‌ವೇರ್ ಎಂದರೆ ನೋಡಲು ಅಥವಾ ಮುಟ್ಟಲು ಸಾಧ್ಯವಾಗುವ ಕಂಪ್ಯೂಟರ್‌ನ ಭೌತಿಕ ಭಾಗಗಳು.",
+        "details": "CPU, ಮಾನಿಟರ್, ಕೀಬೋರ್ಡ್, ಮೌಸ್, ಮದರ್‌ಬೋರ್ಡ್, ಮೆಮೊರಿ ಮತ್ತು ಸ್ಟೋರೇಜ್ ಡ್ರೈವ್ ಉದಾಹರಣೆಗಳು. ಹಾರ್ಡ್‌ವೇರ್ ಸಾಫ್ಟ್‌ವೇರ್ ಜೊತೆಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ.",
+        "safety": "ತರಬೇತಿ ಇಲ್ಲದೆ ವಿದ್ಯುತ್ ಸಂಪರ್ಕಿತ ಸಾಧನವನ್ನು ತೆರೆಯಬೇಡಿ ಅಥವಾ ದುರಸ್ತಿ ಮಾಡಬೇಡಿ."
+      },
+      {
+        "id": "software",
+        "title": "ಕಂಪ್ಯೂಟರ್ ಸಾಫ್ಟ್‌ವೇರ್",
+        "keywords": [
+          "ಸಾಫ್ಟ್‌ವೇರ್",
+          "ಕಂಪ್ಯೂಟರ್ ಪ್ರೋಗ್ರಾಂ",
+          "ಅಪ್ಲಿಕೇಶನ್"
+        ],
+        "summary": "ಸಾಫ್ಟ್‌ವೇರ್ ಎಂದರೆ ಕಂಪ್ಯೂಟರ್ ಹಾರ್ಡ್‌ವೇರ್ ಏನು ಮಾಡಬೇಕು ಎಂದು ತಿಳಿಸುವ ಪ್ರೋಗ್ರಾಂಗಳು ಮತ್ತು ಸೂಚನೆಗಳ ಸಮೂಹ.",
+        "details": "ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್, ವೆಬ್ ಬ್ರೌಸರ್, ಆಟಗಳು ಮತ್ತು ವರ್ಡ್ ಪ್ರೊಸೆಸರ್‌ಗಳು ಸಾಫ್ಟ್‌ವೇರ್ ಉದಾಹರಣೆಗಳು.",
+        "safety": "ಅಧಿಕೃತ ಅಥವಾ ವಿಶ್ವಾಸಾರ್ಹ ಮೂಲಗಳಿಂದ ಮಾತ್ರ ಸಾಫ್ಟ್‌ವೇರ್ ಸ್ಥಾಪಿಸಿ ಮತ್ತು ನವೀಕರಿಸಿ."
+      },
+      {
+        "id": "printer",
+        "title": "ಪ್ರಿಂಟರ್",
+        "keywords": [
+          "ಪ್ರಿಂಟರ್",
+          "ಮುದ್ರಣ ಸಾಧನ"
+        ],
+        "summary": "ಪ್ರಿಂಟರ್ ಡಿಜಿಟಲ್ ಪಠ್ಯ, ಚಿತ್ರ ಅಥವಾ ದಾಖಲೆಗಳ ಕಾಗದದ ಪ್ರತಿಯನ್ನು ನೀಡುವ ಔಟ್‌ಪುಟ್ ಸಾಧನ.",
+        "details": "ಇಂಕ್‌ಜೆಟ್ ಮತ್ತು ಲೇಸರ್ ಪ್ರಿಂಟರ್ ಸಾಮಾನ್ಯ ವಿಧಗಳು. ಮುದ್ರಿಸುವ ಮೊದಲು ಪುಟಗಳು, ಪ್ರತಿಗಳ ಸಂಖ್ಯೆ ಮತ್ತು ಪ್ರಿಂಟರ್ ಪರಿಶೀಲಿಸಿ.",
+        "safety": "ವೈಯಕ್ತಿಕ ಅಥವಾ ಹಣಕಾಸು ಮಾಹಿತಿಯಿರುವ ಮುದ್ರಿತ ದಾಖಲೆಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ತೆಗೆದುಕೊಳ್ಳಿ."
+      },
+      {
+        "id": "operating_system",
+        "title": "ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್",
+        "keywords": [
+          "ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್",
+          "ವಿಂಡೋಸ್",
+          "ಮ್ಯಾಕ್ಓಎಸ್",
+          "ಲಿನಕ್ಸ್"
+        ],
+        "summary": "ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಕಂಪ್ಯೂಟರ್ ಹಾರ್ಡ್‌ವೇರ್, ಕಡತಗಳು, ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಮತ್ತು ಬಳಕೆದಾರರ ಸಂವಹನವನ್ನು ನಿರ್ವಹಿಸುವ ಸಿಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್.",
+        "details": "Windows, macOS, Linux, Android ಮತ್ತು iOS ಉದಾಹರಣೆಗಳು. ಇದರಲ್ಲಿಯೇ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ.",
+        "safety": "ಭದ್ರತಾ ತಿದ್ದುಪಡಿಗಳಿಗಾಗಿ ಅಧಿಕೃತ ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ಸ್ಥಾಪಿಸಿ."
+      },
+      {
+        "id": "file_folder",
+        "title": "ಕಡತಗಳು ಮತ್ತು ಫೋಲ್ಡರ್‌ಗಳು",
+        "keywords": [
+          "ಫೈಲ್",
+          "ಕಡತ",
+          "ಫೋಲ್ಡರ್",
+          "ಕಡತಕೋಶ"
+        ],
+        "summary": "ಫೈಲ್ ಎಂದರೆ ದಾಖಲೆ, ಚಿತ್ರ, ವೀಡಿಯೊ ಅಥವಾ ಸ್ಪ್ರೆಡ್‌ಶೀಟ್‌ನಂತಹ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸುವುದು. ಫೋಲ್ಡರ್ ಫೈಲ್‌ಗಳನ್ನು ವ್ಯವಸ್ಥಿತಗೊಳಿಸುತ್ತದೆ.",
+        "details": "ಅರ್ಥಪೂರ್ಣ ಹೆಸರು ನೀಡಿ ಮತ್ತು ವಿಷಯ ಅಥವಾ ಯೋಜನೆಯ ಪ್ರಕಾರ ಫೋಲ್ಡರ್ ರಚಿಸಿ. .pdf, .docx, .jpg ಮತ್ತು .xlsx ಸಾಮಾನ್ಯ ವಿಸ್ತರಣೆಗಳು.",
+        "safety": "ಮುಖ್ಯ ಫೈಲ್‌ಗಳ ಬ್ಯಾಕಪ್ ಇಡಿ ಮತ್ತು ಅಪರಿಚಿತರಿಂದ ಬಂದ ಅನಿರೀಕ್ಷಿತ ಫೈಲ್ ತೆರೆಯಬೇಡಿ."
+      },
+      {
+        "id": "screenshot",
+        "title": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್",
+        "keywords": [
+          "ಸ್ಕ್ರೀನ್‌ಶಾಟ್",
+          "ಪರದೆ ಚಿತ್ರ",
+          "ಸ್ಕ್ರೀನ್ ಕ್ಯಾಪ್ಚರ್"
+        ],
+        "summary": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಎಂದರೆ ಸಾಧನದ ಪರದೆಯಲ್ಲಿ ಕಾಣುತ್ತಿರುವುದನ್ನು ಚಿತ್ರವಾಗಿ ಸೆರೆಹಿಡಿಯುವುದು.",
+        "details": "ಸೂಚನೆಗಳನ್ನು ಉಳಿಸಲು ಅಥವಾ ತಾಂತ್ರಿಕ ಸಮಸ್ಯೆ ತೋರಿಸಲು ಇದು ಸಹಾಯ ಮಾಡುತ್ತದೆ. ವಿಧಾನವು ಸಾಧನ ಮತ್ತು ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್‌ಗೆ ಅನುಗುಣವಾಗಿರುತ್ತದೆ.",
+        "safety": "ಹಂಚುವ ಮೊದಲು ಪಾಸ್‌ವರ್ಡ್, OTP, ಖಾತೆ ಸಂಖ್ಯೆ ಮತ್ತು ಖಾಸಗಿ ಸಂದೇಶಗಳನ್ನು ಮರೆಮಾಡಿ."
+      },
+      {
+        "id": "search_engine",
+        "title": "ಹುಡುಕಾಟ ಎಂಜಿನ್",
+        "keywords": [
+          "ಹುಡುಕಾಟ ಎಂಜಿನ್",
+          "ಗೂಗಲ್ ಹುಡುಕಾಟ",
+          "ವೆಬ್ ಹುಡುಕಾಟ"
+        ],
+        "summary": "ಹುಡುಕಾಟ ಎಂಜಿನ್ ಪದಗಳು ಅಥವಾ ವಾಕ್ಯಗಳ ಮೂಲಕ ಇಂಟರ್ನೆಟ್‌ನಲ್ಲಿನ ವೆಬ್‌ಪುಟಗಳು ಮತ್ತು ಮಾಹಿತಿಯನ್ನು ಹುಡುಕಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+        "details": "ನಿರ್ದಿಷ್ಟ ಪದಗಳನ್ನು ಬಳಸಿ, ವಿಶ್ವಾಸಾರ್ಹ ಮೂಲಗಳನ್ನು ಹೋಲಿಸಿ ಮತ್ತು ಬದಲಾಗಬಹುದಾದ ಮಾಹಿತಿಯ ದಿನಾಂಕ ಪರಿಶೀಲಿಸಿ.",
+        "safety": "ಮೊದಲ ಫಲಿತಾಂಶವನ್ನೇ ತಕ್ಷಣ ನಂಬಬೇಡಿ; ಜಾಹೀರಾತು ಮತ್ತು ತಪ್ಪುಮಾಹಿತಿ ಇರಬಹುದು."
+      },
+      {
+        "id": "download",
+        "title": "ಫೈಲ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡುವುದು",
+        "keywords": [
+          "ಡೌನ್‌ಲೋಡ್",
+          "ಫೈಲ್ ಡೌನ್‌ಲೋಡ್",
+          "ಇಳಿಸಿಕೊಳ್ಳುವುದು"
+        ],
+        "summary": "ಡೌನ್‌ಲೋಡ್ ಎಂದರೆ ಆನ್‌ಲೈನ್ ಸೇವೆ ಅಥವಾ ಬೇರೆ ಕಂಪ್ಯೂಟರ್‌ನಿಂದ ಫೈಲ್ ಅನ್ನು ನಿಮ್ಮ ಸಾಧನಕ್ಕೆ ನಕಲಿಸುವುದು.",
+        "details": "ಡೌನ್‌ಲೋಡ್ ಆದ ನಂತರ ಫೈಲ್ ಹೆಸರು, ಪ್ರಕಾರ ಮತ್ತು ಮೂಲ ಪರಿಶೀಲಿಸಿ.",
+        "safety": "ವಿಶ್ವಾಸಾರ್ಹ ವೆಬ್‌ಸೈಟ್‌ಗಳಿಂದ ನಿರೀಕ್ಷಿತ ಫೈಲ್‌ಗಳನ್ನು ಮಾತ್ರ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ. ಅಪರಿಚಿತ executable ಫೈಲ್‌ಗಳನ್ನು ತಪ್ಪಿಸಿ."
+      },
+      {
+        "id": "upload",
+        "title": "ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡುವುದು",
+        "keywords": [
+          "ಅಪ್‌ಲೋಡ್",
+          "ಫೈಲ್ ಅಪ್‌ಲೋಡ್",
+          "ಕಡತ ಕಳುಹಿಸುವುದು"
+        ],
+        "summary": "ಅಪ್‌ಲೋಡ್ ಎಂದರೆ ನಿಮ್ಮ ಸಾಧನದಿಂದ ವೆಬ್‌ಸೈಟ್, ಕ್ಲೌಡ್ ಸೇವೆ ಅಥವಾ ಬೇರೆ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಫೈಲ್ ಕಳುಹಿಸುವುದು.",
+        "details": "ಅಸೈನ್‌ಮೆಂಟ್ ಸಲ್ಲಿಸುವುದು, ಪ್ರೊಫೈಲ್ ಚಿತ್ರ ಸೇರಿಸುವುದು ಮತ್ತು ಕ್ಲೌಡ್‌ಗೆ ದಾಖಲೆ ಉಳಿಸುವುದು ಉದಾಹರಣೆಗಳು.",
+        "safety": "ಅಪ್‌ಲೋಡ್ ಮಾಡುವ ಮೊದಲು ಗಮ್ಯಸ್ಥಾನ ಮತ್ತು ಹಂಚಿಕೆ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+      },
+      {
+        "id": "browser_cache",
+        "title": "ಬ್ರೌಸರ್ ಕ್ಯಾಶ್",
+        "keywords": [
+          "ಬ್ರೌಸರ್ ಕ್ಯಾಶ್",
+          "ಕ್ಯಾಶ್ ಡೇಟಾ"
+        ],
+        "summary": "ಬ್ರೌಸರ್ ಕ್ಯಾಶ್ ಎಂದರೆ ವೆಬ್‌ಸೈಟ್‌ಗಳು ವೇಗವಾಗಿ ತೆರೆಯಲು ಬ್ರೌಸರ್ ತಾತ್ಕಾಲಿಕವಾಗಿ ಉಳಿಸುವ ಚಿತ್ರಗಳು ಮತ್ತು ಪುಟದ ಸಂಪನ್ಮೂಲಗಳು.",
+        "details": "ಕ್ಯಾಶ್ ತೆರವುಗೊಳಿಸುವುದರಿಂದ ಕೆಲವೊಮ್ಮೆ ಪುಟದ ಸಮಸ್ಯೆಗಳು ಸರಿಯಾಗಬಹುದು; ಮುಂದಿನ ಬಾರಿ ಪುಟ ನಿಧಾನವಾಗಿ ತೆರೆಯಬಹುದು.",
+        "safety": "ಕ್ಯಾಶ್ ಮತ್ತು ಉಳಿಸಿದ ಪಾಸ್‌ವರ್ಡ್ ಒಂದೇ ಅಲ್ಲ. ಬ್ರೌಸರ್ ಡೇಟಾ ಅಳಿಸುವ ಮೊದಲು ಆಯ್ಕೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+      },
+      {
+        "id": "qr_code",
+        "title": "ಕ್ಯೂಆರ್ ಕೋಡ್",
+        "keywords": [
+          "ಕ್ಯೂಆರ್ ಕೋಡ್",
+          "ಕ್ಯೂಆರ್",
+          "QR ಸ್ಕ್ಯಾನ್"
+        ],
+        "summary": "QR ಕೋಡ್ ವೆಬ್‌ಸೈಟ್ ಲಿಂಕ್ ಅಥವಾ ಪಾವತಿ ವಿವರಗಳಂತಹ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸಬಲ್ಲ ಎರಡು ಆಯಾಮದ ಬಾರ್‌ಕೋಡ್.",
+        "details": "ಫೋನ್ ಕ್ಯಾಮೆರಾ ಅಥವಾ QR ಸ್ಕ್ಯಾನರ್ ಇದನ್ನು ಓದುತ್ತದೆ. ಪಾವತಿಯಲ್ಲಿ ಅನುಮೋದಿಸುವ ಮೊದಲು ಸ್ವೀಕರಿಸುವವರ ಹೆಸರು ಮತ್ತು ಮೊತ್ತ ಪರಿಶೀಲಿಸಿ.",
+        "safety": "QR ಕೋಡ್ ನಕಲಿ ವೆಬ್‌ಸೈಟ್ ಅಥವಾ ಪಾವತಿ ವಿನಂತಿಗೆ ಕರೆದೊಯ್ಯಬಹುದು. ಹಣ ಸ್ವೀಕರಿಸಲು UPI PIN ನಮೂದಿಸಬೇಡಿ."
+      },
+      {
+        "id": "otp",
+        "title": "ಒನ್ ಟೈಮ್ ಪಾಸ್‌ವರ್ಡ್ (OTP)",
+        "keywords": [
+          "ಒಟಿಪಿ",
+          "ಒನ್ ಟೈಮ್ ಪಾಸ್‌ವರ್ಡ್",
+          "ಪರಿಶೀಲನಾ ಕೋಡ್"
+        ],
+        "summary": "OTP ಲಾಗಿನ್, ವಹಿವಾಟು ಅಥವಾ ಇತರ ಕ್ರಿಯೆಯನ್ನು ಪರಿಶೀಲಿಸಲು ಬಳಸುವ ತಾತ್ಕಾಲಿಕ ಕೋಡ್. ಇದು ಸಾಮಾನ್ಯವಾಗಿ ಸ್ವಲ್ಪ ಸಮಯ ಅಥವಾ ಒಂದು ಬಳಕೆಗೆ ಮಾತ್ರ ಮಾನ್ಯ.",
+        "details": "ಸೇವೆಯು SMS, ಇಮೇಲ್ ಅಥವಾ ಆಥೆಂಟಿಕೇಟರ್ ಅಪ್ಲಿಕೇಶನ್ ಮೂಲಕ OTP ಕಳುಹಿಸಬಹುದು. ನೀವು ಆರಂಭಿಸಿದ ಅಧಿಕೃತ ಸೇವೆಯಲ್ಲೇ ನಮೂದಿಸಿ.",
+        "safety": "ಫೋನ್ ಮಾಡಿದವರಿಗೆ ಅಥವಾ ಚಾಟ್‌ನಲ್ಲಿ OTP ಹೇಳಬೇಡಿ. ಅದನ್ನು ಪಡೆದವರು ನಿಮ್ಮ ಖಾತೆ ಪ್ರವೇಶಿಸಬಹುದು ಅಥವಾ ಕ್ರಿಯೆ ಅನುಮೋದಿಸಬಹುದು."
+      },
+      {
+        "id": "upi_pin",
+        "title": "ಯುಪಿಐ ಪಿನ್",
+        "keywords": [
+          "ಯುಪಿಐ ಪಿನ್",
+          "UPI ಪಿನ್"
+        ],
+        "summary": "UPI PIN UPI ಪಾವತಿ ಅಥವಾ ಕೆಲವು ಬ್ಯಾಂಕಿಂಗ್ ಕ್ರಿಯೆಗಳನ್ನು ಅನುಮೋದಿಸಲು ಬಳಸುವ ರಹಸ್ಯ ಸಂಖ್ಯಾ ಕೋಡ್.",
+        "details": "ಹಣ ಕಳುಹಿಸುವಾಗ ಅಥವಾ ವಹಿವಾಟು ಅನುಮೋದಿಸುವಾಗ ನಿಮ್ಮ ವಿಶ್ವಾಸಾರ್ಹ UPI ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲೇ ನಮೂದಿಸಿ.",
+        "safety": "ಹಣ ಸ್ವೀಕರಿಸಲು UPI PIN ಅಗತ್ಯವಿಲ್ಲ. ಬ್ಯಾಂಕ್ ಸಿಬ್ಬಂದಿ ಎಂದು ಹೇಳುವವರಿಗೂ ಅದನ್ನು ತಿಳಿಸಬೇಡಿ."
+      },
+      {
+        "id": "cyberbullying",
+        "title": "ಸೈಬರ್ ಬುಲ್ಲಿಯಿಂಗ್",
+        "keywords": [
+          "ಸೈಬರ್ ಬುಲ್ಲಿಯಿಂಗ್",
+          "ಆನ್‌ಲೈನ್ ಕಿರುಕುಳ",
+          "ಆನ್‌ಲೈನ್ ಹಿಂಸೆ"
+        ],
+        "summary": "ಸೈಬರ್ ಬುಲ್ಲಿಯಿಂಗ್ ಎಂದರೆ ಮೆಸೇಜಿಂಗ್ ಅಪ್ಲಿಕೇಶನ್ ಅಥವಾ ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮದ ಮೂಲಕ ಮರುಮರು ಕಿರುಕುಳ, ಬೆದರಿಕೆ ಅಥವಾ ಅವಮಾನ ಮಾಡುವುದು.",
+        "details": "ನಿಂದನಾತ್ಮಕ ಸಂದೇಶಗಳು, ವದಂತಿ ಹರಡುವುದು, ಅನುಮತಿಯಿಲ್ಲದೆ ಖಾಸಗಿ ಚಿತ್ರ ಹಂಚುವುದು ಇದರ ಉದಾಹರಣೆಗಳು.",
+        "safety": "ಪ್ರತಿಯಾಗಿ ಕಿರುಕುಳ ನೀಡಬೇಡಿ. ಸಾಕ್ಷಿ ಉಳಿಸಿ, ಖಾತೆಯನ್ನು ಬ್ಲಾಕ್ ಮತ್ತು ವರದಿ ಮಾಡಿ, ವಿಶ್ವಾಸಾರ್ಹ ವ್ಯಕ್ತಿಗೆ ತಿಳಿಸಿ."
+      },
+      {
+        "id": "digital_footprint",
+        "title": "ಡಿಜಿಟಲ್ ಹೆಜ್ಜೆಗುರುತು",
+        "keywords": [
+          "ಡಿಜಿಟಲ್ ಹೆಜ್ಜೆಗುರುತು",
+          "ಆನ್‌ಲೈನ್ ಚಟುವಟಿಕೆ ಗುರುತು"
+        ],
+        "summary": "ಡಿಜಿಟಲ್ ಹೆಜ್ಜೆಗುರುತು ಎಂದರೆ ಪೋಸ್ಟ್, ಕಾಮೆಂಟ್, ಹುಡುಕಾಟ ಮತ್ತು ಖಾತೆ ಬಳಕೆಯಿಂದ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಉಳಿಯುವ ಮಾಹಿತಿಯ ಗುರುತು.",
+        "details": "ಕೆಲವು ಮಾಹಿತಿಯನ್ನು ನಾವು ಹಂಚುತ್ತೇವೆ; ಕೆಲವು ಡೇಟಾವನ್ನು ವೆಬ್‌ಸೈಟ್ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಸಂಗ್ರಹಿಸಬಹುದು.",
+        "safety": "ಪೋಸ್ಟ್ ಮಾಡುವ ಮೊದಲು ಯೋಚಿಸಿ, ಗೌಪ್ಯತಾ ಸೆಟ್ಟಿಂಗ್ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಸೂಕ್ಷ್ಮ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ಸಾರ್ವಜನಿಕವಾಗಿ ಹಂಚಬೇಡಿ."
+      },
+      {
+        "id": "two_factor",
+        "title": "ಎರಡು ಹಂತದ ದೃಢೀಕರಣ",
+        "keywords": [
+          "ಎರಡು ಹಂತದ ದೃಢೀಕರಣ",
+          "2FA",
+          "ಬಹುಹಂತದ ದೃಢೀಕರಣ"
+        ],
+        "summary": "ಎರಡು ಹಂತದ ದೃಢೀಕರಣವು ಪಾಸ್‌ವರ್ಡ್ ನಂತರ ಆಥೆಂಟಿಕೇಟರ್ ಕೋಡ್, ಭದ್ರತಾ ಕೀ ಅಥವಾ ಸಾಧನದ ಅನುಮೋದನೆಯಂತಹ ಎರಡನೇ ಪರಿಶೀಲನೆ ಸೇರಿಸುತ್ತದೆ.",
+        "details": "ಯಾರಾದರೂ ಪಾಸ್‌ವರ್ಡ್ ತಿಳಿದರೂ ಖಾತೆ ರಕ್ಷಣೆಗೆ ಇದು ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಸಾಧ್ಯವಾದರೆ ಆಥೆಂಟಿಕೇಟರ್ ಅಪ್ಲಿಕೇಶನ್ ಅಥವಾ ಭದ್ರತಾ ಕೀ ಬಳಸಿ.",
+        "safety": "ನೀವು ಆರಂಭಿಸದ ಲಾಗಿನ್ ವಿನಂತಿಯನ್ನು ಅನುಮೋದಿಸಬೇಡಿ ಮತ್ತು ಖಾತೆ ಮರುಪಡೆಯುವ ವಿಧಾನಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡಿ."
+      },
+      {
+        "id": "spreadsheet",
+        "title": "ಸ್ಪ್ರೆಡ್‌ಶೀಟ್",
+        "keywords": [
+          "ಸ್ಪ್ರೆಡ್‌ಶೀಟ್",
+          "ಎಕ್ಸೆಲ್ ಶೀಟ್",
+          "ವರ್ಕ್‌ಶೀಟ್"
+        ],
+        "summary": "ಸ್ಪ್ರೆಡ್‌ಶೀಟ್ ಮಾಹಿತಿಯನ್ನು ಸಾಲು ಮತ್ತು ಕಾಲಮ್‌ಗಳಲ್ಲಿ ವ್ಯವಸ್ಥಿತಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಸೂತ್ರಗಳಿಂದ ಲೆಕ್ಕಾಚಾರ ಮಾಡಬಹುದು.",
+        "details": "ಸೆಲ್ ಎಂದರೆ ಸಾಲು ಮತ್ತು ಕಾಲಮ್ ಸೇರುವ ಸ್ಥಳ. ಬಜೆಟ್, ಅಂಕಗಳು, ಪಟ್ಟಿಗಳು ಮತ್ತು ಚಾರ್ಟ್‌ಗಳಿಗೆ ಇದು ಉಪಯುಕ್ತ.",
+        "safety": "ಕಳುಹಿಸುವ ಮೊದಲು ಸೂತ್ರಗಳು ಮತ್ತು ಹಂಚಿಕೆ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ; ವೈಯಕ್ತಿಕ ಡೇಟಾ ಇದ್ದರೆ ವಿಶೇಷ ಎಚ್ಚರಿಕೆ ವಹಿಸಿ."
+      },
+      {
+        "id": "word_processor",
+        "title": "ವರ್ಡ್ ಪ್ರೊಸೆಸರ್",
+        "keywords": [
+          "ವರ್ಡ್ ಪ್ರೊಸೆಸರ್",
+          "ದಾಖಲೆ ಸಂಪಾದಕ",
+          "ಎಂಎಸ್ ವರ್ಡ್"
+        ],
+        "summary": "ವರ್ಡ್ ಪ್ರೊಸೆಸರ್ ಪತ್ರ, ವರದಿ ಮತ್ತು ಅಸೈನ್‌ಮೆಂಟ್‌ಗಳಂತಹ ಪಠ್ಯ ದಾಖಲೆಗಳನ್ನು ರಚಿಸಲು, ಸಂಪಾದಿಸಲು ಮತ್ತು ವಿನ್ಯಾಸಗೊಳಿಸಲು ಬಳಸುವ ಸಾಫ್ಟ್‌ವೇರ್.",
+        "details": "ಫಾಂಟ್, ಪ್ಯಾರಾಗ್ರಾಫ್, ಪುಟ ವಿನ್ಯಾಸ, ಸ್ಪೆಲ್ ಚೆಕ್, ಟೇಬಲ್ ಮತ್ತು PDF ರೂಪದಲ್ಲಿ ಉಳಿಸುವ ಸೌಲಭ್ಯಗಳಿವೆ.",
+        "safety": "ಕೆಲಸವನ್ನು ನಿಯಮಿತವಾಗಿ ಉಳಿಸಿ ಮತ್ತು ಲಿಂಕ್ ಹಂಚುವ ಮೊದಲು ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+      },
+      {
+        "id": "video_conference",
+        "title": "ವೀಡಿಯೊ ಕಾನ್ಫರೆನ್ಸ್",
+        "keywords": [
+          "ವೀಡಿಯೊ ಕಾನ್ಫರೆನ್ಸ್",
+          "ಆನ್‌ಲೈನ್ ಸಭೆ"
+        ],
+        "summary": "ವೀಡಿಯೊ ಕಾನ್ಫರೆನ್ಸ್ ಎಂದರೆ ವೀಡಿಯೊ, ಧ್ವನಿ ಮತ್ತು ಕೆಲವೊಮ್ಮೆ ಸ್ಕ್ರೀನ್ ಹಂಚಿಕೆ ಮೂಲಕ ನಡೆಯುವ ನೇರ ಆನ್‌ಲೈನ್ ಸಭೆ.",
+        "details": "ಸ್ಥಿರ ಸಂಪರ್ಕ ಬಳಸಿ, ಸರಿಯಾದ ಲಿಂಕ್ ಮೂಲಕ ಸೇರಿ, ಮಾತನಾಡದಾಗ ಮೈಕ್ ಮ್ಯೂಟ್ ಮಾಡಿ ಮತ್ತು ಕ್ಯಾಮೆರಾ ಪರಿಶೀಲಿಸಿ.",
+        "safety": "ಸಭೆಯ ಲಿಂಕ್ ಸಾರ್ವಜನಿಕವಾಗಿ ಹಂಚಬೇಡಿ. ರೆಕಾರ್ಡ್ ಮಾಡುವ ಮೊದಲು ಅನುಮತಿ ಪಡೆಯಿರಿ."
+      },
+      {
+        "id": "accessibility_tools",
+        "title": "ಡಿಜಿಟಲ್ ಪ್ರವೇಶಸಾಧ್ಯತಾ ಸಾಧನಗಳು",
+        "keywords": [
+          "ಸ್ಕ್ರೀನ್ ರೀಡರ್",
+          "ಧ್ವನಿ ಟೈಪಿಂಗ್",
+          "ಪಠ್ಯದಿಂದ ಧ್ವನಿ",
+          "ಮ್ಯಾಗ್ನಿಫೈಯರ್",
+          "ಕ್ಯಾಪ್ಷನ್"
+        ],
+        "summary": "ಡಿಜಿಟಲ್ ಪ್ರವೇಶಸಾಧ್ಯತಾ ಸಾಧನಗಳು ವಿಭಿನ್ನ ಅಗತ್ಯಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಸಾಧನ ಮತ್ತು ವಿಷಯ ಬಳಸಲು ಸಹಾಯ ಮಾಡುತ್ತವೆ.",
+        "details": "ಸ್ಕ್ರೀನ್ ರೀಡರ್, ಮ್ಯಾಗ್ನಿಫಿಕೇಶನ್, ಧ್ವನಿ ಟೈಪಿಂಗ್, ಕ್ಯಾಪ್ಷನ್ ಮತ್ತು ಪಠ್ಯದಿಂದ ಧ್ವನಿ ಉದಾಹರಣೆಗಳು.",
+        "safety": "ವಿಶ್ವಾಸಾರ್ಹ ಸಾಧನ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಂದ ಸೌಲಭ್ಯಗಳನ್ನು ಬಳಸಿ. ಸ್ಕ್ರೀನ್ ರೀಡರ್ ಓದುವ ಖಾಸಗಿ ಮಾಹಿತಿಯನ್ನು ರಕ್ಷಿಸಿ."
+      },
+      {
+        "id": "cloud_account",
+        "title": "ಕ್ಲೌಡ್ ಖಾತೆ",
+        "keywords": [
+          "ಕ್ಲೌಡ್ ಖಾತೆ",
+          "ಕ್ಲೌಡ್ ಲಾಗಿನ್"
+        ],
+        "summary": "ಕ್ಲೌಡ್ ಖಾತೆಯ ಮೂಲಕ ಇಂಟರ್ನೆಟ್ ಬಳಸಿ ಫೈಲ್ ಸಂಗ್ರಹಣೆ, ಇಮೇಲ್ ಅಥವಾ ಸಹಯೋಗ ಸಾಧನಗಳನ್ನು ಬಳಸಬಹುದು.",
+        "details": "ಒಂದೇ ಖಾತೆ ಬಳಸಿದಾಗ ಫೈಲ್ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಹಲವು ಸಾಧನಗಳಲ್ಲಿ ಸಿಂಕ್ ಆಗಬಹುದು.",
+        "safety": "ವಿಭಿನ್ನ ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು ಬಹುಹಂತದ ದೃಢೀಕರಣ ಬಳಸಿ; ಹಂಚಿದ ಸಾಧನಗಳಲ್ಲಿ ಲಾಗ್‌ಔಟ್ ಮಾಡಿ."
+      },
+      {
+        "id": "email_cc_bcc",
+        "title": "ಇಮೇಲ್ CC ಮತ್ತು BCC",
+        "keywords": [
+          "ಇಮೇಲ್ CC",
+          "ಇಮೇಲ್ BCC",
+          "ಕಾರ್ಬನ್ ಕಾಪಿ"
+        ],
+        "summary": "CC ಮೂಲಕ ಇಮೇಲ್ ಪ್ರತಿಯನ್ನು ಇತರ ಸ್ವೀಕರಿಸುವವರಿಗೆ ಗೋಚರಿಸುವಂತೆ ಕಳುಹಿಸಲಾಗುತ್ತದೆ. BCC ಸ್ವೀಕರಿಸುವವರ ವಿಳಾಸವನ್ನು ಇತರರಿಂದ ಮರೆಮಾಡುತ್ತದೆ.",
+        "details": "ಯಾರು ಸಂದೇಶ ಪಡೆದಿದ್ದಾರೆ ಎಂಬುದು ಎಲ್ಲರಿಗೂ ಕಾಣಬೇಕಾದರೆ CC ಬಳಸಿ. ಗುಂಪಿಗೆ ಕಳುಹಿಸುವಾಗ ವಿಳಾಸ ಖಾಸಗಿಯಾಗಿರಬೇಕಾದರೆ BCC ಬಳಸಿ.",
+        "safety": "ಕಳುಹಿಸುವ ಮೊದಲು ಸ್ವೀಕರಿಸುವವರ ಕ್ಷೇತ್ರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+      },
+      {
+        "id": "email_attachment",
+        "title": "ಇಮೇಲ್ ಅಟ್ಯಾಚ್‌ಮೆಂಟ್",
+        "keywords": [
+          "ಇಮೇಲ್ ಅಟ್ಯಾಚ್‌ಮೆಂಟ್",
+          "ಜೋಡಿಸಿದ ಕಡತ"
+        ],
+        "summary": "ಇಮೇಲ್ ಅಟ್ಯಾಚ್‌ಮೆಂಟ್ ಎಂದರೆ ಇಮೇಲ್ ಜೊತೆಗೆ ಕಳುಹಿಸುವ ದಾಖಲೆ, ಚಿತ್ರ ಅಥವಾ PDF ನಂತಹ ಫೈಲ್.",
+        "details": "ಕಳುಹಿಸುವ ಮೊದಲು ಸರಿಯಾದ ಫೈಲ್ ಜೋಡಿಸಲಾಗಿದೆ ಮತ್ತು ಖಾಸಗಿ ಮಾಹಿತಿ ಇಲ್ಲ ಎಂದು ಪರಿಶೀಲಿಸಿ.",
+        "safety": "ಅನಿರೀಕ್ಷಿತ ಅಟ್ಯಾಚ್‌ಮೆಂಟ್‌ಗಳನ್ನು ತೆರೆಯಬೇಡಿ; ವಿಶೇಷವಾಗಿ executable ಫೈಲ್ ಅಥವಾ macros ಸಕ್ರಿಯಗೊಳಿಸಲು ಕೇಳುವ ದಾಖಲೆಗಳನ್ನು ತಪ್ಪಿಸಿ."
+      },
+      {
+        "id": "public_wifi",
+        "title": "ಸಾರ್ವಜನಿಕ ವೈ-ಫೈ",
+        "keywords": [
+          "ಸಾರ್ವಜನಿಕ ವೈಫೈ",
+          "ಉಚಿತ ವೈಫೈ"
+        ],
+        "summary": "ಸಾರ್ವಜನಿಕ ವೈ-ಫೈ ಎಂದರೆ ಕಾಫೆ, ವಿಮಾನ ನಿಲ್ದಾಣ ಮತ್ತು ಗ್ರಂಥಾಲಯಗಳಲ್ಲಿ ದೊರೆಯುವ ವೈರ್‌ಲೆಸ್ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ.",
+        "details": "ಸ್ಥಳದ ಸಿಬ್ಬಂದಿಯಿಂದ ನೆಟ್‌ವರ್ಕ್ ಹೆಸರು ದೃಢಪಡಿಸಿ. ಸಂವೇದನಾಶೀಲ ಕೆಲಸಕ್ಕೆ ನಂಬಿಕೆಯಾಗದ ವೈಫೈ ಬದಲು ಮೊಬೈಲ್ ಡೇಟಾ ಬಳಸಿ.",
+        "safety": "ಅಪರಿಚಿತ ನೆಟ್‌ವರ್ಕ್ ತಪ್ಪಿಸಿ ಮತ್ತು ಪ್ರಮಾಣಪತ್ರ ಎಚ್ಚರಿಕೆಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸಬೇಡಿ."
+      },
+      {
+        "id": "app_permissions",
+        "title": "ಅಪ್ಲಿಕೇಶನ್ ಅನುಮತಿಗಳು",
+        "keywords": [
+          "ಅಪ್ಲಿಕೇಶನ್ ಅನುಮತಿಗಳು",
+          "ಕ್ಯಾಮೆರಾ ಅನುಮತಿ",
+          "ಮೈಕ್ರೋಫೋನ್ ಅನುಮತಿ",
+          "ಸ್ಥಳ ಅನುಮತಿ"
+        ],
+        "summary": "ಅಪ್ಲಿಕೇಶನ್ ಅನುಮತಿಗಳು ಕ್ಯಾಮೆರಾ, ಮೈಕ್ರೋಫೋನ್, ಸಂಪರ್ಕಗಳು, ಚಿತ್ರಗಳು ಅಥವಾ ಸ್ಥಳವನ್ನು ಅಪ್ಲಿಕೇಶನ್ ಬಳಸಬಹುದೇ ಎಂದು ನಿಯಂತ್ರಿಸುತ್ತವೆ.",
+        "details": "ಸಾಧನ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅನುಮತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್‌ಗೆ ಅಗತ್ಯವಿರುವುದನ್ನೇ ಅನುಮತಿಸಿ.",
+        "safety": "ಸರಳ ಅಪ್ಲಿಕೇಶನ್ ತನ್ನ ಕೆಲಸಕ್ಕೆ ಸಂಬಂಧಿಸದ ಅನುಮತಿ ಕೇಳಿದರೆ ಎಚ್ಚರಿಕೆಯಿಂದಿರಿ. ಅಗತ್ಯವಿಲ್ಲದ ಅನುಮತಿಗಳನ್ನು ತೆಗೆದುಹಾಕಿ."
+      },
+      {
+        "id": "recycle_bin",
+        "title": "ರಿಸೈಕಲ್ ಬಿನ್ ಮತ್ತು ಟ್ರ್ಯಾಶ್",
+        "keywords": [
+          "ರಿಸೈಕಲ್ ಬಿನ್",
+          "ಟ್ರ್ಯಾಶ್",
+          "ಅಳಿಸಿದ ಫೈಲ್ ಮರುಸ್ಥಾಪನೆ"
+        ],
+        "summary": "ರಿಸೈಕಲ್ ಬಿನ್ ಅಥವಾ ಟ್ರ್ಯಾಶ್ ಅಳಿಸಿದ ಅನೇಕ ಫೈಲ್‌ಗಳನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ಇಡುತ್ತದೆ; ಶಾಶ್ವತವಾಗಿ ಅಳಿಸುವ ಮೊದಲು ಮರುಸ್ಥಾಪಿಸಬಹುದು.",
+        "details": "ತಪ್ಪಾಗಿ ಅಳಿಸಿದ ಫೈಲ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ Restore ಒತ್ತಬಹುದು. ಈ ಸೌಲಭ್ಯ ಸಾಧನ ಮತ್ತು ಸೇವೆಯ ಮೇಲೆ ಅವಲಂಬಿತ.",
+        "safety": "ಬಿನ್ ಖಾಲಿ ಮಾಡುವ ಮೊದಲು ಅದರಲ್ಲಿರುವ ಫೈಲ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ; ಶಾಶ್ವತ ಅಳಿಸುವಿಕೆಯನ್ನು ಹಿಂತಿರುಗಿಸಲು ಕಷ್ಟವಾಗಬಹುದು."
+      },
+      {
+        "id": "strong_password_example",
+        "title": "ಬಲವಾದ ಪಾಸ್‌ವರ್ಡ್ ರಚಿಸುವುದು",
+        "keywords": [
+          "ಬಲವಾದ ಪಾಸ್‌ವರ್ಡ್ ರಚನೆ",
+          "ಪಾಸ್‌ವರ್ಡ್ ಸಲಹೆಗಳು"
+        ],
+        "summary": "ಬಲವಾದ ಪಾಸ್‌ವರ್ಡ್ ಉದ್ದವಾಗಿದ್ದು, ಪ್ರತಿಯೊಂದು ಖಾತೆಗೆ ವಿಭಿನ್ನವಾಗಿದ್ದು, ಇತರರು ಊಹಿಸಲು ಕಷ್ಟವಾಗಿರಬೇಕು. ಸಂಬಂಧವಿಲ್ಲದ ಪದಗಳಿಂದ ಪಾಸ್‌ಫ್ರೇಸ್ ರಚಿಸಬಹುದು.",
+        "details": "ಪ್ರಮುಖ ಖಾತೆಗಳಿಗೆ ವಿಭಿನ್ನ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸಿ. ವಿಶ್ವಾಸಾರ್ಹ ಪಾಸ್‌ವರ್ಡ್ ಮ್ಯಾನೇಜರ್ ಸಹಾಯ ಮಾಡಬಹುದು.",
+        "safety": "ಹೆಸರು, ಜನ್ಮದಿನ ಅಥವಾ ಸಾಮಾನ್ಯ ಮಾದರಿ ಬಳಸಬೇಡಿ. ಡೇಟಾ ಸೋರಿಕೆಯಾದ ಪಾಸ್‌ವರ್ಡ್ ಮರುಬಳಕೆ ಮಾಡಬೇಡಿ."
+      },
+      {
+        "id": "online_scam_job",
+        "title": "ನಕಲಿ ಉದ್ಯೋಗ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿವೇತನ ವಂಚನೆ",
+        "keywords": [
+          "ನಕಲಿ ಉದ್ಯೋಗ ಆಫರ್",
+          "ಉದ್ಯೋಗ ವಂಚನೆ",
+          "ವಿದ್ಯಾರ್ಥಿವೇತನ ವಂಚನೆ"
+        ],
+        "summary": "ನಕಲಿ ಉದ್ಯೋಗ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿವೇತನ ವಂಚನೆಗಳು ಆಕರ್ಷಕ ಆಫರ್‌ಗಳ ಮೂಲಕ ಅರ್ಜಿದಾರರಿಂದ ಹಣ ಅಥವಾ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ಪಡೆಯಲು ಪ್ರಯತ್ನಿಸುತ್ತವೆ.",
+        "details": "ಖಚಿತ ಆಯ್ಕೆ ಭರವಸೆ, ತುರ್ತು ಗಡುವು, ಅನಧಿಕೃತ ಇಮೇಲ್ ಮತ್ತು ಹಣ ಬಿಡುಗಡೆಗೆ ಶುಲ್ಕ ಕೇಳುವುದು ಎಚ್ಚರಿಕೆಯ ಸೂಚನೆಗಳು.",
+        "safety": "ಸಂಸ್ಥೆಯ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ. ಆಯ್ಕೆ ಖಚಿತಪಡಿಸಲು ಅಪರಿಚಿತರಿಗೆ ಹಣ ಪಾವತಿಸಬೇಡಿ."
+      },
+      {
+        "id": "deepfake",
+        "title": "ಡೀಪ್‌ಫೇಕ್ ಅರಿವು",
+        "keywords": [
+          "ಡೀಪ್‌ಫೇಕ್",
+          "ಎಐ ನಕಲಿ ವೀಡಿಯೊ",
+          "ನಕಲಿ ಧ್ವನಿ"
+        ],
+        "summary": "ಡೀಪ್‌ಫೇಕ್ ಎಂದರೆ AI ಬಳಸಿ ವ್ಯಕ್ತಿ ಏನನ್ನಾದರೂ ಹೇಳಿದಂತೆ ಅಥವಾ ಮಾಡಿದಂತೆ ತೋರಿಸಲು ರಚಿಸಿದ ಅಥವಾ ಬದಲಿಸಿದ ಧ್ವನಿ, ಚಿತ್ರ ಅಥವಾ ವೀಡಿಯೊ.",
+        "details": "ಅಸಂಗತತೆಗಳನ್ನು ಗಮನಿಸಿ, ಮೂಲವನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ತುರ್ತು ಧ್ವನಿ ಅಥವಾ ವೀಡಿಯೊ ಸಂದೇಶವನ್ನು ನಂಬುವ ಮೊದಲು ದೃಢಪಡಿಸಿ.",
+        "safety": "ಅನುಮಾನಾಸ್ಪದ ಮಾಧ್ಯಮವನ್ನು ಸತ್ಯವೆಂದು ಫಾರ್ವರ್ಡ್ ಮಾಡಬೇಡಿ. ಧ್ವನಿ ಅಥವಾ ವೀಡಿಯೊ ಮಾತ್ರ ಆಧರಿಸಿ ಹಣ ಕಳುಹಿಸಬೇಡಿ."
       }
     ]
   },
   "Hindi": {
     "welcome": "DigitalSathi AI में आपका स्वागत है! डिजिटल कौशल सीखने के लिए प्रश्न पूछें या कोई विषय चुनें।",
-    "fallback": "मैं इस प्रश्न का विषय पहचान नहीं पाया। कंप्यूटर, इंटरनेट, ईमेल, पासवर्ड, फ़िशिंग या डिजिटल भुगतान के बारे में पूछें।",
+    "fallback": "मैं इस विषय को पहचान नहीं पाया। कंप्यूटर, इंटरनेट, ईमेल, पासवर्ड, धोखाधड़ी, डिजिटल भुगतान या गोपनीयता के बारे में पूछें।",
     "topics": [
       {
         "id": "computer",
@@ -216,11 +1570,14 @@
           "माउस",
           "सीपीयू",
           "मॉनिटर",
+          "डेस्कटॉप",
+          "लैपटॉप",
           "हार्डवेयर",
-          "सॉफ्टवेयर"
+          "सॉफ्टवेयर",
+          "प्रिंटर"
         ],
-        "summary": "कंप्यूटर एक इलेक्ट्रॉनिक उपकरण है जो डेटा लेता है, निर्देशों के अनुसार उसे प्रोसेस करता है, जानकारी संग्रहीत करता है और परिणाम देता है।",
-        "details": "मुख्य भागों में CPU, मॉनिटर, कीबोर्ड, माउस और स्टोरेज शामिल हैं। हार्डवेयर भौतिक भाग हैं और सॉफ्टवेयर प्रोग्राम तथा एप्लिकेशन हैं।",
+        "summary": "कंप्यूटर डेटा लेता है, उसे प्रोसेस करता है, जानकारी संग्रहीत करता है और परिणाम देता है।",
+        "details": "CPU निर्देशों को प्रोसेस करता है। कीबोर्ड और माउस इनपुट डिवाइस हैं; मॉनिटर आउटपुट डिवाइस है। हार्डवेयर भौतिक भाग हैं और सॉफ्टवेयर प्रोग्राम हैं।",
         "safety": "ऑपरेटिंग सिस्टम और ऐप अपडेट रखें। सॉफ्टवेयर केवल भरोसेमंद स्रोतों से इंस्टॉल करें।"
       },
       {
@@ -231,12 +1588,15 @@
           "ब्राउज़र",
           "वेबसाइट",
           "यूआरएल",
+          "सर्च",
           "वाईफाई",
-          "सर्च"
+          "वेब",
+          "वेबपेज",
+          "डाउनलोड"
         ],
-        "summary": "इंटरनेट दुनिया भर के कंप्यूटर और उपकरणों को जोड़ता है। वेब ब्राउज़र की मदद से वेबसाइट खोली जाती हैं।",
-        "details": "वेबसाइट का पता ध्यान से जांचें। गलत वर्तनी वाले डोमेन और अनजान डाउनलोड से सावधान रहें। HTTPS कनेक्शन को एन्क्रिप्ट करता है, लेकिन वेबसाइट के भरोसेमंद होने की पूरी गारंटी नहीं देता।",
-        "safety": "संदिग्ध लिंक न खोलें। साझा डिवाइस पर काम पूरा होने के बाद लॉगआउट करें।"
+        "summary": "इंटरनेट दुनिया भर के उपकरणों को जोड़ता है। ब्राउज़र से वेबसाइट खोली जा सकती हैं।",
+        "details": "वेबसाइट का पता जांचें। HTTPS कनेक्शन को एन्क्रिप्ट करता है, लेकिन वेबसाइट के भरोसेमंद होने की गारंटी नहीं देता।",
+        "safety": "संदिग्ध लिंक न खोलें और अनजान वेबसाइट पर निजी जानकारी न डालें।"
       },
       {
         "id": "email",
@@ -245,27 +1605,35 @@
           "ईमेल",
           "जीमेल",
           "अटैचमेंट",
+          "इनबॉक्स",
           "संदेश",
-          "इनबॉक्स"
+          "संचार",
+          "सीसी",
+          "बीसीसी",
+          "स्पैम"
         ],
-        "summary": "ईमेल इंटरनेट के माध्यम से संदेश और फाइल भेजने तथा प्राप्त करने की सेवा है।",
-        "details": "स्पष्ट विषय लिखें, प्राप्तकर्ता का पता जांचें और सही फाइल ही जोड़ें। अनजान अटैचमेंट खोलने से बचें।",
-        "safety": "ईमेल पर अपना पासवर्ड या OTP किसी को न बताएं। असामान्य अनुरोध को अलग भरोसेमंद माध्यम से जांचें।"
+        "summary": "ईमेल इंटरनेट से संदेश और फाइल भेजने तथा प्राप्त करने की सेवा है।",
+        "details": "स्पष्ट विषय लिखें और प्राप्तकर्ता जांचें। CC में पते दिखते हैं; BCC में वे अन्य प्राप्तकर्ताओं से छिपे रहते हैं।",
+        "safety": "ईमेल पर पासवर्ड या OTP साझा न करें। अनजान अटैचमेंट न खोलें।"
       },
       {
         "id": "password",
         "title": "पासवर्ड सुरक्षा",
         "keywords": [
           "पासवर्ड",
+          "पासफ्रेज",
           "ओटीपी",
-          "otp",
+          "वन टाइम पासवर्ड",
+          "टू फैक्टर",
+          "2fa",
+          "ऑथेंटिकेशन",
           "लॉगिन",
-          "खाता",
-          "2fa"
+          "खाता सुरक्षा",
+          "एमएफए"
         ],
-        "summary": "मजबूत और अलग पासवर्ड ऑनलाइन खाते को अनधिकृत पहुंच से बचाने में मदद करता है।",
-        "details": "लंबा और अनुमान लगाना कठिन पासफ्रेज इस्तेमाल करें। एक ही पासवर्ड कई खातों पर न रखें। उपलब्ध होने पर मल्टी-फैक्टर ऑथेंटिकेशन चालू करें।",
-        "safety": "पासवर्ड या OTP किसी के साथ साझा न करें। खाते पर संदेह हो तो आधिकारिक ऐप या वेबसाइट से पासवर्ड बदलें।"
+        "summary": "मजबूत और अलग पासवर्ड खाते को अनधिकृत पहुंच से बचाता है।",
+        "details": "लंबा पासफ्रेज इस्तेमाल करें और पासवर्ड दोबारा उपयोग न करें। मल्टी-फैक्टर ऑथेंटिकेशन अतिरिक्त सुरक्षा देता है।",
+        "safety": "पासवर्ड या OTP किसी से साझा न करें। आधिकारिक ऐप या वेबसाइट से पासवर्ड बदलें।"
       },
       {
         "id": "phishing",
@@ -276,11 +1644,14 @@
           "धोखाधड़ी",
           "फ्रॉड",
           "नकली लिंक",
+          "नकली वेबसाइट",
           "साइबर अपराध",
-          "ठगी"
+          "ऑनलाइन धोखाधड़ी",
+          "संदिग्ध संदेश",
+          "पहचान की चोरी"
         ],
-        "summary": "फ़िशिंग में अपराधी भरोसेमंद व्यक्ति या संस्था बनकर संवेदनशील जानकारी या पैसे लेने की कोशिश करते हैं।",
-        "details": "जल्दी कार्रवाई का दबाव, अनजान इनाम, OTP मांगना, संदिग्ध लिंक और गलत प्रेषक पता चेतावनी के संकेत हैं।",
+        "summary": "फ़िशिंग में भरोसेमंद बनकर निजी जानकारी या पैसे लेने की कोशिश की जाती है।",
+        "details": "जल्दी का दबाव, इनाम का लालच, OTP मांगना और संदिग्ध लिंक चेतावनी हैं। SMS से फ़िशिंग को स्मिशिंग कहते हैं।",
         "safety": "संदिग्ध लिंक न खोलें और OTP साझा न करें। भारत में cybercrime.gov.in पर शिकायत करें या वित्तीय साइबर धोखाधड़ी के लिए 1930 पर कॉल करें।"
       },
       {
@@ -289,14 +1660,675 @@
         "keywords": [
           "भुगतान",
           "यूपीआई",
-          "upi",
+          "डिजिटल भुगतान",
           "क्यूआर",
+          "क्यूआर कोड",
           "बैंकिंग",
-          "लेनदेन"
+          "लेनदेन",
+          "ऑनलाइन बैंकिंग",
+          "यूपीआई पिन",
+          "कलेक्ट रिक्वेस्ट"
         ],
-        "summary": "UPI और ऑनलाइन बैंकिंग से इलेक्ट्रॉनिक तरीके से पैसे भेजे जा सकते हैं।",
-        "details": "भुगतान से पहले प्राप्तकर्ता का नाम और राशि जांचें। पैसे भेजने के लिए UPI PIN लगता है; पैसे प्राप्त करने के लिए PIN डालने की जरूरत नहीं होती।",
-        "safety": "UPI PIN, कार्ड PIN, CVV या OTP साझा न करें। अनजान collect request स्वीकार न करें।"
+        "summary": "UPI और ऑनलाइन बैंकिंग से पैसे इलेक्ट्रॉनिक तरीके से भेजे जा सकते हैं।",
+        "details": "भुगतान से पहले नाम और राशि जांचें। पैसे भेजने के लिए UPI PIN लगता है; प्राप्त करने के लिए नहीं।",
+        "safety": "UPI PIN, कार्ड PIN, CVV या OTP साझा न करें। अनजान भुगतान अनुरोध स्वीकार न करें।"
+      },
+      {
+        "id": "mobile",
+        "title": "स्मार्टफोन और मोबाइल सुरक्षा",
+        "keywords": [
+          "स्मार्टफोन",
+          "मोबाइल फोन",
+          "एंड्रॉयड",
+          "आईफोन",
+          "ऐप",
+          "एप्लिकेशन",
+          "स्क्रीन लॉक",
+          "अनुमतियां",
+          "एपीके"
+        ],
+        "summary": "स्मार्टफोन ऐप चलाता है और इंटरनेट सेवाओं से जुड़ता है।",
+        "details": "ऐप आधिकारिक स्टोर से इंस्टॉल करें और अनुमतियां जांचें।",
+        "safety": "स्क्रीन लॉक लगाएं। अनजान APK और अनावश्यक अनुमतियों से बचें।"
+      },
+      {
+        "id": "social",
+        "title": "सोशल मीडिया सुरक्षा",
+        "keywords": [
+          "सोशल मीडिया",
+          "इंस्टाग्राम",
+          "फेसबुक",
+          "व्हाट्सएप",
+          "प्रोफाइल",
+          "पोस्ट",
+          "फ्रेंड रिक्वेस्ट",
+          "प्राइवेसी सेटिंग",
+          "साइबर बुलिंग"
+        ],
+        "summary": "सोशल मीडिया लोगों को संवाद और सामग्री साझा करने देता है।",
+        "details": "पोस्ट कौन देख सकता है जांचें। फ्रेंड रिक्वेस्ट सत्यापित करें।",
+        "safety": "पता या लाइव लोकेशन सार्वजनिक न करें। परेशान करने वाले खातों को ब्लॉक और रिपोर्ट करें।"
+      },
+      {
+        "id": "privacy",
+        "title": "व्यक्तिगत डेटा और गोपनीयता",
+        "keywords": [
+          "गोपनीयता",
+          "निजी जानकारी",
+          "डेटा सुरक्षा",
+          "लोकेशन शेयरिंग",
+          "ट्रैकिंग",
+          "कुकीज",
+          "डिजिटल फुटप्रिंट",
+          "डेटा लीक"
+        ],
+        "summary": "व्यक्तिगत डेटा वह जानकारी है जो किसी व्यक्ति की पहचान या विवरण बताती है।",
+        "details": "ऑनलाइन गतिविधियों से बना रिकॉर्ड डिजिटल फुटप्रिंट है। ऐप अनुमतियां जांचें।",
+        "safety": "केवल जरूरी जानकारी साझा करें। पहचान दस्तावेज सार्वजनिक न करें।"
+      },
+      {
+        "id": "malware",
+        "title": "मैलवेयर और एंटीवायरस",
+        "keywords": [
+          "मैलवेयर",
+          "वायरस",
+          "कंप्यूटर वायरस",
+          "रैनसमवेयर",
+          "स्पाइवेयर",
+          "ट्रोजन",
+          "एंटीवायरस",
+          "हानिकारक सॉफ्टवेयर"
+        ],
+        "summary": "मैलवेयर उपकरण को नुकसान पहुंचाने या जानकारी चुराने वाला सॉफ्टवेयर है।",
+        "details": "वायरस, रैनसमवेयर, स्पाइवेयर और ट्रोजन मैलवेयर के प्रकार हैं। एंटीवायरस खतरे पहचानने में मदद करता है।",
+        "safety": "अनजान अटैचमेंट और पायरेटेड सॉफ्टवेयर से बचें। डिवाइस अपडेट और बैकअप रखें।"
+      },
+      {
+        "id": "wifi",
+        "title": "वाई-फाई और नेटवर्क सुरक्षा",
+        "keywords": [
+          "पब्लिक वाईफाई",
+          "हॉटस्पॉट",
+          "राउटर",
+          "नेटवर्क",
+          "वायरलेस नेटवर्क",
+          "ब्लूटूथ",
+          "वाईफाई पासवर्ड",
+          "सुरक्षित वाईफाई"
+        ],
+        "summary": "वाई-फाई उपकरणों को बिना तार के नेटवर्क से जोड़ता है।",
+        "details": "उपलब्ध होने पर WPA2 या WPA3 उपयोग करें और राउटर का डिफॉल्ट पासवर्ड बदलें।",
+        "safety": "अविश्वसनीय सार्वजनिक वाई-फाई पर संवेदनशील लेनदेन न करें।"
+      },
+      {
+        "id": "government",
+        "title": "डिजिटल सरकारी सेवाएं",
+        "keywords": [
+          "डिजिलॉकर",
+          "आधार",
+          "उमंग",
+          "सरकारी सेवा",
+          "डिजिटल दस्तावेज",
+          "माईगव",
+          "ई-गवर्नेंस",
+          "सरकारी पोर्टल"
+        ],
+        "summary": "डिजिटल सरकारी सेवाएं नागरिकों को सार्वजनिक सेवाएं और दस्तावेज ऑनलाइन देती हैं।",
+        "details": "DigiLocker डिजिटल दस्तावेज रखता है और UMANG सरकारी सेवाओं तक पहुंच देता है। आधिकारिक पोर्टल उपयोग करें।",
+        "safety": "अधिकारी बताने वाले कॉल करने वालों को OTP या पहचान की जानकारी न दें।"
+      },
+      {
+        "id": "cloud",
+        "title": "क्लाउड स्टोरेज और फाइल शेयरिंग",
+        "keywords": [
+          "क्लाउड स्टोरेज",
+          "गूगल ड्राइव",
+          "वनड्राइव",
+          "ड्रॉपबॉक्स",
+          "अपलोड",
+          "फाइल शेयरिंग",
+          "बैकअप",
+          "शेयर्ड फोल्डर"
+        ],
+        "summary": "क्लाउड स्टोरेज फाइलों को दूरस्थ सर्वर पर रखता है ताकि उन्हें ऑनलाइन खोला जा सके।",
+        "details": "फाइल साझा करते समय viewer या editor अनुमति सही चुनें। जरूरी फाइलों का बैकअप रखें।",
+        "safety": "संवेदनशील फाइलें सार्वजनिक न करें। लिंक केवल सही लोगों से साझा करें।"
+      },
+      {
+        "id": "video",
+        "title": "ऑनलाइन मीटिंग और वीडियो कॉल",
+        "keywords": [
+          "वीडियो कॉल",
+          "ऑनलाइन मीटिंग",
+          "जूम",
+          "गूगल मीट",
+          "माइक्रोसॉफ्ट टीम्स",
+          "म्यूट",
+          "कैमरा",
+          "स्क्रीन शेयरिंग"
+        ],
+        "summary": "ऑनलाइन मीटिंग टूल ऑडियो, वीडियो और स्क्रीन शेयरिंग से संवाद कराते हैं।",
+        "details": "भरोसेमंद लिंक से जुड़ें। स्क्रीन साझा करने से पहले निजी दस्तावेज बंद करें।",
+        "safety": "मीटिंग लिंक सार्वजनिक न करें और प्रस्तुति के समय निजी सूचनाएं न दिखाएं।"
+      },
+      {
+        "id": "shopping",
+        "title": "सुरक्षित ऑनलाइन खरीदारी",
+        "keywords": [
+          "ऑनलाइन शॉपिंग",
+          "ई-कॉमर्स",
+          "शॉपिंग वेबसाइट",
+          "ऑर्डर",
+          "डिलीवरी",
+          "रिटर्न पॉलिसी",
+          "रिफंड",
+          "सेलर रेटिंग",
+          "शॉपिंग फ्रॉड"
+        ],
+        "summary": "ऑनलाइन खरीदारी में वेबसाइट या ऐप से उत्पाद चुनकर ऑर्डर किया जाता है।",
+        "details": "विक्रेता, उत्पाद विवरण, कुल कीमत और वापसी नीति जांचें।",
+        "safety": "असामान्य रूप से सस्ते ऑफर से सावधान रहें। रिफंड के नाम पर OTP न दें।"
+      },
+      {
+        "id": "banking",
+        "title": "बैंकिंग और ATM सुरक्षा",
+        "keywords": [
+          "एटीएम",
+          "डेबिट कार्ड",
+          "क्रेडिट कार्ड",
+          "सीवीवी",
+          "कार्ड पिन",
+          "बैंक खाता",
+          "नेट बैंकिंग",
+          "बैंक स्टेटमेंट",
+          "बैंक धोखाधड़ी"
+        ],
+        "summary": "ATM, मोबाइल ऐप और इंटरनेट बैंकिंग से डिजिटल बैंकिंग सेवाएं मिलती हैं।",
+        "details": "कार्ड और PIN सुरक्षित रखें। स्टेटमेंट जांचें। CVV निजी सुरक्षा कोड है।",
+        "safety": "ATM पर PIN डालते समय कीपैड ढकें। कार्ड खोने पर बैंक को तुरंत बताएं।"
+      },
+      {
+        "id": "backup",
+        "title": "डेटा बैकअप और रिकवरी",
+        "keywords": [
+          "बैकअप",
+          "डेटा बैकअप",
+          "रिस्टोर",
+          "रिकवरी",
+          "एक्सटर्नल ड्राइव",
+          "पेन ड्राइव",
+          "यूएसबी ड्राइव",
+          "खोई हुई फाइल"
+        ],
+        "summary": "बैकअप डेटा की अतिरिक्त कॉपी है जिसे मूल डेटा खोने पर वापस पाया जा सकता है।",
+        "details": "जरूरी फाइलों की कॉपी बाहरी ड्राइव या भरोसेमंद क्लाउड में रखें और जांचें।",
+        "safety": "बैकअप ड्राइव उपयोग न होने पर डिस्कनेक्ट करें और क्लाउड खाता सुरक्षित रखें।"
+      },
+      {
+        "id": "accessibility",
+        "title": "डिजिटल सुगम्यता",
+        "keywords": [
+          "सुगम्यता",
+          "स्क्रीन रीडर",
+          "वॉइस टाइपिंग",
+          "टेक्स्ट टू स्पीच",
+          "स्पीच टू टेक्स्ट",
+          "मैग्निफायर",
+          "कैप्शन",
+          "सहायक तकनीक"
+        ],
+        "summary": "डिजिटल सुगम्यता अलग-अलग क्षमताओं वाले लोगों के लिए तकनीक आसान बनाती है।",
+        "details": "स्क्रीन रीडर स्क्रीन का पाठ पढ़ता है। कैप्शन बोले शब्द दिखाते हैं और वॉइस टाइपिंग आवाज को पाठ बनाती है।",
+        "safety": "भरोसेमंद डिवाइस सेटिंग्स की सुगम्यता सुविधाएं उपयोग करें।"
+      },
+      {
+        "id": "ai",
+        "title": "कृत्रिम बुद्धिमत्ता की जानकारी",
+        "keywords": [
+          "कृत्रिम बुद्धिमत्ता",
+          "एआई",
+          "चैटजीपीटी",
+          "जनरेटिव एआई",
+          "मशीन लर्निंग",
+          "एआई चैटबॉट",
+          "प्रॉम्प्ट",
+          "डीपफेक",
+          "चैटबॉट"
+        ],
+        "summary": "कृत्रिम बुद्धिमत्ता पैटर्न पहचानने, सामग्री बनाने और कार्यों में मदद करने वाली तकनीक है।",
+        "details": "Generative AI टेक्स्ट और चित्र बना सकता है। AI गलत हो सकता है, इसलिए जानकारी जांचें। Deepfake बदला हुआ या कृत्रिम मीडिया है।",
+        "safety": "AI टूल में पासवर्ड या निजी दस्तावेज न डालें। संदिग्ध आवाज और तस्वीरों की पुष्टि करें।"
+      },
+      {
+        "id": "learning",
+        "title": "डिजिटल शिक्षा और ऑनलाइन कोर्स",
+        "keywords": [
+          "ऑनलाइन लर्निंग",
+          "ई-लर्निंग",
+          "ऑनलाइन कोर्स",
+          "लर्निंग प्लेटफॉर्म",
+          "डिजिटल क्लासरूम",
+          "ट्यूटोरियल",
+          "शैक्षिक वीडियो",
+          "असाइनमेंट अपलोड",
+          "लर्निंग ऐप"
+        ],
+        "summary": "डिजिटल शिक्षा वेबसाइट, ऐप और ऑनलाइन संसाधनों से सीखने में मदद करती है।",
+        "details": "विद्यार्थी पाठ देख सकते हैं, सामग्री पढ़ सकते हैं, असाइनमेंट जमा और ऑनलाइन क्विज दे सकते हैं।",
+        "safety": "भरोसेमंद शिक्षा प्लेटफॉर्म उपयोग करें और संदिग्ध भुगतान लिंक से बचें।"
+      },
+      {
+        "id": "desktop",
+        "title": "डेस्कटॉप कंप्यूटर",
+        "keywords": [
+          "डेस्कटॉप",
+          "डेस्कटॉप कंप्यूटर"
+        ],
+        "summary": "डेस्कटॉप कंप्यूटर एक ऐसा पर्सनल कंप्यूटर है जिसे मेज या एक निश्चित स्थान पर इस्तेमाल किया जाता है। इसमें आमतौर पर अलग मॉनिटर, कीबोर्ड, माउस और सिस्टम यूनिट होते हैं।",
+        "details": "सिस्टम यूनिट में प्रोसेसर, मेमोरी और स्टोरेज जैसे मुख्य भाग होते हैं। कई लैपटॉप की तुलना में डेस्कटॉप को अपग्रेड करना आसान हो सकता है।",
+        "safety": "कंप्यूटर को हवादार जगह पर रखें, दूर जाते समय लॉक करें और सही तरीके से बंद करें."
+      },
+      {
+        "id": "keyboard",
+        "title": "कीबोर्ड",
+        "keywords": [
+          "कीबोर्ड",
+          "टाइपिंग उपकरण"
+        ],
+        "summary": "कीबोर्ड कंप्यूटर में अक्षर, संख्या और कमांड डालने वाला इनपुट उपकरण है।",
+        "details": "इसमें अक्षर, संख्या, Enter, Spacebar, Backspace, Shift और Ctrl जैसी कुंजियाँ होती हैं। शॉर्टकट से काम जल्दी किया जा सकता है।",
+        "safety": "कीबोर्ड को तरल पदार्थों से दूर रखें और दूसरों के सामने निजी जानकारी टाइप करते समय सावधान रहें."
+      },
+      {
+        "id": "mouse",
+        "title": "कंप्यूटर माउस",
+        "keywords": [
+          "कंप्यूटर माउस",
+          "माउस पॉइंटर"
+        ],
+        "summary": "कंप्यूटर माउस एक इनपुट उपकरण है जिससे पॉइंटर चलाया, वस्तुएँ चुनी, क्लिक और पेज स्क्रॉल किए जाते हैं।",
+        "details": "बायाँ बटन आमतौर पर चयन करता है, दायाँ बटन विकल्प मेनू खोलता है और स्क्रॉल व्हील पेज ऊपर-नीचे करता है।",
+        "safety": "माउस साफ रखें और अनजान पॉप-अप या संदिग्ध डाउनलोड बटन पर क्लिक न करें."
+      },
+      {
+        "id": "cpu",
+        "title": "सीपीयू",
+        "keywords": [
+          "सीपीयू",
+          "सेंट्रल प्रोसेसिंग यूनिट",
+          "प्रोसेसर"
+        ],
+        "summary": "CPU यानी सेंट्रल प्रोसेसिंग यूनिट प्रोग्राम के निर्देश चलाता है और गणनाएँ करता है। इसे कंप्यूटर का दिमाग कहा जाता है।",
+        "details": "ऐप चलाने के लिए CPU मेमोरी और अन्य भागों के साथ काम करता है।",
+        "safety": "हवा निकलने के रास्ते खुले रखें ताकि CPU अधिक गर्म न हो."
+      },
+      {
+        "id": "monitor",
+        "title": "मॉनिटर",
+        "keywords": [
+          "मॉनिटर",
+          "कंप्यूटर स्क्रीन",
+          "डिस्प्ले"
+        ],
+        "summary": "मॉनिटर कंप्यूटर से टेक्स्ट, चित्र, वीडियो और अन्य जानकारी दिखाने वाला आउटपुट उपकरण है।",
+        "details": "मॉनिटर अलग-अलग आकार और रिज़ॉल्यूशन में आते हैं। रिज़ॉल्यूशन बताता है कि चित्र बनाने में कितने पिक्सेल उपयोग होते हैं।",
+        "safety": "आँखों के आराम के लिए चमक ठीक रखें और लंबे समय तक स्क्रीन देखने पर ब्रेक लें."
+      },
+      {
+        "id": "laptop",
+        "title": "लैपटॉप कंप्यूटर",
+        "keywords": [
+          "लैपटॉप",
+          "नोटबुक कंप्यूटर"
+        ],
+        "summary": "लैपटॉप एक पोर्टेबल कंप्यूटर है जिसमें स्क्रीन, कीबोर्ड, पॉइंटिंग डिवाइस और रिचार्ज होने वाली बैटरी लगी होती है।",
+        "details": "यह बैटरी या पावर एडाप्टर से चलता है और इसे एक जगह से दूसरी जगह ले जाया जा सकता है।",
+        "safety": "सही चार्जर इस्तेमाल करें और हवा के रास्ते बंद करने वाली नरम सतह पर लंबे समय तक न रखें."
+      },
+      {
+        "id": "hardware",
+        "title": "कंप्यूटर हार्डवेयर",
+        "keywords": [
+          "हार्डवेयर",
+          "कंप्यूटर के भौतिक भाग"
+        ],
+        "summary": "कंप्यूटर हार्डवेयर कंप्यूटर के वे भौतिक भाग हैं जिन्हें देखा या छुआ जा सकता है।",
+        "details": "CPU, मॉनिटर, कीबोर्ड, माउस, मदरबोर्ड, मेमोरी और स्टोरेज इसके उदाहरण हैं। हार्डवेयर सॉफ्टवेयर के साथ काम करता है।",
+        "safety": "प्रशिक्षण के बिना चालू उपकरण न खोलें और मरम्मत से पहले बिजली का कनेक्शन हटाएँ."
+      },
+      {
+        "id": "software",
+        "title": "कंप्यूटर सॉफ्टवेयर",
+        "keywords": [
+          "सॉफ्टवेयर",
+          "कंप्यूटर प्रोग्राम",
+          "एप्लिकेशन"
+        ],
+        "summary": "सॉफ्टवेयर प्रोग्राम और निर्देशों का समूह है जो कंप्यूटर हार्डवेयर को बताता है कि क्या करना है।",
+        "details": "ऑपरेटिंग सिस्टम, वेब ब्राउज़र, गेम और वर्ड प्रोसेसर सॉफ्टवेयर के उदाहरण हैं।",
+        "safety": "सॉफ्टवेयर केवल आधिकारिक या भरोसेमंद स्रोतों से इंस्टॉल करें और अपडेट रखें."
+      },
+      {
+        "id": "printer",
+        "title": "प्रिंटर",
+        "keywords": [
+          "प्रिंटर",
+          "मुद्रण उपकरण",
+          "प्रिंटआउट"
+        ],
+        "summary": "प्रिंटर एक आउटपुट उपकरण है जो डिजिटल टेक्स्ट, चित्र या दस्तावेज़ की कागज़ पर कॉपी बनाता है।",
+        "details": "इंकजेट और लेज़र प्रिंटर सामान्य प्रकार हैं। प्रिंट करने से पहले पेज, कॉपी की संख्या और प्रिंटर जाँचें।",
+        "safety": "निजी या वित्तीय जानकारी वाले प्रिंटआउट को सुरक्षित रखें और मशीन पर न छोड़ें."
+      },
+      {
+        "id": "operating_system",
+        "title": "ऑपरेटिंग सिस्टम",
+        "keywords": [
+          "ऑपरेटिंग सिस्टम",
+          "ओएस",
+          "विंडोज",
+          "मैकओएस",
+          "लिनक्स"
+        ],
+        "summary": "ऑपरेटिंग सिस्टम ऐसा सिस्टम सॉफ्टवेयर है जो हार्डवेयर, फाइल, ऐप और उपयोगकर्ता के काम को संभालता है।",
+        "details": "Windows, macOS, Linux, Android और iOS इसके उदाहरण हैं। ऐप इसी वातावरण में चलते हैं।",
+        "safety": "सुरक्षा सुधार पाने के लिए आधिकारिक अपडेट इंस्टॉल करें."
+      },
+      {
+        "id": "file_folder",
+        "title": "फाइल और फोल्डर",
+        "keywords": [
+          "फाइल",
+          "फ़ाइल",
+          "फोल्डर",
+          "फ़ोल्डर"
+        ],
+        "summary": "फाइल में दस्तावेज़, फोटो, वीडियो या स्प्रेडशीट जैसी जानकारी रहती है। फोल्डर फाइलों को व्यवस्थित करता है।",
+        "details": "अर्थपूर्ण नाम रखें और विषय या प्रोजेक्ट के अनुसार फोल्डर बनाएँ। .pdf, .docx, .jpg और .xlsx सामान्य एक्सटेंशन हैं।",
+        "safety": "महत्वपूर्ण फाइलों का बैकअप रखें और अनजान व्यक्ति की भेजी फाइल न खोलें."
+      },
+      {
+        "id": "screenshot",
+        "title": "स्क्रीनशॉट",
+        "keywords": [
+          "स्क्रीनशॉट",
+          "स्क्रीन कैप्चर"
+        ],
+        "summary": "स्क्रीनशॉट वह तस्वीर है जो डिवाइस की स्क्रीन पर दिखाई दे रही सामग्री को कैप्चर करती है।",
+        "details": "इसका उपयोग निर्देश सहेजने या तकनीकी समस्या दिखाने के लिए किया जा सकता है। तरीका डिवाइस के अनुसार बदलता है।",
+        "safety": "शेयर करने से पहले पासवर्ड, OTP, खाता नंबर और निजी संदेश छिपाएँ."
+      },
+      {
+        "id": "search_engine",
+        "title": "सर्च इंजन",
+        "keywords": [
+          "सर्च इंजन",
+          "वेब खोज",
+          "गूगल सर्च"
+        ],
+        "summary": "सर्च इंजन शब्दों या वाक्यांशों से इंटरनेट पर वेबपेज और जानकारी खोजने में मदद करता है।",
+        "details": "स्पष्ट शब्द लिखें, भरोसेमंद स्रोतों की तुलना करें और बदल सकने वाली जानकारी की तारीख देखें।",
+        "safety": "पहले परिणाम पर तुरंत भरोसा न करें; विज्ञापन या भ्रामक पेज भी हो सकते हैं."
+      },
+      {
+        "id": "download",
+        "title": "फाइल डाउनलोड करना",
+        "keywords": [
+          "डाउनलोड",
+          "फाइल डाउनलोड",
+          "इंटरनेट से सेव"
+        ],
+        "summary": "डाउनलोड का अर्थ ऑनलाइन सेवा या दूसरे कंप्यूटर से फाइल को अपने डिवाइस में कॉपी करना है।",
+        "details": "डाउनलोड के बाद फाइल का नाम, प्रकार और स्रोत जाँचें।",
+        "safety": "केवल भरोसेमंद वेबसाइट से अपेक्षित फाइल डाउनलोड करें। अनजान executable फाइलों से बचें."
+      },
+      {
+        "id": "upload",
+        "title": "फाइल अपलोड करना",
+        "keywords": [
+          "अपलोड",
+          "फाइल अपलोड",
+          "ऑनलाइन फाइल भेजना"
+        ],
+        "summary": "अपलोड का अर्थ अपने डिवाइस से वेबसाइट, क्लाउड सेवा या दूसरे कंप्यूटर पर फाइल भेजना है।",
+        "details": "असाइनमेंट जमा करना, प्रोफाइल फोटो जोड़ना और क्लाउड में दस्तावेज़ रखना इसके उदाहरण हैं।",
+        "safety": "अपलोड से पहले सही जगह और शेयरिंग अनुमति जाँचें। गोपनीय फाइल सार्वजनिक लिंक पर न डालें."
+      },
+      {
+        "id": "browser_cache",
+        "title": "ब्राउज़र कैश",
+        "keywords": [
+          "ब्राउज़र कैश",
+          "कैश डेटा"
+        ],
+        "summary": "ब्राउज़र कैश अस्थायी डेटा है, जैसे चित्र और पेज संसाधन, जिसे ब्राउज़र वेबसाइट जल्दी खोलने के लिए सहेजता है।",
+        "details": "कैश साफ करने से कभी-कभी पेज लोड होने की समस्या ठीक हो सकती है, लेकिन अगली बार साइट धीमी खुल सकती है।",
+        "safety": "कैश और सेव किए गए पासवर्ड अलग हैं। डेटा हटाने से पहले विकल्प जाँचें."
+      },
+      {
+        "id": "qr_code",
+        "title": "क्यूआर कोड",
+        "keywords": [
+          "क्यूआर कोड",
+          "QR कोड",
+          "क्यूआर स्कैन"
+        ],
+        "summary": "QR कोड एक दो-आयामी बारकोड है जिसमें वेबसाइट लिंक या भुगतान विवरण जैसी जानकारी हो सकती है।",
+        "details": "फोन कैमरा या QR स्कैनर इसे पढ़ सकता है। भुगतान से पहले ऐप में प्राप्तकर्ता का नाम और राशि जाँचें।",
+        "safety": "QR कोड नकली वेबसाइट या भुगतान अनुरोध खोल सकता है। भरोसेमंद स्रोत का ही कोड स्कैन करें; पैसे पाने के लिए UPI PIN न डालें."
+      },
+      {
+        "id": "otp",
+        "title": "वन टाइम पासवर्ड (OTP)",
+        "keywords": [
+          "ओटीपी",
+          "वन टाइम पासवर्ड",
+          "सत्यापन कोड"
+        ],
+        "summary": "OTP एक अस्थायी कोड है जिसका उपयोग लॉगिन, लेनदेन या किसी अन्य कार्रवाई की पुष्टि के लिए होता है।",
+        "details": "यह SMS, ईमेल या ऑथेंटिकेटर ऐप से आ सकता है। इसे केवल उसी आधिकारिक सेवा में डालें जहाँ आपने प्रक्रिया शुरू की।",
+        "safety": "OTP किसी कॉल करने वाले को न बताएँ और चैट में साझा न करें। इससे कोई आपके खाते या कार्रवाई तक पहुँच सकता है."
+      },
+      {
+        "id": "upi_pin",
+        "title": "यूपीआई पिन",
+        "keywords": [
+          "यूपीआई पिन",
+          "UPI PIN"
+        ],
+        "summary": "UPI PIN एक गुप्त संख्यात्मक कोड है जिसका उपयोग UPI भुगतान या कुछ बैंकिंग कार्रवाइयों को मंजूरी देने के लिए होता है।",
+        "details": "इसे केवल भरोसेमंद UPI ऐप में तब डालें जब आप स्वयं पैसे भेज रहे हों या लेनदेन मंजूर कर रहे हों।",
+        "safety": "पैसे प्राप्त करने के लिए UPI PIN की जरूरत नहीं होती। बैंक कर्मचारी कहने वाले व्यक्ति को भी इसे न बताएँ."
+      },
+      {
+        "id": "cyberbullying",
+        "title": "साइबर बुलिंग",
+        "keywords": [
+          "साइबर बुलिंग",
+          "ऑनलाइन उत्पीड़न",
+          "ऑनलाइन परेशान करना"
+        ],
+        "summary": "साइबर बुलिंग डिजिटल प्लेटफॉर्म पर बार-बार परेशान करना, धमकाना या अपमानित करना है।",
+        "details": "गाली वाले संदेश, अफवाह फैलाना या बिना अनुमति निजी तस्वीर साझा करना इसके उदाहरण हैं।",
+        "safety": "बदला न लें। सबूत सुरक्षित रखें, खाते को ब्लॉक और रिपोर्ट करें तथा भरोसेमंद व्यक्ति या अधिकारी को बताएँ."
+      },
+      {
+        "id": "digital_footprint",
+        "title": "डिजिटल फुटप्रिंट",
+        "keywords": [
+          "डिजिटल फुटप्रिंट",
+          "ऑनलाइन गतिविधि का रिकॉर्ड"
+        ],
+        "summary": "डिजिटल फुटप्रिंट पोस्ट, टिप्पणी, खोज और खाते के उपयोग से ऑनलाइन बनने वाला जानकारी का निशान है।",
+        "details": "कुछ जानकारी आप स्वयं साझा करते हैं और कुछ वेबसाइट या ऐप एकत्र कर सकते हैं।",
+        "safety": "पोस्ट करने से पहले सोचें, गोपनीयता सेटिंग जाँचें और संवेदनशील निजी जानकारी सार्वजनिक न करें."
+      },
+      {
+        "id": "two_factor",
+        "title": "दो-कारक प्रमाणीकरण",
+        "keywords": [
+          "दो-कारक प्रमाणीकरण",
+          "टू-स्टेप वेरिफिकेशन",
+          "2FA"
+        ],
+        "summary": "दो-कारक प्रमाणीकरण पासवर्ड के बाद दूसरी जाँच जोड़ता है, जैसे ऑथेंटिकेटर कोड, सुरक्षा कुंजी या डिवाइस अनुमति।",
+        "details": "पासवर्ड पता चल जाने पर भी यह खाते की सुरक्षा में मदद करता है। जहाँ संभव हो ऑथेंटिकेटर ऐप या सुरक्षा कुंजी चुनें।",
+        "safety": "जिस लॉगिन अनुरोध को आपने शुरू नहीं किया उसे मंजूर न करें और रिकवरी विकल्प सुरक्षित रखें."
+      },
+      {
+        "id": "spreadsheet",
+        "title": "स्प्रेडशीट",
+        "keywords": [
+          "स्प्रेडशीट",
+          "एक्सेल शीट",
+          "वर्कशीट"
+        ],
+        "summary": "स्प्रेडशीट जानकारी को पंक्तियों और कॉलम में व्यवस्थित करती है और सूत्रों से गणना कर सकती है।",
+        "details": "सेल पंक्ति और कॉलम के मिलने की जगह है। बजट, अंक, सूची और चार्ट के लिए यह उपयोगी है।",
+        "safety": "भेजने से पहले सूत्र और शेयरिंग अनुमति जाँचें, खासकर निजी डेटा होने पर."
+      },
+      {
+        "id": "word_processor",
+        "title": "वर्ड प्रोसेसर",
+        "keywords": [
+          "वर्ड प्रोसेसर",
+          "दस्तावेज़ संपादक",
+          "एमएस वर्ड"
+        ],
+        "summary": "वर्ड प्रोसेसर पत्र, रिपोर्ट और असाइनमेंट जैसे टेक्स्ट दस्तावेज़ बनाने, संपादित करने और सजाने वाला सॉफ्टवेयर है।",
+        "details": "इसमें फॉन्ट, पैराग्राफ, पेज लेआउट, स्पेल चेक, टेबल और PDF बनाने की सुविधा होती है।",
+        "safety": "काम नियमित रूप से सेव करें और लिंक भेजने से पहले शेयरिंग अनुमति जाँचें."
+      },
+      {
+        "id": "video_conference",
+        "title": "वीडियो कॉन्फ्रेंस",
+        "keywords": [
+          "वीडियो कॉन्फ्रेंस",
+          "वीडियो मीटिंग",
+          "ऑनलाइन बैठक"
+        ],
+        "summary": "वीडियो कॉन्फ्रेंस वीडियो, ऑडियो और कभी-कभी स्क्रीन शेयरिंग से होने वाली लाइव ऑनलाइन बैठक है।",
+        "details": "स्थिर इंटरनेट रखें, सही लिंक से जुड़ें, न बोलते समय माइक म्यूट करें और कैमरा जाँचें।",
+        "safety": "मीटिंग लिंक सार्वजनिक न करें और रिकॉर्डिंग से पहले अनुमति लें."
+      },
+      {
+        "id": "accessibility_tools",
+        "title": "डिजिटल सुलभता उपकरण",
+        "keywords": [
+          "स्क्रीन रीडर",
+          "वॉइस टाइपिंग",
+          "टेक्स्ट टू स्पीच",
+          "मैग्निफायर",
+          "कैप्शन"
+        ],
+        "summary": "डिजिटल सुलभता उपकरण अलग-अलग जरूरतों वाले लोगों को डिवाइस और सामग्री इस्तेमाल करने में मदद करते हैं।",
+        "details": "स्क्रीन रीडर, मैग्निफिकेशन, वॉइस टाइपिंग, कैप्शन और टेक्स्ट-टू-स्पीच इसके उदाहरण हैं।",
+        "safety": "भरोसेमंद डिवाइस सेटिंग से इन सुविधाओं का उपयोग करें और पढ़ी जा रही निजी जानकारी सुरक्षित रखें."
+      },
+      {
+        "id": "cloud_account",
+        "title": "क्लाउड अकाउंट",
+        "keywords": [
+          "क्लाउड अकाउंट",
+          "क्लाउड लॉगिन"
+        ],
+        "summary": "क्लाउड अकाउंट से इंटरनेट के माध्यम से फाइल स्टोरेज, ईमेल और सहयोग सेवाएँ इस्तेमाल की जा सकती हैं।",
+        "details": "एक ही खाते से कई डिवाइस पर फाइल और सेटिंग सिंक हो सकती हैं।",
+        "safety": "अलग पासवर्ड और मल्टी-फैक्टर सुरक्षा रखें; साझा डिवाइस पर लॉगआउट करें."
+      },
+      {
+        "id": "email_cc_bcc",
+        "title": "ईमेल CC और BCC",
+        "keywords": [
+          "ईमेल CC",
+          "ईमेल BCC",
+          "कार्बन कॉपी"
+        ],
+        "summary": "CC में ईमेल की कॉपी अन्य प्राप्तकर्ताओं को दिखाई देती है। BCC में प्राप्तकर्ता के पते दूसरे लोगों से छिपे रहते हैं।",
+        "details": "किसे कॉपी भेजी गई है यह दिखाना हो तो CC और समूह के पते निजी रखने हों तो BCC इस्तेमाल करें।",
+        "safety": "भेजने से पहले प्राप्तकर्ता वाले फ़ील्ड ध्यान से जाँचें."
+      },
+      {
+        "id": "email_attachment",
+        "title": "ईमेल अटैचमेंट",
+        "keywords": [
+          "ईमेल अटैचमेंट",
+          "संलग्न फाइल"
+        ],
+        "summary": "ईमेल अटैचमेंट वह फाइल है जो ईमेल के साथ भेजी जाती है, जैसे दस्तावेज़, चित्र या PDF।",
+        "details": "भेजने से पहले सही फाइल जुड़ी है और उसमें निजी जानकारी नहीं है, यह जाँचें।",
+        "safety": "अनपेक्षित अटैचमेंट न खोलें, खासकर executable फाइल या macros चालू करने वाले दस्तावेज़."
+      },
+      {
+        "id": "public_wifi",
+        "title": "सार्वजनिक वाई-फाई",
+        "keywords": [
+          "पब्लिक वाई-फाई",
+          "मुफ्त वाई-फाई"
+        ],
+        "summary": "सार्वजनिक वाई-फाई कैफे, हवाई अड्डे और पुस्तकालय जैसी जगहों पर मिलने वाला वायरलेस इंटरनेट है।",
+        "details": "स्थान के कर्मचारियों से नेटवर्क का नाम पक्का करें। संवेदनशील काम के लिए अविश्वसनीय Wi-Fi के बजाय मोबाइल डेटा इस्तेमाल करें।",
+        "safety": "अनजान नेटवर्क से बचें और सुरक्षा चेतावनियों को अनदेखा न करें."
+      },
+      {
+        "id": "app_permissions",
+        "title": "ऐप अनुमतियाँ",
+        "keywords": [
+          "ऐप परमिशन",
+          "कैमरा अनुमति",
+          "माइक्रोफोन अनुमति",
+          "लोकेशन अनुमति"
+        ],
+        "summary": "ऐप अनुमतियाँ तय करती हैं कि कोई ऐप कैमरा, माइक्रोफोन, संपर्क, फोटो या लोकेशन तक पहुँच सकता है या नहीं।",
+        "details": "डिवाइस सेटिंग में अनुमति जाँचें और ऐप के काम के लिए जरूरी अनुमति ही दें।",
+        "safety": "यदि साधारण ऐप अपने काम से असंबंधित अनुमति माँगे तो सावधान रहें। गैरजरूरी अनुमति हटा दें."
+      },
+      {
+        "id": "recycle_bin",
+        "title": "रीसायकल बिन और ट्रैश",
+        "keywords": [
+          "रीसायकल बिन",
+          "ट्रैश",
+          "डिलीट फाइल वापस लाना"
+        ],
+        "summary": "रीसायकल बिन या ट्रैश कई डिलीट की गई फाइलों को स्थायी रूप से हटाने से पहले अस्थायी रूप से रखता है।",
+        "details": "गलती से हटाई फाइल चुनकर Restore कर सकते हैं। यह सुविधा डिवाइस और सेवा पर निर्भर करती है।",
+        "safety": "बिन खाली करने से पहले फाइलें जाँचें क्योंकि स्थायी हटाना वापस करना कठिन हो सकता है."
+      },
+      {
+        "id": "strong_password_example",
+        "title": "मजबूत पासवर्ड बनाना",
+        "keywords": [
+          "मजबूत पासवर्ड बनाना",
+          "पासवर्ड सुझाव"
+        ],
+        "summary": "मजबूत पासवर्ड लंबा, हर खाते के लिए अलग और दूसरों के लिए अनुमान लगाना कठिन होता है। अलग-अलग शब्दों से बना याद रखने योग्य पासफ्रेज उपयोगी हो सकता है।",
+        "details": "हर महत्वपूर्ण खाते के लिए अलग पासवर्ड रखें। भरोसेमंद पासवर्ड मैनेजर मदद कर सकता है।",
+        "safety": "नाम, जन्मदिन या आम पैटर्न न रखें और लीक हुए पासवर्ड का दोबारा उपयोग न करें."
+      },
+      {
+        "id": "online_scam_job",
+        "title": "नकली नौकरी और छात्रवृत्ति धोखाधड़ी",
+        "keywords": [
+          "नकली नौकरी ऑफर",
+          "जॉब स्कैम",
+          "स्कॉलरशिप धोखाधड़ी"
+        ],
+        "summary": "नकली नौकरी और छात्रवृत्ति घोटाले आकर्षक ऑफर देकर आवेदकों से पैसे या निजी जानकारी लेते हैं।",
+        "details": "पक्की चयन गारंटी, जल्दबाजी, अनौपचारिक ईमेल और छात्रवृत्ति जारी करने के लिए शुल्क माँगना चेतावनी के संकेत हैं।",
+        "safety": "संस्था की आधिकारिक वेबसाइट पर जाँचें और चयन पक्का कराने के लिए अनजान व्यक्ति को पैसे न दें."
+      },
+      {
+        "id": "deepfake",
+        "title": "डीपफेक जागरूकता",
+        "keywords": [
+          "डीपफेक",
+          "AI नकली वीडियो",
+          "नकली आवाज"
+        ],
+        "summary": "डीपफेक AI से बनाया या बदला गया ऑडियो, चित्र या वीडियो है जिसमें किसी व्यक्ति को कुछ कहते या करते दिखाया जा सकता है।",
+        "details": "असंगतियाँ देखें, मूल स्रोत जाँचें और जरूरी ऑडियो या वीडियो दावे की भरोसेमंद माध्यम से पुष्टि करें।",
+        "safety": "संदिग्ध मीडिया को सच मानकर आगे न भेजें और केवल आवाज या वीडियो के आधार पर पैसे न भेजें."
       }
     ]
   }
